@@ -1,0 +1,75 @@
+[color=#dba657][b]Este juego no admite uso comercial[/b][/color]
+El modelo de la iglesia tiene licencia CC BY-NC. La condición alcanza al juego completo.
+La lista detallada, con todos los enlaces y avisos, está en el archivo CREDITOS.md.
+
+[font_size=26][color=#dba657]La iglesia[/color][/font_size]
+[b]Santa María de Melque (Toledo, Spain)[/b], de Global Digital Heritage.
+Licencia CC BY-NC 4.0: creativecommons.org/licenses/by-nc/4.0
+Página del autor: sketchfab.com/GlobalDigitalHeritage
+Descarga: zenodo.org/records/21370373
+El archivo y Sketchfab indican la versión 4.0; Zenodo indica la 1.0. Ambas prohíben el uso comercial.
+[i]Cambios:[/i] escala 1:1, cinco huecos de milímetros cerrados, texturas reordenadas, sin la luz original y ampliadas, color ajustado, relieve fino, luz calculada y malla de colisión aparte.
+
+[font_size=26][color=#dba657]El paisaje[/color][/font_size]
+[b]Obra derivada de MDT05-cob1 2008-2015 CC-BY 4.0 scne.es[/b]
+[b]Obra derivada de PNOA 2024 CC-BY 4.0 scne.es[/b]
+Relieve y ortofoto del Instituto Geográfico Nacional. Licencia: creativecommons.org/licenses/by/4.0
+[i]Cambios:[/i] relieve convertido en malla y ajustado al escaneo; ortofoto girada, retocada y sin árboles, sombras ni construcciones cercanas.
+Suelos, superficie de las rocas, piedras sueltas, hierba, ramillas, corteza, muros y maderas de los edificios vecinos: Poly Haven (CC0, polyhaven.com), de Charlotte Baglioni, Rob Tuytel, Dario Barresi, Dimitrios Savva, Rico Cilliers y Jenelle van Heerden. Modificados.
+Elaboración propia, por programa: la forma de rocas, encinas y matas, los edificios vecinos, las tapias y el pavimento de la plaza.
+
+[font_size=26][color=#dba657]Piedra, madera y cielo[/color][/font_size]
+Poly Haven (CC0, polyhaven.com): Amal Kumar, Charlotte Baglioni, Dario Barresi y Dimitrios Savva. Cielo de día de Greg Zaal. Modificados. La veta de la tarima es propia. Estrellas de la noche: NASA/Goddard Space Flight Center Scientific Visualization Studio, «Deep Star Maps» (science.nasa.gov/svs/deep-star-maps), giradas para verse como desde Melque; la NASA no avala este juego.
+
+[font_size=26][color=#dba657]El personaje[/color][/font_size]
+Cuerpo, expresión, ropa, zapatos, pelo, ojos y color de la piel: MakeHuman (CC0, static.makehumancommunity.org), montados con MPFB. Relieve de la piel y cejas: Mindfront (CC0, misma web). Modificados. Mochila propia.
+Movimiento: [b]The 100STYLE Dataset - Ian Mason[/b], CC BY 4.0 (creativecommons.org/licenses/by/4.0), zenodo.org/records/8127870
+[i]Cambios:[/i] recortado, cerrado en bucle, adaptado a otro esqueleto, acelerado y con pies corregidos.
+
+[font_size=26][color=#dba657]El sonido[/color][/font_size]
+Viento, insectos y pasos: BigSoundBank (CC0, bigsoundbank.com), de Joseph SARDIN y Axeline T. Menú: Kenney (CC0, www.kenney.nl).
+Cantos de aves, cercanos y lejanos, de iNaturalist y Wikimedia Commons. Con licencia CC BY 4.0 (creativecommons.org/licenses/by/4.0): [b]Cristobal Jimenez, Yves Bas, Pedro Eça, Albert Rainbow, Andrew Skotnicki, Gianni Del Bufalo y Thibaud[/b]. Con CC0: Carlo Fracasso, sastreo, botaflo, yennenga, flaview, euqirneto, paolasiligardi, Sonothèque ADVL, francescocecere, margherita_bg y alexis_loiseau. El enlace de cada canto está en CREDITOS.md.
+[i]Cambios:[/i] todos los sonidos están recortados, filtrados, igualados y con la resonancia de la iglesia, calculada y ajustada a medidas publicadas.
+
+[font_size=26][color=#dba657]Las épocas pasadas[/color][/font_size]
+La iglesia es el mismo escaneo de Global Digital Heritage (CC BY-NC 4.0), recortado y completado.
+[b]Obra derivada de Orto-AMS 1956-1957 CC-BY 4.0 ejercito.defensa.gob.es[/b]
+Es una fotografía aérea del vuelo que el ejército estadounidense hizo sobre España en 1956-1957; la publica el Centro Geográfico del Ejército de Tierra. De ella salen las casas, corrales y caminos de 1911, y dos recortes van en las fichas.
+Fotografías antiguas de Melque: [b]Vicente Lampérez y Romea[/b] (1861-1923), «Historia de la arquitectura cristiana española en la Edad Media», tomo I, 2.ª edición, 1930, figuras 99 y 102. Dominio público en España. Digitalización: Biblioteca de la Fundación Juanelo Turriano (CC0), archive.org.
+Planos de la excavación: [b]Amadeo Felipez[/b] (la planta de la iglesia, con dibujo de J. I. Latorre), CC BY 4.0, commons.wikimedia.org: «Melque. Planta de la iglesia», «Melque. Planta de la zona residencial» y «Melque. Parcela». De ellos salen muros, tumbas, cerca y presas.
+[i]Cambios:[/i] pasados a medidas y levantados en tres dimensiones. Los planos no van en el juego. Fotografía aérea: recortada, con más contraste, contorno de la iglesia, rótulos, norte y escala. Fotografías de Lampérez: recortadas, en gris y con la trama suavizada.
+Gente: cuerpos, ropa y pelo de MakeHuman (CC0), con piezas de [b]Elvaerwyn[/b] (velo y gorra, CC BY), [b]punkduck[/b] (botas) y [b]Mindfront[/b] (zapatos), CC BY 4.0, y de Margaret Toigo y jartur69 (CC0). static.makehumancommunity.org. Movimiento: [b]The 100STYLE Dataset - Ian Mason[/b], CC BY 4.0. Túnicas, tocados, útiles, animales y los demás gestos son propios.
+[i]Cambios:[/i] reducidos, con otro color y adaptados al esqueleto.
+Revoco, paja, tela, roble, hierro, cuero y suelo de barro: Poly Haven (CC0, polyhaven.com), de Amal Kumar, Rob Tuytel, Dimitrios Savva, Rico Cilliers, Jenelle van Heerden y colormass. Retocados. Sillares, tallas, edificios, árboles y terreno de cada época: hechos para este juego.
+Sonidos con licencia CC BY 4.0, de iNaturalist: [b]Fionn Ó Marcaigh, David Delon, Clément Maouche, Yves Bas, Jan Ebr e Ivana Ebrová, y Oscar Hazell[/b] (aves nocturnas); de Zenodo: [b]Elodie F. Briefer y otros[/b], «The Soundwel Database», zenodo.org/records/8252482 (cerdos). CC BY 3.0 (creativecommons.org/licenses/by/3.0): [b]spookymodem[/b], «Mining Pick», opengameart.org (cincel), y [b]The Tudor Consort[/b], dirigido por Simon Ravens, «Giovanni Animuccia: Missa Victimae Paschali Laudes», freemusicarchive.org (salmo, padrenuestro cantado y misa). Dominio público: lectura en latín de la Vulgata Clementina hecha para LibriVox, archive.org/details/Vulgata_Clementina (salmo 50, «Miserere», en los entierros). CC0: Joseph SARDIN, Pierre SIBANARCO, Pablo BERGEL, DenisChardonnet, charlesdu76 (bigsoundbank.com) y Nicolás Tamargo.
+[i]Cambios:[/i] recortados, filtrados, mezclados y con la resonancia calculada de la iglesia. Los rezos son voces reales en latín, con sus frases enteras y sin cambiar el tono ni la velocidad: solo se han recortado, filtrado, nivelado y separado con pausas. Son cantos y oraciones del rito romano, y no consta qué se rezaba en Melque; en 770 y 820 el rito era el hispánico, del que no se halló una grabación libre. El simandro está hecho por programa.
+Lo que ve en cada época lleva una etiqueta: documentado, probable o hipótesis. La gente, su ropa y sus gestos son una recreación.
+
+[b]Protagonistas de cada época[/b]
+El personaje que lleva usted en 770, 820, 950, 1200 y 1911 está hecho para este juego con MakeHuman/MPFB y con pelo y prendas de la comunidad de MakeHuman (CC0). Se mueve con los mismos clips que el visitante: 100STYLE, de Ian Mason, CC BY 4.0. Los candiles y el farol son modelos propios. La ropa y las luces de mano son una recreación probable: no copian una pieza concreta de Melque.
+
+[font_size=26][color=#dba657]Qué es real y qué se ha añadido o supuesto[/color][/font_size]
+Esto vale para la actualidad; en el pasado, mire la etiqueta de cada ficha.
+[b]Real:[/b] la forma de la iglesia, escaneada en 2018 y sin arquitectura añadida; el relieve y la imagen del terreno; la situación aproximada de caminos, edificios vecinos, árboles y rocas. Los textos citan sus fuentes.
+[b]Estimado:[/b] la escala, ajustada a medidas publicadas con una diferencia máxima de 9,4 cm; la orientación; el color de la piedra sin la luz original; la posición del sol; la situación y la potencia de los proyectores altos.
+[b]Añadido:[/b] el detalle más fino de piedra y madera, que no sirve para estudiar marcas de cantería ni grietas; las partes de los edificios vecinos que no salen en fotos; el dibujo del pavimento de la plaza; el remate entre el recinto escaneado y el terreno, con un trozo de muro en la esquina noroeste; la forma de árboles, hierba y rocas; el límite invisible del recorrido; el visitante; y todo el sonido, que no se grabó en Melque; su resonancia es un cálculo.
+
+[font_size=26][color=#dba657]Consultado, pero no incluido[/color][/font_size]
+Las fotografías y secciones de Wikimedia Commons, los artículos en PDF y las láminas de Manuel Gómez-Moreno (1919) solo sirvieron de consulta. No van en el juego.
+
+[font_size=26][color=#dba657]Programas[/color][/font_size]
+Hecho con Godot Engine 4.8 (MIT). Preparado con Blender y MPFB (GPL), Real-ESRGAN (BSD y MIT), Python y FFmpeg.
+Icono del programa: logotipo de Godot, de Andrea Calabró, CC BY 4.0 (creativecommons.org/licenses/by/4.0), godotengine.org/press. Sin modificar.
+Godot incluye componentes de terceros, entre ellos Jolt Physics, FreeType, HarfBuzz, Mbed TLS, ENet y AMD FSR 2. Sus avisos completos están en CREDITOS.md.
+Portions of this software are copyright © 1996-2026 The FreeType Project (www.freetype.org). All rights reserved.
+This software is based in part on the work of the Independent JPEG Group.
+
+[b]Licencia de Godot Engine[/b]
+[font_size=16]Copyright (c) 2014-present Godot Engine contributors (see AUTHORS.md).
+Copyright (c) 2007-2014 Juan Linietsky, Ariel Manzur.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.[/font_size]

@@ -1,0 +1,1520 @@
+{
+ "escenas": [
+  {
+   "id": "salmo",
+   "titulo": "Los monjes rezan un salmo",
+   "certeza": "hipotesis",
+   "horas": [
+    "tarde",
+    "noche"
+   ],
+   "gente": [
+    {
+     "p": "monje_mayor",
+     "pos": [
+      -1.8,
+      -3.9
+     ],
+     "mira": [
+      0,
+      -3.9
+     ],
+     "actos": [
+      [
+       "manos_juntas",
+       26
+      ],
+      [
+       "postrarse"
+      ]
+     ],
+     "fase": 0.0,
+     "unidos": true
+    },
+    {
+     "p": "monje_joven",
+     "pos": [
+      0.9,
+      -3.9
+     ],
+     "mira": [
+      -2,
+      -3.9
+     ],
+     "actos": [
+      [
+       "manos_juntas",
+       26
+      ],
+      [
+       "postrarse"
+      ]
+     ],
+     "fase": 0.13,
+     "unidos": true
+    },
+    {
+     "p": "monje_2",
+     "pos": [
+      -1.8,
+      -5.05
+     ],
+     "mira": [
+      0,
+      -5.05
+     ],
+     "actos": [
+      [
+       "manos_juntas",
+       26
+      ],
+      [
+       "postrarse"
+      ]
+     ],
+     "fase": 0.26,
+     "unidos": true
+    },
+    {
+     "p": "monje_3",
+     "pos": [
+      0.9,
+      -5.05
+     ],
+     "mira": [
+      -2,
+      -5.05
+     ],
+     "actos": [
+      [
+       "manos_juntas",
+       26
+      ],
+      [
+       "postrarse"
+      ]
+     ],
+     "fase": 0.39,
+     "unidos": true
+    },
+    {
+     "p": "monje_4",
+     "pos": [
+      -1.8,
+      -6.2
+     ],
+     "mira": [
+      0,
+      -6.2
+     ],
+     "actos": [
+      [
+       "leer",
+       30
+      ]
+     ],
+     "quieto": true
+    },
+    {
+     "p": "monje_joven",
+     "pos": [
+      0.9,
+      -6.2
+     ],
+     "mira": [
+      -2,
+      -6.2
+     ],
+     "actos": [
+      [
+       "manos_juntas",
+       26
+      ],
+      [
+       "postrarse"
+      ]
+     ],
+     "fase": 0.65,
+     "unidos": true,
+     "tinte": "cfc6b6"
+    }
+   ],
+   "sonidos": [
+    {
+     "n": "rezo_bucle",
+     "pos": [
+      -0.45,
+      1.4,
+      -5.0
+     ],
+     "dentro": true,
+     "db": -17
+    }
+   ]
+  },
+  {
+   "id": "lucernario",
+   "titulo": "Encender las lámparas",
+   "certeza": "hipotesis",
+   "horas": [
+    "noche"
+   ],
+   "gente": [
+    {
+     "p": "monje_joven",
+     "pos": [
+      0.85,
+      -0.2
+     ],
+     "mira": [
+      0.85,
+      -1.0
+     ],
+     "actos": [
+      [
+       "encender",
+       15
+      ],
+      [
+       "reposo",
+       8
+      ]
+     ],
+     "cambia": {
+      "candil": "vela"
+     }
+    },
+    {
+     "p": "monje_mayor",
+     "pos": [
+      1.65,
+      0.45
+     ],
+     "mira": [
+      0.85,
+      -0.65
+     ],
+     "actos": [
+      [
+       "sostener",
+       30
+      ]
+     ],
+     "cambia": {
+      "caliz": "jarra@0,.040,-.045"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vela",
+   "titulo": "Velar junto al sepulcro",
+   "certeza": "hipotesis",
+   "horas": [
+    "noche"
+   ],
+   "gente": [
+    {
+     "p": "monje_2",
+     "pos": [
+      7.5,
+      -0.6
+     ],
+     "mira": [
+      8.8,
+      -0.6
+     ],
+     "actos": [
+      [
+       "orante",
+       26
+      ],
+      [
+       "manos_juntas",
+       22
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eucaristia",
+   "titulo": "La eucaristía",
+   "certeza": "hipotesis",
+   "horas": [
+    "manana"
+   ],
+   "gente": [
+    {
+     "p": "presbitero",
+     "pos": [
+      -0.45,
+      -8.85
+     ],
+     "mira": [
+      -0.45,
+      -9.8
+     ],
+     "actos": [
+      [
+       "orante",
+       30
+      ],
+      [
+       "manos_juntas",
+       12
+      ]
+     ],
+     "quieto": true
+    },
+    {
+     "p": "diacono",
+     "pos": [
+      0.75,
+      -8.7
+     ],
+     "mira": [
+      -0.3,
+      -9.8
+     ],
+     "actos": [
+      [
+       "sostener",
+       30
+      ]
+     ],
+     "quieto": true
+    },
+    {
+     "p": "laico_1",
+     "pos": [
+      -0.7,
+      5.4
+     ],
+     "mira": [
+      -0.4,
+      -9
+     ],
+     "actos": [
+      [
+       "manos_juntas",
+       25
+      ],
+      [
+       "orante",
+       9
+      ]
+     ]
+    },
+    {
+     "p": "mujer_velo",
+     "pos": [
+      1.2,
+      5.9
+     ],
+     "mira": [
+      -0.4,
+      -9
+     ],
+     "actos": [
+      [
+       "manos_juntas",
+       30
+      ],
+      [
+       "orante",
+       9
+      ]
+     ]
+    },
+    {
+     "p": "laico_2",
+     "pos": [
+      -0.4,
+      7.6
+     ],
+     "mira": [
+      -0.4,
+      -9
+     ],
+     "actos": [
+      [
+       "orante",
+       14
+      ],
+      [
+       "manos_juntas",
+       22
+      ]
+     ]
+    },
+    {
+     "p": "viejo_baston",
+     "pos": [
+      1.5,
+      7.9
+     ],
+     "mira": [
+      -0.4,
+      -9
+     ],
+     "actos": [
+      [
+       "apoyado_baston",
+       30
+      ]
+     ]
+    }
+   ],
+   "sonidos": [
+    {
+     "n": "pater_bucle",
+     "pos": [
+      -0.45,
+      1.5,
+      -8.9
+     ],
+     "dentro": true,
+     "db": -13
+    }
+   ]
+  },
+  {
+   "id": "arcosolio",
+   "titulo": "Ante el sepulcro",
+   "certeza": "hipotesis",
+   "horas": [
+    "tarde",
+    "manana"
+   ],
+   "gente": [
+    {
+     "p": "mujer_velo",
+     "pos": [
+      7.55,
+      -0.6
+     ],
+     "mira": [
+      8.8,
+      -0.6
+     ],
+     "actos": [
+      [
+       "tocar_piedra",
+       24
+      ],
+      [
+       "manos_juntas",
+       14
+      ]
+     ]
+    },
+    {
+     "p": "viejo_baston",
+     "pos": [
+      6.7,
+      0.75
+     ],
+     "mira": [
+      8.6,
+      -0.1
+     ],
+     "actos": [
+      [
+       "apoyado_baston",
+       30
+      ]
+     ],
+     "horas": [
+      "tarde"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "huesped",
+   "titulo": "Lavar los pies al huésped",
+   "certeza": "hipotesis",
+   "horas": [
+    "tarde",
+    "manana"
+   ],
+   "gente": [
+    {
+     "p": "laico_2",
+     "pos": [
+      2.2,
+      15.25
+     ],
+     "mira": [
+      0,
+      15.25
+     ],
+     "actos": [
+      [
+       "sentado",
+       30
+      ]
+     ],
+     "descalzo": true
+    },
+    {
+     "p": "monje_3",
+     "pos": [
+      1.24,
+      15.25
+     ],
+     "mira": [
+      2.6,
+      15.25
+     ],
+     "actos": [
+      [
+       "lavar",
+       40
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "barrer",
+   "titulo": "Barrer el pórtico",
+   "certeza": "hipotesis",
+   "horas": [
+    "tarde",
+    "manana"
+   ],
+   "gente": [
+    {
+     "p": "monje_joven",
+     "pos": [
+      -25.2,
+      -0.23,
+      -7.0
+     ],
+     "mira": [
+      -23.6,
+      -5.0
+     ],
+     "actos": [
+      [
+       "barrer",
+       26
+      ],
+      [
+       "reposo",
+       6
+      ]
+     ],
+     "tinte": "cfc6b6"
+    },
+    {
+     "p": "monje_2",
+     "pos": [
+      -28.4,
+      -0.48,
+      -10.9
+     ],
+     "mira": [
+      -30,
+      -12.8
+     ],
+     "actos": [
+      [
+       "barrer",
+       22
+      ],
+      [
+       "reposo",
+       5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "amasar",
+   "titulo": "Amasar el pan",
+   "certeza": "hipotesis",
+   "horas": [
+    "tarde",
+    "manana"
+   ],
+   "gente": [
+    {
+     "p": "monje_2",
+     "pos": [
+      -50.082,
+      -4.84,
+      -55.101
+     ],
+     "mira": [
+      -50.472,
+      -55.583
+     ],
+     "actos": [
+      [
+       "amasar_pie",
+       30
+      ],
+      [
+       "reposo",
+       5
+      ]
+     ],
+     "cambia": {
+      "artesa_pie": ""
+     },
+     "tinte": "d9cdb8"
+    },
+    {
+     "p": "laico_1",
+     "pos": [
+      -49.8,
+      -5.03,
+      -50.4
+     ],
+     "ruta": [
+      [
+       -49.8,
+       -50.4,
+       6,
+       "cargar_quieto"
+      ],
+      [
+       -51.45,
+       -52.43
+      ],
+      [
+       -51.67,
+       -53.03,
+       9,
+       "cargar_quieto",
+       [
+        -50.4,
+        -55
+       ]
+      ]
+     ],
+     "marcha": "cargar",
+     "cambia": {
+      "cesto": "capazo_grano"
+     }
+    }
+   ],
+   "requiere": "cocina"
+  },
+  {
+   "id": "cantero",
+   "titulo": "El cantero acaba un sillar",
+   "certeza": "hipotesis",
+   "horas": [
+    "tarde",
+    "manana"
+   ],
+   "gente": [
+    {
+     "p": "laico_1",
+     "pos": [
+      5.6,
+      21.0
+     ],
+     "mira": [
+      5.6,
+      23
+     ],
+     "actos": [
+      [
+       "tallar_piedra",
+       60
+      ]
+     ],
+     "golpe": "cincel"
+    },
+    {
+     "p": "monje_mayor",
+     "pos": [
+      4.2,
+      21.9
+     ],
+     "mira": [
+      5.6,
+      21.6
+     ],
+     "actos": [
+      [
+       "hablar",
+       18
+      ],
+      [
+       "reposo",
+       16
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "huerto",
+   "titulo": "Cavar el huerto",
+   "certeza": "hipotesis",
+   "horas": [
+    "tarde",
+    "manana"
+   ],
+   "gente": [
+    {
+     "p": "monje_3",
+     "pos": [
+      15.55,
+      39.8
+     ],
+     "mira": [
+      15.2,
+      42.3
+     ],
+     "actos": [
+      [
+       "cavar",
+       34
+      ],
+      [
+       "reposo",
+       8
+      ]
+     ],
+     "golpe": "azada",
+     "tinte": "d9cdb8",
+     "cambia": {
+      "azada": "azada@-.013,.042,0,.983"
+     }
+    },
+    {
+     "p": "laico_2",
+     "pos": [
+      18.62,
+      41.67
+     ],
+     "mira": [
+      18.97,
+      39.2
+     ],
+     "actos": [
+      [
+       "cavar",
+       28
+      ],
+      [
+       "reposo",
+       11
+      ]
+     ],
+     "golpe": "azada",
+     "cambia": {
+      "azada": "azada@-.013,.042,0,.983"
+     }
+    }
+   ]
+  },
+  {
+   "id": "paseo",
+   "titulo": "Un monje cruza el patio",
+   "certeza": "hipotesis",
+   "horas": [
+    "tarde",
+    "manana"
+   ],
+   "gente": [
+    {
+     "p": "monje_4",
+     "pos": [
+      -12.5,
+      -6.5
+     ],
+     "ruta": [
+      [
+       -12.5,
+       -6.5,
+       12,
+       "leer",
+       [
+        -20,
+        -14
+       ]
+      ],
+      [
+       -13.5,
+       0
+      ],
+      [
+       -13.6,
+       3.6,
+       10,
+       "manos_juntas",
+       [
+        -9,
+        5
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rebano",
+   "titulo": "El rebaño del monasterio",
+   "certeza": "hipotesis",
+   "horas": [
+    "tarde",
+    "manana"
+   ],
+   "gente": [
+    {
+     "p": "viejo_baston",
+     "pos": [
+      -30,
+      38.5
+     ],
+     "mira": [
+      -34,
+      42
+     ],
+     "actos": [
+      [
+       "apoyado_baston",
+       30
+      ]
+     ],
+     "tinte": "c9b79c"
+    },
+    {
+     "p": "oveja",
+     "pos": [
+      -34.21,
+      43.0
+     ],
+     "mira": [
+      -36.23,
+      46.59
+     ],
+     "actos": [
+      [
+       "pastar",
+       14
+      ],
+      [
+       "estar",
+       7
+      ]
+     ],
+     "animal": true,
+     "fase": 0.0
+    },
+    {
+     "p": "oveja",
+     "pos": [
+      -36.09,
+      44.0
+     ],
+     "mira": [
+      -32.52,
+      39.27
+     ],
+     "actos": [
+      [
+       "pastar",
+       14
+      ],
+      [
+       "estar",
+       7
+      ]
+     ],
+     "animal": true,
+     "fase": 0.17
+    },
+    {
+     "p": "cabra",
+     "pos": [
+      -34.83,
+      41.07
+     ],
+     "mira": [
+      -38.69,
+      46.28
+     ],
+     "actos": [
+      [
+       "pastar",
+       14
+      ],
+      [
+       "estar",
+       7
+      ]
+     ],
+     "animal": true,
+     "fase": 0.34
+    },
+    {
+     "p": "oveja",
+     "pos": [
+      -33.59,
+      44.83
+     ],
+     "mira": [
+      -30.27,
+      40.6
+     ],
+     "actos": [
+      [
+       "pastar",
+       14
+      ],
+      [
+       "estar",
+       7
+      ]
+     ],
+     "animal": true,
+     "fase": 0.51
+    },
+    {
+     "p": "oveja_negra",
+     "pos": [
+      -37.58,
+      42.55
+     ],
+     "mira": [
+      -40.5,
+      44.18
+     ],
+     "actos": [
+      [
+       "pastar",
+       14
+      ],
+      [
+       "estar",
+       7
+      ]
+     ],
+     "animal": true,
+     "fase": 0.68
+    },
+    {
+     "p": "cordero",
+     "pos": [
+      -32.56,
+      41.43
+     ],
+     "mira": [
+      -29.1,
+      43.27
+     ],
+     "actos": [
+      [
+       "pastar",
+       14
+      ],
+      [
+       "estar",
+       7
+      ]
+     ],
+     "animal": true,
+     "fase": 0.85
+    },
+    {
+     "p": "oveja",
+     "pos": [
+      -35.8,
+      46.06
+     ],
+     "mira": [
+      -40.88,
+      41.16
+     ],
+     "actos": [
+      [
+       "pastar",
+       14
+      ],
+      [
+       "estar",
+       7
+      ]
+     ],
+     "animal": true,
+     "fase": 0.02
+    },
+    {
+     "p": "oveja",
+     "pos": [
+      -36.59,
+      39.99
+     ],
+     "mira": [
+      -29.58,
+      46.4
+     ],
+     "actos": [
+      [
+       "pastar",
+       14
+      ],
+      [
+       "estar",
+       7
+      ]
+     ],
+     "animal": true,
+     "fase": 0.19
+    },
+    {
+     "p": "cabra",
+     "pos": [
+      -31.59,
+      44.22
+     ],
+     "mira": [
+      -39.53,
+      38.17
+     ],
+     "actos": [
+      [
+       "pastar",
+       14
+      ],
+      [
+       "estar",
+       7
+      ]
+     ],
+     "animal": true,
+     "fase": 0.36
+    }
+   ],
+   "sonidos": [
+    {
+     "n": "rebano_bucle",
+     "pos": [
+      -35,
+      0.6,
+      43
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gallinas",
+   "titulo": "Gallinas del monasterio",
+   "certeza": "hipotesis",
+   "horas": [
+    "tarde",
+    "manana"
+   ],
+   "gente": [
+    {
+     "p": "gallina",
+     "pos": [
+      -15.5,
+      -17
+     ],
+     "mira": [
+      -15.9,
+      -16.1
+     ],
+     "actos": [
+      [
+       "pastar",
+       9
+      ],
+      [
+       "estar",
+       3
+      ]
+     ],
+     "animal": true,
+     "fase": 0.0
+    },
+    {
+     "p": "gallina_negra",
+     "pos": [
+      -14.6,
+      -16.5
+     ],
+     "mira": [
+      -14.1,
+      -15.1
+     ],
+     "actos": [
+      [
+       "pastar",
+       9
+      ],
+      [
+       "estar",
+       3
+      ]
+     ],
+     "animal": true,
+     "fase": 0.21
+    },
+    {
+     "p": "gallina",
+     "pos": [
+      -16.0,
+      -16.0
+     ],
+     "mira": [
+      -16.9,
+      -14.1
+     ],
+     "actos": [
+      [
+       "pastar",
+       9
+      ],
+      [
+       "estar",
+       3
+      ]
+     ],
+     "animal": true,
+     "fase": 0.42
+    },
+    {
+     "p": "gallo",
+     "pos": [
+      -13.8,
+      -15.7
+     ],
+     "mira": [
+      -12.5,
+      -13.5
+     ],
+     "actos": [
+      [
+       "pastar",
+       9
+      ],
+      [
+       "estar",
+       3
+      ]
+     ],
+     "animal": true,
+     "fase": 0.63
+    }
+   ]
+  },
+  {
+   "id": "completas",
+   "titulo": "La última oración del día",
+   "certeza": "hipotesis",
+   "horas": [
+    "noche"
+   ],
+   "gente": [
+    {
+     "p": "monje_3",
+     "pos": [
+      -31.0,
+      0.09,
+      -8.6
+     ],
+     "mira": [
+      -31.4,
+      -7.6
+     ],
+     "actos": [
+      [
+       "orante",
+       26
+      ],
+      [
+       "manos_juntas",
+       22
+      ]
+     ],
+     "tinte": "d9cdb8",
+     "lejos": 45
+    }
+   ],
+   "requiere": "dormitorio"
+  },
+  {
+   "id": "lumbre",
+   "titulo": "Guardar la lumbre de la cocina",
+   "certeza": "hipotesis",
+   "horas": [
+    "noche"
+   ],
+   "gente": [
+    {
+     "p": "laico_2",
+     "pos": [
+      -52.9,
+      -4.84,
+      -54.7
+     ],
+     "mira": [
+      -54.15,
+      -53.78
+     ],
+     "actos": [
+      [
+       "sentado_suelo",
+       40
+      ]
+     ],
+     "lejos": 45
+    }
+   ],
+   "requiere": "cocina"
+  }
+ ],
+ "luces": [
+  {
+   "tipo": "candil",
+   "pos": [
+    0.4,
+    2.56,
+    6.2
+   ],
+   "horas": [
+    "tarde",
+    "manana",
+    "noche"
+   ],
+   "solo_luz": true,
+   "muros": true
+  },
+  {
+   "tipo": "candil",
+   "pos": [
+    -0.1,
+    2.81,
+    -2.62
+   ],
+   "horas": [
+    "tarde",
+    "manana",
+    "noche"
+   ],
+   "solo_luz": true,
+   "muros": true
+  },
+  {
+   "tipo": "candil",
+   "pos": [
+    0.85,
+    2.11,
+    -1.0
+   ],
+   "horas": [
+    "tarde",
+    "manana",
+    "noche"
+   ],
+   "solo_luz": true,
+   "muros": true
+  },
+  {
+   "tipo": "candil",
+   "pos": [
+    -0.4,
+    2.77,
+    -7.62
+   ],
+   "horas": [
+    "tarde",
+    "manana",
+    "noche"
+   ],
+   "solo_luz": true,
+   "muros": true
+  },
+  {
+   "tipo": "candil",
+   "pos": [
+    0.62,
+    2.41,
+    -10.2
+   ],
+   "horas": [
+    "tarde",
+    "manana",
+    "noche"
+   ],
+   "solo_luz": true,
+   "muros": true
+  },
+  {
+   "tipo": "candil",
+   "pos": [
+    -1.55,
+    2.41,
+    -10.2
+   ],
+   "horas": [
+    "tarde",
+    "manana",
+    "noche"
+   ],
+   "solo_luz": true,
+   "muros": true
+  },
+  {
+   "tipo": "candil",
+   "pos": [
+    -27.2,
+    0.57,
+    -26.77
+   ],
+   "horas": [
+    "tarde",
+    "manana",
+    "noche"
+   ],
+   "solo_luz": true,
+   "muros": true
+  },
+  {
+   "tipo": "candil",
+   "pos": [
+    -18.03,
+    1.74,
+    -39.67
+   ],
+   "horas": [
+    "tarde",
+    "manana",
+    "noche"
+   ],
+   "solo_luz": true,
+   "muros": true
+  },
+  {
+   "tipo": "candil",
+   "pos": [
+    -21.1,
+    0.71,
+    -34.04
+   ],
+   "horas": [
+    "tarde",
+    "manana",
+    "noche"
+   ],
+   "solo_luz": true,
+   "muros": true
+  },
+  {
+   "tipo": "candil",
+   "pos": [
+    -24.1,
+    0.71,
+    -37.82
+   ],
+   "horas": [
+    "tarde",
+    "manana",
+    "noche"
+   ],
+   "solo_luz": true,
+   "muros": true
+  },
+  {
+   "tipo": "candil",
+   "pos": [
+    -49.72,
+    -4.02,
+    -57.52
+   ],
+   "horas": [
+    "tarde",
+    "manana",
+    "noche"
+   ],
+   "solo_luz": true,
+   "muros": true
+  },
+  {
+   "tipo": "hogar",
+   "pos": [
+    -54.15,
+    -4.85,
+    -53.78
+   ],
+   "horas": [
+    "tarde",
+    "manana",
+    "noche"
+   ],
+   "solo_luz": true
+  },
+  {
+   "tipo": "candil",
+   "pos": [
+    -31.43,
+    2.32,
+    -7.68
+   ],
+   "horas": [
+    "tarde",
+    "manana",
+    "noche"
+   ],
+   "solo_luz": true,
+   "alcance": 11,
+   "cerrada": true
+  },
+  {
+   "tipo": "vela",
+   "pos": [
+    -1.4,
+    1.0,
+    -9.55
+   ],
+   "horas": [
+    "tarde",
+    "manana",
+    "noche"
+   ],
+   "suelo": "pie",
+   "piso": 0.14,
+   "muros": true
+  },
+  {
+   "tipo": "vela",
+   "pos": [
+    0.5,
+    1.0,
+    -9.55
+   ],
+   "horas": [
+    "tarde",
+    "manana",
+    "noche"
+   ],
+   "suelo": "pie",
+   "piso": 0.14,
+   "muros": true
+  },
+  {
+   "tipo": "candil",
+   "pos": [
+    7.75,
+    0.95,
+    1.35
+   ],
+   "horas": [
+    "noche"
+   ],
+   "suelo": "pie",
+   "glb": "candil_a770",
+   "muros": true
+  },
+  {
+   "tipo": "candil",
+   "pos": [
+    -6.75,
+    0.95,
+    -7.6
+   ],
+   "horas": [
+    "noche"
+   ],
+   "suelo": "pie",
+   "glb": "candil_a770",
+   "muros": true
+  },
+  {
+   "tipo": "candil",
+   "pos": [
+    6.05,
+    0.95,
+    -7.95
+   ],
+   "horas": [
+    "noche"
+   ],
+   "suelo": "pie",
+   "glb": "candil_a770",
+   "muros": true
+  },
+  {
+   "tipo": "candil",
+   "pos": [
+    -8.1,
+    0.95,
+    -1.6
+   ],
+   "horas": [
+    "noche"
+   ],
+   "suelo": "pie",
+   "glb": "candil_a770",
+   "muros": true
+  }
+ ],
+ "sonidos": [
+  {
+   "n": "simandro_toque",
+   "pos": [
+    -14,
+    2.2,
+    -14
+   ],
+   "cada": [
+    150,
+    260
+   ],
+   "horas": [
+    "tarde",
+    "manana",
+    "noche"
+   ]
+  },
+  {
+   "n": "gallinas_bucle",
+   "pos": [
+    -15.5,
+    0.4,
+    -17
+   ],
+   "horas": [
+    "tarde",
+    "manana"
+   ]
+  },
+  {
+   "n": "fuego_bucle",
+   "pos": [
+    -50,
+    1,
+    -57
+   ],
+   "horas": [
+    "tarde",
+    "manana"
+   ]
+  },
+  {
+   "n": "arroyo_bucle",
+   "pos": [
+    -99,
+    0.3,
+    -8.5
+   ],
+   "horas": [
+    "tarde",
+    "manana",
+    "noche"
+   ]
+  }
+ ]
+}

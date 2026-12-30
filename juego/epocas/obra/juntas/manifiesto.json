@@ -1,0 +1,1981 @@
+[
+ {
+  "archivo": "juntas_piedra_a770.glb",
+  "epocas": [
+   "a770"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Sillares de la iglesia",
+  "nota": "Donde el escaneo tiene un roto o una junta mal cerrada se ha continuado la piedra con piedra del mismo muro.",
+  "sombra_doble": true
+ },
+ {
+  "archivo": "juntas_obra_a770.glb",
+  "epocas": [
+   "a770"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Dinteles y juntas",
+  "nota": "Donde el escaneo tiene un roto o una junta mal cerrada se ha continuado la piedra con piedra del mismo muro.",
+  "luz_como": "huecos/carpinteria_a770.glb"
+ },
+ {
+  "archivo": "juntas_piedra_b820.glb",
+  "epocas": [
+   "b820"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Sillares de la iglesia",
+  "nota": "Donde el escaneo tiene un roto o una junta mal cerrada se ha continuado la piedra con piedra del mismo muro.",
+  "sombra_doble": true
+ },
+ {
+  "archivo": "juntas_obra_b820.glb",
+  "epocas": [
+   "b820"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Dinteles y juntas",
+  "nota": "Donde el escaneo tiene un roto o una junta mal cerrada se ha continuado la piedra con piedra del mismo muro.",
+  "luz_como": "huecos/carpinteria_b820.glb"
+ },
+ {
+  "archivo": "juntas_piedra_c950.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Sillares de la iglesia",
+  "nota": "Donde el escaneo tiene un roto o una junta mal cerrada se ha continuado la piedra con piedra del mismo muro.",
+  "sombra_doble": true
+ },
+ {
+  "archivo": "juntas_obra_c950.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Dinteles y juntas",
+  "nota": "Donde el escaneo tiene un roto o una junta mal cerrada se ha continuado la piedra con piedra del mismo muro.",
+  "luz_como": "huecos/carpinteria_c950.glb"
+ },
+ {
+  "archivo": "juntas_piedra_d1200.glb",
+  "epocas": [
+   "d1200"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Sillares de la iglesia",
+  "nota": "Donde el escaneo tiene un roto o una junta mal cerrada se ha continuado la piedra con piedra del mismo muro.",
+  "sombra_doble": true
+ },
+ {
+  "archivo": "juntas_obra_d1200.glb",
+  "epocas": [
+   "d1200"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Dinteles y juntas",
+  "nota": "Donde el escaneo tiene un roto o una junta mal cerrada se ha continuado la piedra con piedra del mismo muro.",
+  "luz_como": "huecos/carpinteria_d1200.glb"
+ },
+ {
+  "archivo": "juntas_piedra_e1911.glb",
+  "epocas": [
+   "e1911"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Sillares de la iglesia",
+  "nota": "Donde el escaneo tiene un roto o una junta mal cerrada se ha continuado la piedra con piedra del mismo muro.",
+  "sombra_doble": true
+ },
+ {
+  "archivo": "juntas_obra_e1911.glb",
+  "epocas": [
+   "e1911"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Dinteles y juntas",
+  "nota": "Donde el escaneo tiene un roto o una junta mal cerrada se ha continuado la piedra con piedra del mismo muro.",
+  "luz_como": "huecos/carpinteria_e1911.glb"
+ },
+ {
+  "archivo": "juntas_torre_d1200.glb",
+  "epocas": [
+   "d1200"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Torre",
+  "nota": "Donde el escaneo tiene un roto o una junta mal cerrada se ha continuado la piedra con piedra del mismo muro.",
+  "luz_como": "piezas/torre_tejadillo.glb"
+ },
+ {
+  "archivo": "tejas_portico.glb",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true,
+  "luz_como": "piezas/portico.glb"
+ },
+ {
+  "archivo": "tejas_habitacion_sur.glb",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true,
+  "luz_como": "piezas/habitacion_sur.glb"
+ },
+ {
+  "archivo": "tejas_habitacion_arcos.glb",
+  "epocas": [
+   "b820",
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true,
+  "luz_como": "piezas/habitacion_arcos.glb"
+ },
+ {
+  "archivo": "tejas_habitacion_tumba.glb",
+  "epocas": [
+   "b820"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true,
+  "luz_como": "monasterio/habitacion_tumba.glb"
+ },
+ {
+  "archivo": "tejas_establo.glb",
+  "epocas": [
+   "e1911"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true,
+  "luz_como": "e1911/establo.glb"
+ },
+ {
+  "archivo": "tejas_casas_c950.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true,
+  "luz_como": "aldeas/casas_c950.glb"
+ },
+ {
+  "archivo": "tejas_ruinas_c950.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true,
+  "luz_como": "aldeas/ruinas_c950.glb"
+ },
+ {
+  "archivo": "tejas_caserio_d1200.glb",
+  "epocas": [
+   "d1200"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true,
+  "luz_como": "aldeas/caserio_d1200.glb"
+ },
+ {
+  "archivo": "tejas_casa_v0.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b00_v0.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v2.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b00_v2.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v5.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b00_v5.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v0.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b01_v0.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v5.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b01_v5.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v0.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b02_v0.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v3.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b02_v3.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v5.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b02_v5.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v0.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b03_v0.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v3.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b03_v3.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v5.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b03_v5.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v0.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b04_v0.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v3.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b04_v3.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v0.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b05_v0.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v3.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b05_v3.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v6.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b05_v6.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v0.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b06_v0.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v3.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b06_v3.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v6.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b06_v6.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v3.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b07_v3.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v6.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b07_v6.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v1.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b08_v1.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v6.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b08_v6.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v1.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b09_v1.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v6.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b09_v6.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v1.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b10_v1.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v6.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b10_v6.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v1.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b11_v1.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v4.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b11_v4.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v1.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b12_v1.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v4.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b12_v4.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v1.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b13_v1.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v4.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b13_v4.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v4.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b14_v4.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v7.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b14_v7.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v4.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b15_v4.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v7.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b15_v7.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v4.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b16_v4.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v7.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b16_v7.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v2.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b17_v2.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v7.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b17_v7.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v2.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b18_v2.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v7.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b18_v7.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v2.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b19_v2.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "tejas_casa_v7.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": "inst_b19_v7.json",
+  "lejos": 30,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "r1_refectorio.glb",
+  "epocas": [
+   "a770",
+   "b820"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Refectorio",
+  "nota": "El excavador cree que el comedor estaba en este edificio; el sitio de la sala, las mesas y el atril son hipótesis.",
+  "luz_como": "monasterio/edificio_este.glb"
+ },
+ {
+  "archivo": "r1_cocina.glb",
+  "epocas": [
+   "a770",
+   "b820"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Cocina",
+  "nota": "Masa de pan en la artesa: hipótesis.",
+  "luz_como": "monasterio/cocina.glb"
+ },
+ {
+  "archivo": "r1_puerta_norte.glb",
+  "epocas": [
+   "a770"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Puerta",
+  "nota": "Carpintería nueva; la forma de las hojas es una hipótesis.",
+  "luz_como": "huecos/carpinteria_a770.glb"
+ },
+ {
+  "archivo": "r1_respaldos.glb",
+  "epocas": [
+   "a770"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Sillares de la iglesia",
+  "nota": "Donde el escaneo tiene una junta abierta se ha continuado la piedra.",
+  "sombra_doble": true
+ },
+ {
+  "archivo": "r1_esquina_no.glb",
+  "epocas": [
+   "a770"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Sillares de la iglesia",
+  "nota": "La esquina con el pórtico está rehecha; el resto del muro es el escaneado.",
+  "sombra_doble": true,
+  "luz_como": "piezas/portico.glb"
+ },
+ {
+  "archivo": "r1_lena_ajuar.glb",
+  "epocas": [
+   "a770",
+   "b820"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 60,
+  "nombre": "Leña",
+  "nota": "Leña, cántaros, aperos y ropa tendida: hipótesis para dar vida al patio.",
+  "sin_sombra": true,
+  "luz_como": "monasterio/ajuar.glb"
+ },
+ {
+  "archivo": "r1_lena_cocina.glb",
+  "epocas": [
+   "a770",
+   "b820"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Leña",
+  "nota": "Leña apilada junto al horno: hipótesis.",
+  "sin_sombra": true,
+  "luz_como": "monasterio/cocina.glb"
+ },
+ {
+  "archivo": "r1_portico_norte.glb",
+  "epocas": [
+   "a770",
+   "b820"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Pórtico",
+  "nota": "La altura y el tejado del pórtico son una hipótesis.",
+  "luz_como": "monasterio/edificio_norte.glb"
+ },
+ {
+  "epocas": [
+   "b820"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "archivo": "juntas_piedra_r1_b820.glb",
+  "nombre": "Sillares de la iglesia",
+  "nota": "Donde el escaneo tiene un roto, una junta mal cerrada o un cable de hoy se ha continuado la piedra con piedra del mismo muro.",
+  "sombra_doble": true,
+  "luz_como": "huecos/silleria_b820.glb"
+ },
+ {
+  "epocas": [
+   "b820"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "archivo": "r1_fondos_b820.glb",
+  "nombre": "Sillares de la iglesia",
+  "nota": "Donde el escaneo tiene una junta abierta se ha continuado la piedra.",
+  "sombra_doble": true,
+  "luz_como": "huecos/silleria_b820.glb"
+ },
+ {
+  "epocas": [
+   "b820"
+  ],
+  "certeza": "hipotesis",
+  "colision": "r1_muralla_b820_col.glb",
+  "repite": null,
+  "lejos": 0,
+  "archivo": "r1_muralla_b820.glb",
+  "nombre": "Muralla y puerta de rastrillos",
+  "nota": "Los dos muros, la puerta de doble rastrillo y el torreón se excavaron; el adarve, las barandillas, las almenas y todas las alturas son hipótesis.",
+  "luz_como": "monasterio/muralla.glb"
+ },
+ {
+  "epocas": [
+   "b820"
+  ],
+  "certeza": "hipotesis",
+  "colision": "r1_tumba_b820_col.glb",
+  "repite": null,
+  "lejos": 0,
+  "archivo": "r1_tumba_b820.glb",
+  "nombre": "Habitación con tumba",
+  "nota": "La planta y la tumba se excavaron; las paredes y el tejado son hipótesis.",
+  "luz_como": "monasterio/habitacion_tumba.glb"
+ },
+ {
+  "archivo": "r1c_esquina_arcos.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Sillares de la iglesia",
+  "nota": "Donde el escaneo tiene una junta abierta se ha continuado la piedra.",
+  "luz_como": "piezas/habitacion_arcos.glb"
+ },
+ {
+  "archivo": "r1c_esquina_norte.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Sillares de la iglesia",
+  "nota": "Donde el escaneo tiene una junta abierta se ha continuado la piedra.",
+  "luz_como": "piezas/habitacion_arcos.glb"
+ },
+ {
+  "archivo": "r1c_sur.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Sillares de la iglesia",
+  "nota": "Donde el escaneo tiene una junta abierta se ha continuado la piedra.",
+  "luz_como": "piezas/habitacion_sur.glb"
+ },
+ {
+  "archivo": "r1c_torre.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Torre",
+  "nota": "El entablado y la escala son hipótesis.",
+  "sin_sombra": true,
+  "luz_como": "piezas/torre_completa.glb"
+ },
+ {
+  "archivo": "r1c_aljibe.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Aljibe",
+  "nota": "El depósito está documentado; el brocal es una hipótesis.",
+  "sin_sombra": true,
+  "luz_como": "huecos/suelos_c950.glb"
+ },
+ {
+  "archivo": "r1c_dintel.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Casa",
+  "nota": "La forma de las casas es una hipótesis.",
+  "sin_sombra": true,
+  "luz_como": "aldeas/casas_c950.glb"
+ },
+ {
+  "archivo": "r1c_respaldos.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Sillares de la iglesia",
+  "nota": "Donde el escaneo tiene una junta abierta se ha continuado la piedra.",
+  "sombra_doble": true
+ },
+ {
+  "archivo": "r1c_zanja.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": "misma",
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Suelo",
+  "nota": "Tierra al pie del muro.",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "r1c_almas.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Casa",
+  "nota": "La forma de las casas es una hipótesis.",
+  "sombra_doble": true
+ },
+ {
+  "archivo": "r1c_barda.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 60,
+  "nombre": "Tapias",
+  "nota": "La forma de las tapias es una hipótesis.",
+  "luz_como": "aldeas/casas_c950.glb"
+ },
+ {
+  "archivo": "juntas_ruina_d1200.glb",
+  "epocas": [
+   "d1200"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Habitación de los arcos, sin bóveda",
+  "nota": "Las piedras que cosen este muro con la iglesia son una hipótesis.",
+  "luz_como": "piezas/habitacion_arcos_ruina.glb"
+ },
+ {
+  "archivo": "piedras_d1200.glb",
+  "epocas": [
+   "d1200"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Piedras caídas",
+  "nota": "Las piedras sueltas junto a la iglesia son una hipótesis.",
+  "luz_como": "aldeas/foso_d1200.glb"
+ },
+ {
+  "archivo": "caballete_caserio_d1200.glb",
+  "epocas": [
+   "d1200"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Tejado",
+  "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+  "sin_sombra": true,
+  "luz_como": "aldeas/caserio_d1200.glb"
+ },
+ {
+  "epocas": [
+   "e1911"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "archivo": "remiendos_piedra_e1911.glb",
+  "nombre": "Sillares de la iglesia",
+  "nota": "Donde el escaneo tiene un roto o una junta mal cerrada se ha continuado la piedra con piedra del mismo muro.",
+  "sombra_doble": true
+ },
+ {
+  "epocas": [
+   "e1911"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "archivo": "remiendos_dentro_e1911.glb",
+  "nombre": "Paja y juntas",
+  "nota": "Paja y estiércol arrimados al muro, y juntas cerradas: son supuestos.",
+  "luz_como": "e1911/interior.glb"
+ },
+ {
+  "epocas": [
+   "e1911"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "archivo": "remiendos_cubiertas_e1911.glb",
+  "nombre": "Cubiertas sin teja",
+  "nota": "Piedras repuestas donde faltaban; el sitio de cada una es supuesto.",
+  "luz_como": "e1911/cubiertas.glb"
+ },
+ {
+  "epocas": [
+   "e1911"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "archivo": "remiendos_arcos_e1911.glb",
+  "nombre": "Escombro",
+  "nota": "El sitio de cada piedra es supuesto.",
+  "luz_como": "e1911/habitacion_arcos.glb"
+ },
+ {
+  "epocas": [
+   "e1911"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "archivo": "remiendos_tejas_e1911.glb",
+  "nombre": "Establo adosado",
+  "nota": "Tejas vistas por debajo.",
+  "luz_como": "e1911/establo.glb",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "r2_tapias_patio.glb",
+  "epocas": [
+   "b820"
+  ],
+  "certeza": "documentado",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Tapias del patio",
+  "nota": "La planta se excavó; la altura, el paso y las prolongaciones son hipótesis.",
+  "sin_sombra": true,
+  "luz_como": "monasterio/tapias_patio.glb"
+ },
+ {
+  "archivo": "r2_cementerio.glb",
+  "epocas": [
+   "b820"
+  ],
+  "certeza": "documentado",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Cementerio de los monjes",
+  "nota": "Las tumbas y la cerca baja se excavaron; la altura de la cerca y la fosa abierta son hipótesis.",
+  "sin_sombra": true,
+  "luz_como": "monasterio/cementerio.glb"
+ },
+ {
+  "archivo": "r2_muros_recintos_b.glb",
+  "epocas": [
+   "b820"
+  ],
+  "certeza": "documentado",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Muro entre recintos, con el paso estrechado",
+  "nota": "Los cimientos y el paso estrecho se excavaron; la altura es hipótesis.",
+  "sin_sombra": true,
+  "luz_como": "monasterio/muros_recintos_b.glb"
+ },
+ {
+  "archivo": "r2_tapia_caida.glb",
+  "epocas": [
+   "b820"
+  ],
+  "certeza": "probable",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Tapia abandonada",
+  "nota": "Consta que el primer recinto se abandonó; el aspecto de la ruina es hipótesis.",
+  "sin_sombra": true,
+  "luz_como": "monasterio/tapia_caida.glb"
+ },
+ {
+  "archivo": "r2_ala_sureste.glb",
+  "epocas": [
+   "a770",
+   "b820"
+  ],
+  "certeza": "probable",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Muro sureste",
+  "nota": "Solo se conoce el arranque; el trazado es probable, y el cierre hasta el primer recinto, hipótesis.",
+  "sin_sombra": true,
+  "luz_como": "monasterio/ala_sureste.glb"
+ },
+ {
+  "archivo": "r2c_fondo_arcos.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Habitación de los arcos",
+  "nota": "Muros y nichos se conservan; la bóveda es probable, y la altura y el tejado, supuestos.",
+  "luz_como": "piezas/habitacion_arcos.glb"
+ },
+ {
+  "archivo": "r2b_fondo_arcos_b820.glb",
+  "epocas": [
+   "b820"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Habitación de los arcos",
+  "nota": "Muros y nichos se conservan; la bóveda es probable, y la altura y el tejado, supuestos.",
+  "luz_como": "piezas/habitacion_arcos.glb"
+ },
+ {
+  "epocas": [
+   "b820"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "archivo": "r2_piedra_b820.glb",
+  "nombre": "Sillares de la iglesia",
+  "nota": "Donde el escaneo tiene un roto, una junta mal cerrada o un cable de hoy se ha continuado la piedra con piedra del mismo muro.",
+  "sombra_doble": true,
+  "luz_como": "huecos/silleria_b820.glb"
+ },
+ {
+  "epocas": [
+   "b820"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "archivo": "r2_habsur_b820.glb",
+  "nombre": "Habitación sur",
+  "nota": "Se excavó la planta y se sabe que tenía bóveda de cañón de herradura; la altura y el tejado son supuestos.",
+  "sombra_doble": true,
+  "luz_como": "piezas/habitacion_sur.glb"
+ },
+ {
+  "epocas": [
+   "b820"
+  ],
+  "certeza": "hipotesis",
+  "colision": "r2_fosa_b820_col.glb",
+  "repite": null,
+  "lejos": 0,
+  "archivo": "r2_esquina_b820.glb",
+  "nombre": "Sillares de la iglesia",
+  "nota": "La esquina con el pórtico está rehecha; el resto del muro es el escaneado.",
+  "sombra_doble": true,
+  "luz_como": "piezas/portico.glb"
+ },
+ {
+  "epocas": [
+   "a770",
+   "b820"
+  ],
+  "certeza": "documentado",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "archivo": "r2_pileta_b820.glb",
+  "nombre": "Pileta y canal del patio",
+  "nota": "Se excavaron los dos; el brocal y el agua son hipótesis.",
+  "luz_como": "monasterio/pileta_canal.glb"
+ },
+ {
+  "archivo": "remate_piedra_d1200.glb",
+  "epocas": [
+   "d1200"
+  ],
+  "certeza": "documentado",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Sillares de la iglesia",
+  "nota": "Donde el escaneo tiene un roto o una junta mal cerrada se ha continuado la piedra con piedra del mismo muro.",
+  "luz_como": "huecos/silleria_d1200.glb"
+ },
+ {
+  "archivo": "remate_puerta_d1200.glb",
+  "epocas": [
+   "d1200"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Puerta",
+  "nota": "La carpintería es una hipótesis.",
+  "luz_como": "huecos/carpinteria_d1200.glb"
+ },
+ {
+  "archivo": "remate_nichos_d1200.glb",
+  "epocas": [
+   "d1200"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Habitación de los arcos, sin bóveda",
+  "nota": "",
+  "luz_como": "piezas/habitacion_arcos_ruina.glb",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "corcho_d1200.glb",
+  "epocas": [
+   "d1200"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Planchas de corcho",
+  "nota": "En un basurero de aquel tiempo salieron muchos trozos de corcho quemado."
+ },
+ {
+  "archivo": "remate_recrecido_d1200.glb",
+  "epocas": [
+   "d1200"
+  ],
+  "certeza": "probable",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Recrecido del ábside",
+  "nota": "",
+  "luz_como": "aldeas/recrecido_d1200.glb"
+ },
+ {
+  "epocas": [
+   "e1911"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "archivo": "remiendos2_piedra_e1911.glb",
+  "nombre": "Sillares de la iglesia",
+  "nota": "Donde el escaneo tiene un roto o una junta mal cerrada se ha continuado la piedra con piedra del mismo muro.",
+  "sombra_doble": true
+ },
+ {
+  "epocas": [
+   "e1911"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "archivo": "remiendos2_arcos_e1911.glb",
+  "nombre": "Escombro",
+  "nota": "El sitio de cada piedra es supuesto.",
+  "luz_como": "e1911/habitacion_arcos.glb"
+ },
+ {
+  "epocas": [
+   "e1911"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "archivo": "remiendos2_cordon_e1911.glb",
+  "nombre": "Establo adosado",
+  "nota": "Remate de mortero viejo contra la fachada; su forma exacta es supuesta.",
+  "luz_como": "e1911/establo.glb",
+  "sin_sombra": true
+ },
+ {
+  "epocas": [
+   "a770"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "archivo": "r2_piedra_a770.glb",
+  "nombre": "Sillares de la iglesia",
+  "nota": "Donde el escaneo tiene un roto o una junta mal cerrada se ha continuado la piedra con piedra del mismo muro.",
+  "sombra_doble": true,
+  "luz_como": "huecos/silleria_a770.glb"
+ },
+ {
+  "epocas": [
+   "a770"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "archivo": "r2_puerta_a770.glb",
+  "nombre": "Puerta",
+  "nota": "Carpintería nueva; la forma de las hojas es una hipótesis.",
+  "luz_como": "huecos/carpinteria_a770.glb"
+ },
+ {
+  "epocas": [
+   "a770"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "archivo": "r2_patio_a770.glb",
+  "nombre": "Pórtico",
+  "nota": "La altura y el tejado del pórtico son una hipótesis.",
+  "luz_como": "monasterio/edificio_norte.glb"
+ },
+ {
+  "archivo": "r2x_silleria.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Sillares de la iglesia",
+  "nota": "Donde el escaneo tiene una junta abierta se ha continuado la piedra.",
+  "sin_sombra": true,
+  "luz_como": "huecos/silleria_c950.glb"
+ },
+ {
+  "archivo": "r2x_puerta_norte.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Puerta",
+  "nota": "Carpintería nueva; la forma de las hojas es una hipótesis.",
+  "sin_sombra": true,
+  "luz_como": "huecos/carpinteria_c950.glb"
+ },
+ {
+  "archivo": "r2x_suelo.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Suelo interior",
+  "nota": "El silo y el aljibe están documentados; el remate de sus bordes es una hipótesis.",
+  "sin_sombra": true,
+  "luz_como": "huecos/suelos_c950.glb"
+ },
+ {
+  "archivo": "r2x_cerca.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Cerca junto a la iglesia",
+  "nota": "La cerca existió; por dónde iba y su altura son una propuesta.",
+  "sin_sombra": true,
+  "luz_como": "aldeas/cerca_c950.glb"
+ },
+ {
+  "epocas": [
+   "b820"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "archivo": "r3_piedra_b820.glb",
+  "nombre": "Sillares de la iglesia",
+  "nota": "Donde el escaneo tiene un roto, una junta mal cerrada o un cable de hoy se ha continuado la piedra con piedra del mismo muro.",
+  "sombra_doble": true,
+  "luz_como": "huecos/silleria_b820.glb"
+ },
+ {
+  "epocas": [
+   "b820"
+  ],
+  "certeza": "documentado",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "archivo": "r3_canal_b820.glb",
+  "nombre": "Pileta y canal del patio",
+  "nota": "Se excavaron los dos; el brocal y el agua son hipótesis.",
+  "luz_como": "monasterio/pileta_canal.glb"
+ },
+ {
+  "epocas": [
+   "b820"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "archivo": "r3_este_b820.glb",
+  "nombre": "Edificio este",
+  "nota": "Los muros del tercio norte y las impostas talladas del portal se excavaron; el resto de la planta es probable, y la altura y los tejados, hipótesis.",
+  "sombra_doble": true,
+  "luz_como": "monasterio/edificio_este.glb"
+ },
+ {
+  "archivo": "r3c_silleria.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Sillares de la iglesia",
+  "nota": "Donde el escaneo tiene una junta abierta se ha continuado la piedra.",
+  "sin_sombra": true,
+  "luz_como": "huecos/silleria_c950.glb"
+ },
+ {
+  "archivo": "r3c_torre.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Torre",
+  "nota": "Hilada que continúa el muro conservado, cuyo canto lleva hoy mortero moderno.",
+  "sin_sombra": true,
+  "luz_como": "piezas/torre_completa.glb"
+ },
+ {
+  "archivo": "r3c_cumbrera.glb",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "documentado",
+  "colision": null,
+  "repite": null,
+  "lejos": 60,
+  "nombre": "Ruinas del monasterio con casas apoyadas",
+  "nota": "El pueblo creció sobre los muros arruinados del monasterio; dónde se apoyaba cada casa es una propuesta.",
+  "sin_sombra": true,
+  "luz_como": "aldeas/ruinas_c950.glb"
+ },
+ {
+  "archivo": "remate_paso_d1200.glb",
+  "epocas": [
+   "d1200"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Paso tapiado",
+  "nota": "Que este paso estuviera cerrado y cómo eran sus piedras es una hipótesis.",
+  "luz_como": "huecos/silleria_d1200.glb"
+ },
+ {
+  "archivo": "remate_arcos_d1200.glb",
+  "epocas": [
+   "d1200"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Habitación de los arcos, sin bóveda",
+  "nota": "",
+  "luz_como": "piezas/habitacion_arcos_ruina.glb",
+  "sin_sombra": true
+ },
+ {
+  "archivo": "remate_dintel_d1200.glb",
+  "epocas": [
+   "d1200"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Habitación sur",
+  "nota": "Donde el escaneo tiene un roto o una junta mal cerrada se ha continuado la piedra con piedra del mismo muro.",
+  "luz_como": "piezas/habitacion_sur.glb"
+ },
+ {
+  "archivo": "piedras_pies_d1200.glb",
+  "epocas": [
+   "d1200"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "nombre": "Piedras caídas",
+  "nota": "Las piedras sueltas junto a la iglesia son una hipótesis.",
+  "luz_como": "aldeas/portico_d1200.glb"
+ },
+ {
+  "epocas": [
+   "e1911"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "archivo": "remiendos3_testero_e1911.glb",
+  "nombre": "Sillares de la iglesia",
+  "nota": "Aquí el muro de hoy tiene un parche liso; en una fotografía que Gómez-Moreno publicó en 1919 (lámina IV) se ven sillares con sus juntas. Se ha rehecho con piedra del mismo muro.",
+  "sombra_doble": true
+ },
+ {
+  "epocas": [
+   "e1911"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "archivo": "remiendos3_torre_e1911.glb",
+  "nombre": "Torre rota",
+  "nota": "Piedras de relleno detrás de la cara; su sitio exacto es supuesto.",
+  "luz_como": "e1911/torre.glb"
+ },
+ {
+  "epocas": [
+   "e1911"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "archivo": "remiendos3_alero_e1911.glb",
+  "nombre": "Cornisa",
+  "nota": "Las fotografías que Gómez-Moreno publicó en 1919 enseñan la cornisa rota y sin tejas; el sitio de cada piedra es supuesto.",
+  "luz_como": "e1911/cubiertas.glb"
+ },
+ {
+  "epocas": [
+   "e1911"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "archivo": "remiendos3_esquina_e1911.glb",
+  "nombre": "Sillares de la iglesia",
+  "nota": "Relleno de una junta mal cerrada del escaneo.",
+  "luz_como": "e1911/habitacion_arcos.glb"
+ },
+ {
+  "epocas": [
+   "e1911"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 260,
+  "archivo": "remiendos3_chimeneas_e1911.glb",
+  "nombre": "Casas de labor",
+  "nota": "El remate de la chimenea es supuesto.",
+  "luz_como": "e1911/casas_labor.glb"
+ },
+ {
+  "epocas": [
+   "e1911"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 60,
+  "archivo": "remiendos3_zanja_e1911.glb",
+  "nombre": "Piedras sueltas",
+  "nota": "El sitio de cada piedra es supuesto.",
+  "sin_sombra": false
+ },
+ {
+  "epocas": [
+   "a770"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "archivo": "r3_tapones_a770.glb",
+  "nombre": "Sillares de la iglesia",
+  "nota": "Donde el escaneo tiene un roto, una junta abierta o un cable de hoy se ha continuado la piedra con piedra del mismo muro.",
+  "sombra_doble": true,
+  "luz_como": "huecos/silleria_a770.glb"
+ },
+ {
+  "epocas": [
+   "a770"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "archivo": "r3_respaldo_a770.glb",
+  "nombre": "Sillares de la iglesia",
+  "nota": "Donde el escaneo tiene un roto, una junta abierta o un cable de hoy se ha continuado la piedra con piedra del mismo muro.",
+  "sombra_doble": true,
+  "luz_como": "huecos/silleria_a770.glb"
+ },
+ {
+  "epocas": [
+   "a770"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "archivo": "r3_piedra_a770.glb",
+  "nombre": "Sillares de la iglesia",
+  "nota": "Donde el escaneo tiene un roto, una junta abierta o un cable de hoy se ha continuado la piedra con piedra del mismo muro.",
+  "sombra_doble": true,
+  "luz_como": "huecos/silleria_a770.glb"
+ },
+ {
+  "epocas": [
+   "a770"
+  ],
+  "certeza": "hipotesis",
+  "colision": "r3_paso_a770_col.glb",
+  "repite": null,
+  "lejos": 0,
+  "archivo": "r3_paso_a770.glb",
+  "nombre": "Suelo interior",
+  "nota": "Las losas del paso son una hipótesis: siguen las de la habitación sur.",
+  "luz_como": "piezas/habitacion_sur.glb"
+ },
+ {
+  "epocas": [
+   "a770"
+  ],
+  "certeza": "documentado",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "archivo": "r3_pileta_a770.glb",
+  "nombre": "Pileta y canal del patio",
+  "nota": "Se excavaron los dos; el brocal y el agua son hipótesis.",
+  "luz_como": "monasterio/pileta_canal.glb"
+ },
+ {
+  "epocas": [
+   "a770"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "archivo": "r3_refectorio_a770.glb",
+  "nombre": "Refectorio",
+  "nota": "El excavador cree que el comedor estaba en este edificio; el sitio de la sala, las mesas y el atril son hipótesis.",
+  "luz_como": "monasterio/edificio_este.glb"
+ },
+ {
+  "epocas": [
+   "a770"
+  ],
+  "certeza": "documentado",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "archivo": "r3_portico_a770.glb",
+  "nombre": "Pórtico",
+  "nota": "La planta y los tres huecos se excavaron; los arcos de herradura y la bóveda son probables, y las alturas, supuestas. No se sabe cuándo se hundió.",
+  "luz_como": "piezas/portico.glb"
+ },
+ {
+  "epocas": [
+   "a770"
+  ],
+  "certeza": "documentado",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "archivo": "r3_presa_a770.glb",
+  "nombre": "Presa IV",
+  "nota": "",
+  "sin_sombra": true
+ },
+ {
+  "epocas": [
+   "a770"
+  ],
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "archivo": "r3_tapa_a770.glb",
+  "nombre": "Sepulcro del brazo sur",
+  "nota": "El nicho con arco se conserva; el sarcófago liso es supuesto. La inscripción se perdió y no la hemos inventado.",
+  "sin_sombra": true,
+  "luz_como": "piezas/arcosolio.glb"
+ },
+ {
+  "epocas": [
+   "a770"
+  ],
+  "certeza": "documentado",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "archivo": "r3_tapia_a770.glb",
+  "nombre": "Muro entre los dos primeros recintos",
+  "nota": "Los cimientos y el paso se excavaron; la altura es hipótesis.",
+  "luz_como": "monasterio/muros_recintos.glb"
+ },
+ {
+  "epocas": [
+   "a770"
+  ],
+  "certeza": "probable",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "archivo": "r3_tejado_a770.glb",
+  "nombre": "Edificio norte y sus pórticos",
+  "nota": "Se excavaron el extremo suroeste y los pilares de granito; el resto de la planta es probable y los alzados, hipótesis. Los propios excavadores dudan del pórtico de madera.",
+  "luz_como": "monasterio/edificio_norte.glb"
+ },
+ {
+  "archivo": "z_comun_e1911.glb",
+  "epocas": [
+   "e1911"
+  ],
+  "nombre": "Sillares de la iglesia",
+  "certeza": "hipotesis",
+  "colision": null,
+  "repite": null,
+  "lejos": 0,
+  "luz_como": "huecos/silleria_e1911.glb",
+  "nota": "Donde el escaneo tiene un roto o una junta mal cerrada se ha continuado la piedra con piedra del mismo muro."
+ }
+]

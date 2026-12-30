@@ -1,0 +1,362 @@
+[
+ {
+  "archivo": "silleria_a770.glb",
+  "epocas": [
+   "a770"
+  ],
+  "colision": "colision_a770.glb",
+  "certeza": "documentado",
+  "nombre": "Sillares de la iglesia",
+  "nota": "Muros reales escaneados; donde había obra moderna se ha continuado la sillería con piedras del propio edificio.",
+  "sombra_doble": true,
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "cubiertas_a770.glb",
+  "epocas": [
+   "a770"
+  ],
+  "colision": null,
+  "certeza": "probable",
+  "nombre": "Cubiertas",
+  "nota": "La pendiente sale de los frontones; la teja está documentada en el monasterio y es probable en la iglesia.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "suelos_a770.glb",
+  "epocas": [
+   "a770"
+  ],
+  "colision": null,
+  "certeza": "documentado",
+  "nombre": "Suelo interior",
+  "nota": "Roca tallada en nave y brazos y losas de granito en coro y ábside: documentado.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "carpinteria_a770.glb",
+  "epocas": [
+   "a770"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Puertas y rejas",
+  "nota": "Las ventanas tuvieron rejas de barrotes y las puertas se cerraban; su dibujo es supuesto.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "silleria_b820.glb",
+  "epocas": [
+   "b820"
+  ],
+  "colision": "colision_b820.glb",
+  "certeza": "documentado",
+  "nombre": "Sillares de la iglesia",
+  "nota": "Muros reales escaneados; donde había obra moderna se ha continuado la sillería con piedras del propio edificio.",
+  "sombra_doble": true,
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "cubiertas_b820.glb",
+  "epocas": [
+   "b820"
+  ],
+  "colision": null,
+  "certeza": "probable",
+  "nombre": "Cubiertas",
+  "nota": "Se hallaron restos de cinco cruces caladas de piedra; que coronaran los tejados es hipótesis. Las tejas son probables.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "suelos_b820.glb",
+  "epocas": [
+   "b820"
+  ],
+  "colision": null,
+  "certeza": "documentado",
+  "nombre": "Suelo interior",
+  "nota": "Suelo de mortero rojizo con cerámica machacada: documentado.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "carpinteria_b820.glb",
+  "epocas": [
+   "b820"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Puertas y rejas",
+  "nota": "Las ventanas tuvieron rejas de barrotes y las puertas se cerraban; su dibujo es supuesto.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "silleria_c950.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": "colision_c950.glb",
+  "certeza": "documentado",
+  "nombre": "Sillares de la iglesia",
+  "nota": "Muros reales escaneados; donde había obra moderna se ha continuado la sillería con piedras del propio edificio.",
+  "sombra_doble": true,
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "cubiertas_c950.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "probable",
+  "nombre": "Cubiertas",
+  "nota": "La pendiente sale de los frontones; la teja está documentada en el monasterio y es probable en la iglesia.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "suelos_c950.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "documentado",
+  "nombre": "Suelo interior",
+  "nota": "El suelo rojizo roto, el silo, el pozo sin agua y el aljibe están documentados; la fecha de los tres últimos es dudosa. El brocal y las losas son supuestos.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "carpinteria_c950.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Puertas y rejas",
+  "nota": "Las ventanas tuvieron rejas de barrotes y las puertas se cerraban; su dibujo es supuesto.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "silleria_d1200.glb",
+  "epocas": [
+   "d1200"
+  ],
+  "colision": "colision_d1200.glb",
+  "certeza": "documentado",
+  "nombre": "Sillares de la iglesia",
+  "nota": "Muros reales escaneados; donde había obra moderna se ha continuado la sillería con piedras del propio edificio.",
+  "sombra_doble": true,
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "cubiertas_d1200.glb",
+  "epocas": [
+   "d1200"
+  ],
+  "colision": null,
+  "certeza": "probable",
+  "nombre": "Cubiertas",
+  "nota": "La pendiente sale de los frontones; la teja está documentada en el monasterio y es probable en la iglesia.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "suelos_d1200.glb",
+  "epocas": [
+   "d1200"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Suelo interior",
+  "nota": "Se ha supuesto de tierra; no consta cómo era entonces.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "carpinteria_d1200.glb",
+  "epocas": [
+   "d1200"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Puertas y rejas",
+  "nota": "Las puertas son supuestas.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "silleria_e1911.glb",
+  "epocas": [
+   "e1911"
+  ],
+  "colision": "colision_e1911.glb",
+  "certeza": "documentado",
+  "nombre": "Sillares de la iglesia",
+  "nota": "Muros reales escaneados; donde había obra moderna se ha continuado la sillería con piedras del propio edificio.",
+  "sombra_doble": true,
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "cubiertas_e1911.glb",
+  "epocas": [
+   "e1911"
+  ],
+  "colision": null,
+  "certeza": "documentado",
+  "nombre": "Cubiertas",
+  "nota": "Documentado en las fotografías que Gómez-Moreno publicó en 1919: sin tejas, con tierra y piedra sobre las bóvedas.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "suelos_e1911.glb",
+  "epocas": [
+   "e1911"
+  ],
+  "colision": null,
+  "certeza": "documentado",
+  "nombre": "Suelo interior",
+  "nota": "Tierra, paja y estiércol: era un establo y así se ve en las fotografías que Gómez-Moreno publicó en 1919.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "carpinteria_e1911.glb",
+  "epocas": [
+   "e1911"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Puertas y rejas",
+  "nota": "La ventana tapiada del brazo sur se ve en las fotografías que Gómez-Moreno publicó en 1919; las puertas son supuestas.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "canales_a770.glb",
+  "epocas": [
+   "a770"
+  ],
+  "colision": null,
+  "certeza": "probable",
+  "nombre": "Cubiertas",
+  "nota": "La pendiente sale de los frontones; la teja está documentada en el monasterio y es probable en la iglesia.",
+  "sin_sombra": true,
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "canales_b820.glb",
+  "epocas": [
+   "b820"
+  ],
+  "colision": null,
+  "certeza": "probable",
+  "nombre": "Cubiertas",
+  "nota": "La pendiente sale de los frontones; la teja está documentada en el monasterio y es probable en la iglesia.",
+  "sin_sombra": true,
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "canales_c950.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "probable",
+  "nombre": "Cubiertas",
+  "nota": "La pendiente sale de los frontones; la teja está documentada en el monasterio y es probable en la iglesia.",
+  "sin_sombra": true,
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "canales_d1200.glb",
+  "epocas": [
+   "d1200"
+  ],
+  "colision": null,
+  "certeza": "probable",
+  "nombre": "Cubiertas",
+  "nota": "La pendiente sale de los frontones; la teja está documentada en el monasterio y es probable en la iglesia.",
+  "sin_sombra": true,
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "silleria_ab.glb",
+  "epocas": [
+   "a770",
+   "b820"
+  ],
+  "colision": "silleria_ab_col.glb",
+  "certeza": "documentado",
+  "nombre": "Sillares de la iglesia",
+  "nota": "Muros reales escaneados; donde había obra moderna o daños posteriores se ha continuado la sillería con piedras del propio edificio.",
+  "sombra_doble": true,
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "silleria_ab_b820.glb",
+  "epocas": [
+   "b820"
+  ],
+  "colision": null,
+  "certeza": "documentado",
+  "nombre": "Sillares de la iglesia",
+  "nota": "El tapiado del fondo de las capillas; las piedras son del propio edificio.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "arreglos_ab.glb",
+  "epocas": [
+   "a770",
+   "b820"
+  ],
+  "colision": null,
+  "certeza": "documentado",
+  "nombre": "Sillares de la iglesia",
+  "nota": "Relleno del muro por detrás de las piedras.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "arreglos_a770.glb",
+  "epocas": [
+   "a770"
+  ],
+  "colision": "arreglos_a770_col.glb",
+  "certeza": "hipotesis",
+  "nombre": "Peldaños de la puerta norte",
+  "nota": "La puerta queda en alto sobre el terreno de la época; los peldaños son hipótesis.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "arreglos_b820.glb",
+  "epocas": [
+   "b820"
+  ],
+  "colision": "arreglos_b820_col.glb",
+  "certeza": "hipotesis",
+  "nombre": "Peldaños de la puerta norte",
+  "nota": "El suelo de la habitación con tumba queda más bajo; los peldaños son hipótesis.",
+  "lejos": 0,
+  "repite": null
+ }
+]

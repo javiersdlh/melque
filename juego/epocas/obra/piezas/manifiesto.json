@@ -1,0 +1,242 @@
+[
+ {
+  "archivo": "portico.glb",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950"
+  ],
+  "colision": "portico_col.glb",
+  "certeza": "documentado",
+  "nombre": "Pórtico",
+  "nota": "La planta y los tres huecos se excavaron; los arcos de herradura y la bóveda son probables, y las alturas, supuestas. No se sabe cuándo se hundió.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "habitacion_sur.glb",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200"
+  ],
+  "colision": "habitacion_sur_col.glb",
+  "certeza": "documentado",
+  "nombre": "Habitación sur",
+  "nota": "Se excavó la planta y se sabe que tenía bóveda de cañón de herradura; la altura y el tejado son supuestos.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "habitacion_arcos.glb",
+  "epocas": [
+   "b820",
+   "c950"
+  ],
+  "colision": "habitacion_arcos_col.glb",
+  "certeza": "documentado",
+  "nombre": "Habitación de los arcos",
+  "nota": "Muros y nichos se conservan; la bóveda es probable, y la altura y el tejado, supuestos. No se sabe con seguridad para qué servía ni cuándo perdió la bóveda.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "habitacion_arcos_ruina.glb",
+  "epocas": [
+   "d1200"
+  ],
+  "colision": "habitacion_arcos_ruina_col.glb",
+  "certeza": "hipotesis",
+  "nombre": "Habitación de los arcos, sin bóveda",
+  "nota": "La sala existió, pero no consta cuándo perdió la bóveda.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "nichos_b820.glb",
+  "epocas": [
+   "b820"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Envoltorios y vasijas de los nichos",
+  "nota": "No se sabe qué guardaban los nichos; quizá huesos o reliquias.",
+  "lejos": 25,
+  "repite": null
+ },
+ {
+  "archivo": "torre_completa.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": "torre_completa_col.glb",
+  "certeza": "probable",
+  "nombre": "Torre sobre el crucero",
+  "nota": "La torre existió, pero su fecha se discute: que ya estuviera hacia 950 es probable. La altura, el pretil y los pisos son supuestos.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "torre_tejadillo.glb",
+  "epocas": [
+   "d1200"
+  ],
+  "colision": "torre_tejadillo_col.glb",
+  "certeza": "probable",
+  "nombre": "Torre",
+  "nota": "La torre existió; lo que se ve hoy de ella se repuso hacia 2000. La altura y el tejado son supuestos, y su fecha se discute.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "cancel_crucero_a770.glb",
+  "epocas": [
+   "a770"
+  ],
+  "colision": "cancel_crucero_a770_col.glb",
+  "certeza": "documentado",
+  "nombre": "Cancel del coro",
+  "nota": "Quedan rozas, bases y trozos de mármol; la altura y el dibujo completo de las placas son supuestos, y las cortinas, probables.",
+  "lejos": 30,
+  "repite": null
+ },
+ {
+  "archivo": "cancel_abside_a770.glb",
+  "epocas": [
+   "a770"
+  ],
+  "colision": "cancel_abside_a770_col.glb",
+  "certeza": "documentado",
+  "nombre": "Cancel del ábside",
+  "nota": "Quedan rozas, bases y trozos de mármol; la altura y el dibujo completo de las placas son supuestos, y las cortinas, probables.",
+  "lejos": 30,
+  "repite": null
+ },
+ {
+  "archivo": "cancel_crucero_b820.glb",
+  "epocas": [
+   "b820"
+  ],
+  "colision": "cancel_crucero_b820_col.glb",
+  "certeza": "documentado",
+  "nombre": "Cancel del coro",
+  "nota": "En la reforma quedó un solo cancel, con un larguero viejo usado de umbral. Las cortinas son probables.",
+  "lejos": 30,
+  "repite": null
+ },
+ {
+  "archivo": "altar_mayor.glb",
+  "epocas": [
+   "a770",
+   "b820"
+  ],
+  "colision": "altar_mayor_col.glb",
+  "certeza": "probable",
+  "nombre": "Altar mayor",
+  "nota": "Se conocen trozos de su pie de mármol y un dibujo de 1788; cómo se montaba es probable y el sitio exacto, supuesto.",
+  "lejos": 30,
+  "repite": null
+ },
+ {
+  "archivo": "altares_capillas.glb",
+  "epocas": [
+   "b820"
+  ],
+  "colision": "altares_capillas_col.glb",
+  "certeza": "documentado",
+  "nombre": "Altares de las capillas",
+  "nota": "Se conoce un soporte, un trozo de columna con hueco para reliquias; del otro, solo la huella redonda. La altura es supuesta.",
+  "lejos": 25,
+  "repite": null
+ },
+ {
+  "archivo": "altar_d1200.glb",
+  "epocas": [
+   "d1200"
+  ],
+  "colision": "altar_d1200_col.glb",
+  "certeza": "hipotesis",
+  "nombre": "Altar con cruz y velas",
+  "nota": "Volvió el culto, pero no conocemos restos de aquel altar.",
+  "lejos": 30,
+  "repite": null
+ },
+ {
+  "archivo": "columnas_abside.glb",
+  "epocas": [
+   "a770",
+   "b820"
+  ],
+  "colision": "columnas_abside_col.glb",
+  "certeza": "documentado",
+  "nombre": "Columnas del ábside",
+  "nota": "Hubo dos columnas a la entrada del ábside; no se sabe si llevaban capiteles, y los lisos que ve son una suposición.",
+  "lejos": 30,
+  "repite": null
+ },
+ {
+  "archivo": "arcosolio.glb",
+  "epocas": [
+   "a770",
+   "b820"
+  ],
+  "colision": "arcosolio_col.glb",
+  "certeza": "hipotesis",
+  "nombre": "Sepulcro del brazo sur",
+  "nota": "El nicho con arco se conserva; el sarcófago liso es supuesto. La inscripción se perdió y no la hemos inventado.",
+  "lejos": 25,
+  "repite": null
+ },
+ {
+  "archivo": "estucos.glb",
+  "epocas": [
+   "a770",
+   "b820"
+  ],
+  "colision": null,
+  "certeza": "documentado",
+  "nombre": "Estucos de los arcos",
+  "nota": "Quedan restos en el arco sur: roleos que salen de una copa y un friso de lises. En los demás arcos son probables.",
+  "lejos": 40,
+  "repite": null
+ },
+ {
+  "archivo": "estucos_rotos.glb",
+  "epocas": [
+   "c950",
+   "d1200"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Restos de estuco",
+  "nota": "Los restos del arco sur son reales; cuánto faltaba ya en esta época no se sabe.",
+  "lejos": 40,
+  "repite": null
+ },
+ {
+  "archivo": "lamparas_monasterio.glb",
+  "epocas": [
+   "a770",
+   "b820"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Lámparas de aceite",
+  "nota": "Una iglesia así necesitaba luz, pero no conocemos ninguna lámpara hallada aquí.",
+  "lejos": 25,
+  "repite": null
+ },
+ {
+  "archivo": "lampara_d1200.glb",
+  "epocas": [
+   "d1200"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Lámpara de aceite",
+  "nota": "No conocemos ninguna lámpara de esta época hallada aquí.",
+  "lejos": 25,
+  "repite": null
+ }
+]

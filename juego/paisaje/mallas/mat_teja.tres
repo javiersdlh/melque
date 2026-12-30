@@ -1,0 +1,15 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://paisaje/sombreadores/teja.gdshader" id="1_dqasy"]
+[ext_resource type="Texture2D" path="res://paisaje/texturas/det_roca.png" id="2_j3cpq"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_dqasy")
+shader_parameter/ruido_tex = ExtResource("2_j3cpq")
+shader_parameter/claro = Color(0.7, 0.6, 0.49, 1)
+shader_parameter/medio = Color(0.6, 0.45, 0.35, 1)
+shader_parameter/oscuro = Color(0.39, 0.34, 0.28, 1)
+shader_parameter/gris = Color(0.46, 0.46, 0.4, 1)
+shader_parameter/grises = 0.34
+shader_parameter/liquen = 0.55

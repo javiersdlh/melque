@@ -1,0 +1,17 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://paisaje/sombreadores/terreno_lejos.gdshader" id="1_n2j8n"]
+[ext_resource type="Texture2D" path="res://paisaje/texturas/det_hierba.png" id="2_v4k6c"]
+[ext_resource type="Texture2D" path="res://paisaje/texturas/orto1.jpg" id="3_lb431"]
+[ext_resource type="Texture2D" path="res://paisaje/texturas/orto2.jpg" id="4_m6pmp"]
+[ext_resource type="Texture2D" path="res://paisaje/texturas/orto3.jpg" id="5_qxtws"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_n2j8n")
+shader_parameter/orto1 = ExtResource("3_lb431")
+shader_parameter/orto2 = ExtResource("4_m6pmp")
+shader_parameter/orto3 = ExtResource("5_qxtws")
+shader_parameter/d_hierba = ExtResource("2_v4k6c")
+shader_parameter/brillo = 1.0
+shader_parameter/tinte = Color(1, 1, 1, 1)

@@ -1,0 +1,6 @@
+{
+	"_ayuda": "version: direccion fija de version.json (en GitHub, https://github.com/USUARIO/REPOSITORIO/releases/latest/download/version.json). archivos: carpeta donde estan las partes; {version} se cambia por la version en que salio cada una (en GitHub, https://github.com/USUARIO/REPOSITORIO/releases/download/v{version}). Vacias, el boton dice que aun no esta configurado.",
+	"version": "https://github.com/javiersdlh/melque/releases/latest/download/version.json",
+	"archivos": "https://github.com/javiersdlh/melque/releases/download/v{version}",
+	"preguntar_desde_mb": 1000
+}

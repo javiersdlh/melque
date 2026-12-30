@@ -1,0 +1,49 @@
+# Se niega todo y se admite solo lo que hace falta: un archivo de otra clase no entra por descuido.
+*
+!*/
+
+# Textos y documentos
+!/README.md
+!/LICENSE
+!/LICENCIAS.md
+!/CREDITOS.md
+!/.gitignore
+!/.gitattributes
+!/docs/imagenes/*.jpg
+!/docs/melque.mp4
+!/docs/CREDITOS_VIDEO.txt
+
+# Código y datos del juego
+!/juego/project.godot
+!/juego/export_presets.cfg
+!/juego/datos/creditos.txt
+!/juego/**/*.gd
+!/juego/**/*.uid
+!/juego/**/*.gdshader
+!/juego/**/*.gdshaderinc
+!/juego/**/*.tscn
+!/juego/**/*.tres
+!/juego/**/*.json
+
+# Nunca, aunque la extensión esté admitida
+.godot/
+.claude/
+.vscode/
+.idea/
+__pycache__/
+/trabajo/
+/fuentes/
+/herramientas/
+/capturas/
+/export*/
+borrador_*
+licencias*.json
+*.local.json
+*credentials*
+*token*
+.env*
+*.pem
+*.key
+*.log
+*.bak
+*.tmp

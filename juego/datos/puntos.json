@@ -1,0 +1,416 @@
+[
+ {
+  "id": "portico",
+  "titulo": "El pórtico perdido",
+  "texto": "El pórtico se abría por tres lados al primer recinto del monasterio, de acceso público. Quedan estos muros bajos, en parte rehechos, y su huella en la fachada: dos franjas rotas a izquierda y derecha de la puerta. Según los excavadores, la iglesia hacía de filtro entre ese recinto y la residencia de la comunidad: los fieles entraban por aquí; los monjes, por puertas propias junto a la cabecera, la zona del altar.",
+  "desacuerdo": "No se sabe cuándo ni por qué se hundió. Luis Caballero, que dirigió las excavaciones, apunta con dudas a un terremoto de fecha desconocida. También cree posible que las entradas tuvieran arcos de herradura.",
+  "interior": false,
+  "fuentes": "L. Caballero Zoreda, «Iglesia y monasterio mozárabes de Santa María de Melque», Urbs Regia 5 (2020), pp. 70, 71, 73 y 77; A. Canto, L. Caballero e I. Rodríguez Casanova, «Santa María de Melque (Toledo): materiales numismáticos», OMNI 9 (2015), p. 335; M. Gómez-Moreno, Iglesias mozárabes (1919), p. 20; J. F. Esteban Lorente, «La metrología y sus consecuencias en las iglesias de la Alta Edad Media española. I», Artigrama 20 (2005), p. 239; Sección longitudinal hacia el sur, dibujo de J. I. Latorre, Wikimedia Commons (CC BY 4.0)",
+  "pos": [
+   0.8,
+   0.73,
+   18.6
+  ],
+  "mira": [
+   0.7,
+   0.9,
+   14
+  ],
+  "marca": [
+   2.6,
+   1.6,
+   16.1
+  ]
+ },
+ {
+  "id": "puerta_oeste",
+  "titulo": "La puerta de los pies",
+  "texto": "En una iglesia, los pies son el extremo opuesto al altar. El gran arco que ve sobre la puerta es un arco de descarga: desvía el peso del muro hacia los lados y alivia el dintel, la pieza horizontal que cubre la entrada. Lo que hoy cierra su hueco es una reparación posterior: un dintel de tres bloques, un arquillo y piedras menudas. No hay portada esculpida.",
+  "desacuerdo": "Se desconoce la fecha de la reparación. Luis Caballero cree que el dintel original cedió, quizá por un terremoto que también habría hundido el pórtico.",
+  "interior": false,
+  "fuentes": "M. Gómez-Moreno, Iglesias mozárabes (1919), p. 20; L. Caballero Zoreda, «Iglesia y monasterio mozárabes de Santa María de Melque», Urbs Regia 5 (2020), p. 73",
+  "pos": [
+   0.4,
+   0.36,
+   14.6
+  ],
+  "mira": [
+   0.4,
+   3.3,
+   11.2
+  ],
+  "marca": [
+   0.4,
+   3.9,
+   11.6
+  ]
+ },
+ {
+  "id": "aparejo",
+  "titulo": "El aparejo de granito",
+  "texto": "El aparejo es la manera de disponer las piedras de un muro. Estos canteros las labraban con regla, pero sin escuadra: por eso las hileras ondulan, se desdoblan y encajan con recortes en ángulo. El granito es local. Para la iglesia se sacó de cantera, escogiendo el más sano; para las dependencias de los monjes bastaron bloques sueltos de la superficie. Los muros rondan 1,40 metros de grosor.",
+  "desacuerdo": "No hay acuerdo sobre la medida que usaron los constructores. Luis Caballero deduce un codo de 0,50 metros y un pie de 0,333; Juan Francisco Esteban Lorente lo rechaza y propone un pie de unos 0,303, contado en pasos de cinco pies.",
+  "interior": false,
+  "fuentes": "L. Caballero Zoreda, «Producciones constructivas y decorativas», Archivo Español de Arqueología 86 (2013), pp. 188 y 191; L. Caballero Zoreda, «Iglesia y monasterio mozárabes de Santa María de Melque», Urbs Regia 5 (2020), pp. 71 y 79; M. Gómez-Moreno, Iglesias mozárabes (1919), p. 18; J. F. Esteban Lorente, «La metrología y sus consecuencias en las iglesias de la Alta Edad Media española. I», Artigrama 20 (2005), p. 241; Medidas tomadas sobre el escaneo de Global Digital Heritage",
+  "pos": [
+   6.8,
+   0.35,
+   9
+  ],
+  "mira": [
+   4.1,
+   1.4,
+   8
+  ],
+  "marca": [
+   4.6,
+   1.94,
+   8.2
+  ]
+ },
+ {
+  "id": "esquinas",
+  "titulo": "Las esquinas redondeadas",
+  "texto": "Observe la esquina: no forma arista, sino que está redondeada, como el cuerpo de una columna. Así son las de los brazos y la zona del altar; las de la nave, en cambio, sí tienen arista. En 1919, Manuel Gómez-Moreno escribió que no recordaba ningún ejemplo igual. El arqueólogo Luis Caballero las considera, junto con las bóvedas y los estucos, indicio de un equipo de origen oriental.",
+  "desacuerdo": "La misma forma sirve para defender dos fechas. Según Caballero, la trajo un taller oriental llegado en el siglo VIII. Barroso, Carrobles y Morín también le ven raíz siria, pero en un edificio visigodo, de entre mediados del siglo VII e inicios del VIII.",
+  "interior": false,
+  "fuentes": "L. Caballero Zoreda, «Iglesia y monasterio mozárabes de Santa María de Melque», Urbs Regia 5 (2020), p. 71; M. Gómez-Moreno, Iglesias mozárabes (1919), p. 24; L. Caballero Zoreda, «Producciones constructivas y decorativas», Archivo Español de Arqueología 86 (2013), pp. 188 y 192; R. Barroso, J. Carrobles y J. Morín, «Vrbs, praetorium, suburbia», Antigüedad y Cristianismo 35-36 (2018-2019), pp. 431-432; Planta de la iglesia, dibujo de J. I. Latorre, Wikimedia Commons (CC BY 4.0)",
+  "pos": [
+   11.2,
+   0.24,
+   4.9
+  ],
+  "mira": [
+   9.8,
+   2,
+   3.2
+  ],
+  "marca": [
+   10.3,
+   1.88,
+   3.8
+  ]
+ },
+ {
+  "id": "ventanas",
+  "titulo": "Ventanas de herradura",
+  "texto": "La iglesia tiene seis ventanas con arco de herradura: una en el ábside, tras el altar; dos al fondo de los brazos; dos en sus muros occidentales, como esta, y una en el muro norte de la nave. Son estrechas por fuera y se abren hacia dentro para repartir la claridad. En origen se cerraban con barrotes. Las rejas de hoy son modernas; el escaneo usado aquí solo recogió la de la nave.",
+  "desacuerdo": "El hueco pequeño que se ve a la izquierda de la ventana no parece original. En 1919, Manuel Gómez-Moreno supuso que se abrió para comunicar con una construcción agregada a la iglesia. No hemos encontrado su fecha.",
+  "interior": false,
+  "fuentes": "L. Caballero Zoreda, «Iglesia y monasterio mozárabes de Santa María de Melque», Urbs Regia 5 (2020), pp. 71, 73 y 75; M. Gómez-Moreno, Iglesias mozárabes (1919), pp. 19-20; Medidas tomadas sobre el escaneo de Global Digital Heritage",
+  "pos": [
+   7.2,
+   0.34,
+   6.6
+  ],
+  "mira": [
+   6.3,
+   2.6,
+   3.4
+  ],
+  "marca": [
+   5.85,
+   2.6,
+   3.8
+  ]
+ },
+ {
+  "id": "torre",
+  "titulo": "La torre sobre el cimborrio",
+  "texto": "Las piedras irregulares que ve sobre la cornisa no son de la iglesia original. Según los excavadores, tras abandonarse el monasterio, en el siglo IX, se formó aquí un poblado islámico que levantó una torre fuerte sobre el cimborrio, el cuerpo elevado del centro. Se desmontó en parte hacia 1970. La actual es una reposición de los arquitectos Pablo Latorre y Leandro Cámara, con piedras originales y otras nuevas.",
+  "desacuerdo": "En 1919, a Manuel Gómez-Moreno le pareció muy probable que fuera del tiempo de los templarios, cuya presencia en la zona está documentada. Los excavadores la sitúan en la etapa islámica, que empieza en la segunda mitad del siglo IX. Rielo y Forte la llaman califal: del siglo X o comienzos del XI.",
+  "interior": false,
+  "fuentes": "A. Canto, L. Caballero e I. Rodríguez Casanova, «Santa María de Melque (Toledo): materiales numismáticos», OMNI 9 (2015), pp. 335-336; L. Caballero Zoreda, «Iglesia y monasterio mozárabes de Santa María de Melque», Urbs Regia 5 (2020), pp. 62, 73, 75 y 84; M. Rielo Ricón y M. Forte Cutillas, «Cincuenta años de investigación en Santa María de Melque», Urbs Regia 8 (2024), p. 65; M. Gómez-Moreno, Iglesias mozárabes (1919), pp. 20-21; Real Academia de Bellas Artes y Ciencias Históricas de Toledo, ficha «Castillo de Montalbán»",
+  "pos": [
+   11,
+   1.43,
+   16.1
+  ],
+  "mira": [
+   2.4,
+   9.4,
+   4.3
+  ],
+  "marca": [
+   3.2,
+   11.3,
+   4.4
+  ]
+ },
+ {
+  "id": "habitacion_trasera",
+  "titulo": "La habitación de los nichos",
+  "texto": "Según los excavadores, este recinto se añadió hacia el año 800, con una obra parecida a la de la iglesia, pero de peor calidad. Para entrar se rompió el muro del brazo norte. Luis Caballero cree que los arquillos de tres de sus paredes sostenían una bóveda, hoy perdida, y cobijaban urnas con los huesos del primer cementerio de los monjes, quizá profanado.",
+  "desacuerdo": "Que fuera un osario es una hipótesis, compartida por Caballero y por Barroso, Carrobles y Morín; para estos no puede precisarse cuándo se añadió. Caballero pensó antes en un claustro, y Esteban Lorente lo llama pórtico. En 1919, según Gómez-Moreno, la gente aún lo llamaba «el cementerio».",
+  "interior": false,
+  "fuentes": "L. Caballero Zoreda, «Iglesia y monasterio mozárabes de Santa María de Melque», Urbs Regia 5 (2020), pp. 63 y 78; R. Barroso, J. Carrobles y J. Morín, «Vrbs, praetorium, suburbia», Antigüedad y Cristianismo 35-36 (2018-2019), p. 432; J. F. Esteban Lorente, «La metrología y sus consecuencias en las iglesias de la Alta Edad Media española. I», Artigrama 20 (2005), p. 238; M. Gómez-Moreno, Iglesias mozárabes (1919), p. 20",
+  "pos": [
+   -5,
+   -0.16,
+   4.6
+  ],
+  "mira": [
+   -7.2,
+   0.8,
+   8.5
+  ],
+  "marca": [
+   -5.6,
+   1.21,
+   7.2
+  ]
+ },
+ {
+  "id": "habitacion_sur",
+  "titulo": "La habitación desaparecida",
+  "texto": "A cada lado de la cabecera, la zona del altar, hubo una habitación. La del norte sigue en pie; esta, ya en ruinas, se desmontó hacia 1965 durante una restauración y solo queda la traza de sus muros. El arco que ve daba al brazo sur y la puerta, al coro, el lugar de los monjes ante el altar. Así, según Luis Caballero, estos entraban sin cruzar la nave de los fieles.",
+  "desacuerdo": "Caballero ha revisado dos de sus ideas. Creía que las dos habitaciones se añadieron después; en 2020 propone un cambio de proyecto durante la misma obra. También admitió, con dudas, que un hueco de este suelo, hoy no visible, fuera una pila bautismal, idea que según él defendió Sally Garen; ahora lo explica como un silo islámico.",
+  "interior": false,
+  "fuentes": "L. Caballero Zoreda, «Iglesia y monasterio mozárabes de Santa María de Melque», Urbs Regia 5 (2020), pp. 62, 69, 71, 72, 76 y 77; L. Caballero Zoreda, M. Fernández Mier y otros, «Notas sobre el complejo productivo de Melque (Toledo)», Archivo Español de Arqueología 72 (1999), pp. 203, 204 y 207; J. F. Esteban Lorente, «La metrología y sus consecuencias en las iglesias de la Alta Edad Media española. I», Artigrama 20 (2005), p. 238",
+  "pos": [
+   8.9,
+   -0.48,
+   -9.9
+  ],
+  "mira": [
+   5.4,
+   0.9,
+   -5.6
+  ],
+  "marca": [
+   5.7,
+   1.1,
+   -7.4
+  ]
+ },
+ {
+  "id": "nave",
+  "titulo": "La nave y sus bóvedas",
+  "texto": "La nave mide unos 4,5 metros de ancho, 7,5 de largo y casi lo mismo de alto. Solo el tercio superior de la curva funciona como verdadera bóveda, con piedras en forma de cuña; más abajo, las hileras de piedra son horizontales y se van acercando. Según Luis Caballero, el primer suelo fue la propia roca, tallada; la tarima de madera es moderna.",
+  "desacuerdo": "Caballero y Esteban Lorente encuentran en las medidas la proporción 3, 4 y 5. Para el primero es un método de trazado; el segundo le suma un sentido cristiano: tres por la Trinidad, cuatro por los Evangelios y cinco como número de la salvación.",
+  "interior": true,
+  "fuentes": "L. Caballero Zoreda, «Iglesia y monasterio mozárabes de Santa María de Melque», Urbs Regia 5 (2020), pp. 63 y 71; L. Caballero Zoreda y M.ª Á. Utrero Agudo, «Una aproximación a las técnicas constructivas de la Alta Edad Media», Arqueología de la Arquitectura 4 (2005), p. 177; J. F. Esteban Lorente, «La metrología y sus consecuencias en las iglesias de la Alta Edad Media española. I», Artigrama 20 (2005), pp. 239 y 241-243; M. Gómez-Moreno, Iglesias mozárabes (1919), p. 15; Medidas tomadas sobre el escaneo de Global Digital Heritage",
+  "pos": [
+   0.1,
+   -0.06,
+   6.2
+  ],
+  "mira": [
+   0,
+   4.6,
+   -3
+  ],
+  "marca": [
+   0,
+   1.54,
+   4
+  ]
+ },
+ {
+  "id": "columnas",
+  "titulo": "Columnas que no lo son",
+  "texto": "Los grandes arcos del crucero, el centro de la iglesia, parecen descansar en columnas. Pero no son piezas sueltas, sino medios cilindros labrados en el propio muro, sin basa ni capitel, el pie y el remate de una columna. Miden algo más de un metro de diámetro; con el estuco que los cubría serían algo más gruesos. En lugar de capitel, una moldura de granito recorre las paredes y marca dónde arrancan arcos y bóvedas.",
+  "desacuerdo": "Se discute de dónde viene la idea. Barroso, Carrobles y Morín creen que imita las columnas de los edificios clásicos, y ven en las esquinas redondeadas de fuera un origen sirio. Caballero, que no explica estas piezas en particular, atribuye la bóveda que sostienen, la del cimborrio, a un taller experto en la técnica oriental.",
+  "interior": true,
+  "fuentes": "R. Barroso, J. Carrobles y J. Morín, «Vrbs, praetorium, suburbia», Antigüedad y Cristianismo 35-36 (2018-2019), p. 431; M. Gómez-Moreno, Iglesias mozárabes (1919), p. 24; J. F. Esteban Lorente, «La metrología y sus consecuencias en las iglesias de la Alta Edad Media española. I», Artigrama 20 (2005), p. 239; L. Caballero Zoreda, «Iglesia y monasterio mozárabes de Santa María de Melque», Urbs Regia 5 (2020), pp. 71 y 86; Medidas tomadas sobre el escaneo de Global Digital Heritage",
+  "pos": [
+   -0.5,
+   0.0,
+   -0.2
+  ],
+  "mira": [
+   -2.5,
+   2.4,
+   -2.8
+  ],
+  "marca": [
+   -1.9,
+   1.7,
+   -2
+  ]
+ },
+ {
+  "id": "cimborrio",
+  "titulo": "El cimborrio",
+  "texto": "El cimborrio es el cuerpo más alto de la iglesia. Se apoya en cuatro arcos de herradura y se cierra con una cúpula de granito, a unos 11 metros del suelo. Luis Caballero y M.ª Ángeles Utrero la llaman cúpula falsa: abajo las hileras de piedra son horizontales y solo el tercio superior funciona como verdadera bóveda. Cuatro óculos, pequeños huecos redondos, se abrieron para darle luz.",
+  "desacuerdo": "Caballero la llama también bóveda baída, media esfera recortada por cuatro muros; Gómez-Moreno, bóveda de aristas, por las que nacen en las esquinas y se borran al subir. Esteban Lorente le ve aspecto bizantino. Caballero piensa en un taller de técnica oriental, aunque admite que en la Siria islámica no hay ejemplos seguros.",
+  "interior": true,
+  "fuentes": "L. Caballero Zoreda y M.ª Á. Utrero Agudo, «Una aproximación a las técnicas constructivas de la Alta Edad Media», Arqueología de la Arquitectura 4 (2005), p. 186; L. Caballero Zoreda, «Iglesia y monasterio mozárabes de Santa María de Melque», Urbs Regia 5 (2020), pp. 66, 71, 80 y 86; M. Gómez-Moreno, Iglesias mozárabes (1919), pp. 23-24; J. F. Esteban Lorente, «La metrología y sus consecuencias en las iglesias de la Alta Edad Media española. I», Artigrama 20 (2005), p. 238; Medidas tomadas sobre el escaneo de Global Digital Heritage",
+  "pos": [
+   0.2,
+   -0.02,
+   0.9
+  ],
+  "mira": [
+   0,
+   10,
+   -0.6
+  ],
+  "marca": [
+   0,
+   6.6,
+   0
+  ]
+ },
+ {
+  "id": "estucos",
+  "titulo": "Los estucos y su cuerda de esparto",
+  "texto": "Sobre la moldura del pilar quedan restos de estuco, una pasta labrada con tallos en espiral, copas y flores de lis. Una cuerda de esparto unía sus partes y pudo fecharse con carbono 14. Combinada con madera quemada del patio del monasterio, da un intervalo de 680 a 773: descarta la fecha de Gómez-Moreno, de 862 a 930, pero no decide si la iglesia es anterior o posterior a la conquista islámica de 711.",
+  "desacuerdo": "Según Luis Caballero, Sally Garen los comparó con los baños islámicos de Jirbat al-Mafyar, en Palestina; él ve allí técnicas parecidas. Barroso, Carrobles y Morín sostienen que el estuco, aunque raro, ya existía en edificios visigodos. Caballero confía menos en el carbono 14 que en la cerámica, de mediados del siglo VIII.",
+  "interior": true,
+  "fuentes": "L. Caballero Zoreda, «Iglesia y monasterio mozárabes de Santa María de Melque», Urbs Regia 5 (2020), pp. 64, 81, 84 y 86; A. Rubinos, «Datación por carbono-14 del yacimiento de Santa María de Melque», Archivo Español de Arqueología 72 (1999), pp. 222 y 224; L. Caballero Zoreda, M. Fernández Mier y otros, «Notas sobre el complejo productivo de Melque (Toledo)», Archivo Español de Arqueología 72 (1999), p. 208; M. Gómez-Moreno, Iglesias mozárabes (1919), p. 27; R. Barroso, J. Carrobles y J. Morín, «Vrbs, praetorium, suburbia», Antigüedad y Cristianismo 35-36 (2018-2019), p. 431",
+  "pos": [
+   1,
+   0.01,
+   -0.9
+  ],
+  "mira": [
+   2.75,
+   4.8,
+   1.85
+  ],
+  "marca": [
+   2.6,
+   4.68,
+   1.5
+  ]
+ },
+ {
+  "id": "arcosolio",
+  "titulo": "El arcosolio del brazo sur",
+  "texto": "Un arcosolio es un nicho bajo un arco, hecho para un sepulcro. Este mide casi tres metros de ancho y uno de profundidad, y debió de acoger un sarcófago, hoy perdido. Según Luis Caballero, los cuatro agujeros que ve arriba, al fondo, sujetaban una inscripción, también perdida, y los fieles venían a venerar al difunto, probablemente el fundador del monasterio. La zona clara y lisa que hay debajo es una restauración.",
+  "desacuerdo": "No se sabe quién fue. Barroso, Carrobles y Morín ven aquí el panteón de un magnate visigodo y proponen a Nicolaus, padre del noble Evantius. Para Caballero es solo una suposición; él fecha el monasterio a mediados del siglo VIII, ya bajo gobierno islámico.",
+  "interior": true,
+  "fuentes": "L. Caballero Zoreda, «Iglesia y monasterio mozárabes de Santa María de Melque», Urbs Regia 5 (2020), pp. 61, 68, 71 y 77; R. Barroso, J. Carrobles y J. Morín, «Vrbs, praetorium, suburbia», Antigüedad y Cristianismo 35-36 (2018-2019), pp. 431-433 y 435; Sección longitudinal hacia el sur, dibujo de J. I. Latorre, Wikimedia Commons (CC BY 4.0); Medidas tomadas sobre el escaneo de Global Digital Heritage",
+  "pos": [
+   5.9,
+   0.02,
+   0.1
+  ],
+  "mira": [
+   9,
+   1.3,
+   0
+  ],
+  "marca": [
+   8.2,
+   1.44,
+   0
+  ]
+ },
+ {
+  "id": "capilla_norte",
+  "titulo": "La capilla norte y su altar",
+  "texto": "Esto fue primero un paso y después una capilla. Según los excavadores, en una reforma de hacia el año 800 se cerraron este y su gemelo del brazo sur para colocar altares: con el principal, la iglesia llegó a tener tres. El pilar que ve, un trozo de columna romana de mármol blanco, sostenía la mesa de uno de ellos. El hueco tallado arriba, el lóculo, guardaba reliquias.",
+  "desacuerdo": "Puede que el pilar no estuviera justo aquí. La excavación halló en las dos capillas laterales la huella redonda de un altar. Luis Caballero lo presenta como el altar de esta capilla; Isaac Sastre solo dice que, por su forma, correspondería a una de las dos.",
+  "interior": true,
+  "fuentes": "L. Caballero Zoreda, «Iglesia y monasterio mozárabes de Santa María de Melque», Urbs Regia 5 (2020), pp. 69, 74, 78 y 79; I. Sastre de Diego, «El altar cristiano en época visigoda», Urbs Regia 8 (2024), pp. 45-46; M. Rielo Ricón y M. Forte Cutillas, «Cincuenta años de investigación en Santa María de Melque», Urbs Regia 8 (2024), p. 62",
+  "pos": [
+   -5.6,
+   -0.02,
+   -0.6
+  ],
+  "mira": [
+   -5.7,
+   0.85,
+   -3.4
+  ],
+  "marca": [
+   -5.7,
+   1.1,
+   -3.2
+  ]
+ },
+ {
+  "id": "abside",
+  "titulo": "El ábside de herradura",
+  "texto": "El ábside es el espacio del altar. Este dibuja una herradura en planta, aunque por fuera el muro es recto, y se cubre con una bóveda de cuarto de esfera. Su arco de entrada se apoyaba en dos columnas, probablemente reutilizadas de otro edificio, que alguien arrancó con cuidado para usarlas de nuevo. Esteban Lorente ve en el trazado un triángulo equilátero, símbolo de la Trinidad.",
+  "desacuerdo": "Según Esteban Lorente, esta forma fue una de las razones de Gómez-Moreno para creer la iglesia mozárabe, es decir, obra de cristianos bajo gobierno islámico. Luis Caballero la defendió como visigoda, del siglo VII, y Palol juzgó «muy atrevidas» sus conclusiones. Desde 1994, Caballero la sitúa en el siglo VIII y también la llama mozárabe.",
+  "interior": true,
+  "fuentes": "L. Caballero Zoreda, «Iglesia y monasterio mozárabes de Santa María de Melque», Urbs Regia 5 (2020), pp. 61, 62, 64, 71 y 80; L. Caballero Zoreda, «Producciones constructivas y decorativas», Archivo Español de Arqueología 86 (2013), pp. 192 y 194; J. F. Esteban Lorente, «La metrología y sus consecuencias en las iglesias de la Alta Edad Media española. I», Artigrama 20 (2005), pp. 237-239 y 242; M. Gómez-Moreno, Iglesias mozárabes (1919), p. 23",
+  "pos": [
+   -0.1,
+   0.06,
+   -6
+  ],
+  "mira": [
+   -0.4,
+   2.6,
+   -12
+  ],
+  "marca": [
+   -0.35,
+   1.8,
+   -9.6
+  ]
+ },
+ {
+  "id": "canceles",
+  "titulo": "Los canceles",
+  "texto": "Aquí hubo un cancel, una barrera de placas de mármol y armazón de madera, quizá con cortinas. Cerraba el coro, el lugar de los monjes ante el altar. Al rehacerlo, hacia el año 800 según Luis Caballero, se aprovechó como umbral una barra de mármol anterior, con una cruz y una vid cargada de racimos. Alejandro Villa cree probable que las piezas salieran de un taller de Mérida, en la segunda mitad del siglo VIII.",
+  "desacuerdo": "Barroso, Carrobles y Morín comparan estas piezas con otras toledanas del siglo VII y las usan para defender la fecha visigoda. Caballero responde que ese repertorio no se conoce en los talleres de Toledo y que las pocas piezas parecidas halladas en la ciudad llegaron de fuera.",
+  "interior": true,
+  "fuentes": "L. Caballero Zoreda, «Iglesia y monasterio mozárabes de Santa María de Melque», Urbs Regia 5 (2020), pp. 63, 74, 78, 80, 82 y 85; L. Caballero Zoreda, «Producciones constructivas y decorativas», Archivo Español de Arqueología 86 (2013), p. 194; M. Rielo Ricón y M. Forte Cutillas, «Cincuenta años de investigación en Santa María de Melque», Urbs Regia 8 (2024), pp. 61-62; R. Barroso, J. Carrobles y J. Morín, «Vrbs, praetorium, suburbia», Antigüedad y Cristianismo 35-36 (2018-2019), p. 432",
+  "pos": [
+   0,
+   0.01,
+   -1
+  ],
+  "mira": [
+   0,
+   1.1,
+   -5
+  ],
+  "marca": [
+   -0.1,
+   1,
+   -2.8
+  ]
+ },
+ {
+  "id": "cerca_muralla",
+  "titulo": "Muralla, cerca y cementerios",
+  "texto": "Según los excavadores, estos cimientos son de la muralla que defendió la iglesia y el acceso a la residencia monástica hacia el año 800, tras una agresión. Eran dos muros con tierra entre ambos, un torreón y una puerta con rastrillos, rejas que caían desde arriba. Más antigua es la cerca que rodeaba la finca, de 25 a 29 hectáreas. Junto a la iglesia se sucedieron cinco cementerios, del monástico a los cristianos medievales.",
+  "desacuerdo": "La finca mide unas 29 hectáreas según Caballero y Fernández Mier (1999), algo más de 26 según Canto, Caballero y Rodríguez Casanova (2015) y unas 25 según Barroso, Carrobles y Morín. Los dos primeros trabajos tampoco coinciden al fechar la cerca que rodeó la iglesia tras la conquista cristiana: siglo XIV o siglo XIII.",
+  "interior": false,
+  "fuentes": "L. Caballero Zoreda, «Iglesia y monasterio mozárabes de Santa María de Melque», Urbs Regia 5 (2020), pp. 70, 78 y 87; A. Canto, L. Caballero e I. Rodríguez Casanova, «Santa María de Melque (Toledo): materiales numismáticos», OMNI 9 (2015), p. 335; L. Caballero Zoreda, M. Fernández Mier y otros, «Notas sobre el complejo productivo de Melque (Toledo)», Archivo Español de Arqueología 72 (1999), pp. 202 y 209; R. Barroso, J. Carrobles y J. Morín, «Vrbs, praetorium, suburbia», Antigüedad y Cristianismo 35-36 (2018-2019), p. 431; Planta de la zona residencial, Wikimedia Commons (CC BY 4.0)",
+  "pos": [
+   5.6,
+   0.53,
+   14.6
+  ],
+  "mira": [
+   8.6,
+   0.4,
+   15.6
+  ],
+  "marca": [
+   8.3,
+   1.5,
+   15.2
+  ]
+ },
+ {
+  "id": "presas",
+  "titulo": "Las cinco presas",
+  "texto": "En los arroyos de Melque y de las Zorras, que rodean la meseta de la iglesia, se construyeron cinco presas de mampostería, hoy arruinadas. Aquí empieza la más cercana, Melque IV: la franja clara que va hacia la ladera de enfrente es su muro, tal como sale en la fotografía aérea del Instituto Geográfico Nacional que cubre este paisaje. Mide unos 60 metros y por un lado aún conserva más de 9,5 de altura, que este paisaje no reproduce. Durante años se creyeron romanas. Marisa Barahona vincula Melque I y IV, las de aguas arriba, al primer monasterio, a mediados del siglo VIII.",
+  "desacuerdo": "Según Barahona, Ortega y otros (2016) propusieron fechas entre los siglos VII y XVI; ella critica su método. Caballero creyó al principio que las del arroyo de las Zorras eran posteriores, pero en 2020 escribe que eso ya no se acepta. Él asocia las presas al regadío; Barahona descarta un gran regadío y sugiere, como hipótesis, el ganado.",
+  "interior": false,
+  "fuentes": "M. Barahona Oviedo, «Tecnología hidráulica y construcción de presas en Melque», Archivo Español de Arqueología 93 (2020), pp. 251-253, 258, 263 y 269-271; L. Caballero Zoreda, «Iglesia y monasterio mozárabes de Santa María de Melque», Urbs Regia 5 (2020), pp. 70 y 76; L. Caballero Zoreda, M. Fernández Mier y otros, «Notas sobre el complejo productivo de Melque (Toledo)», Archivo Español de Arqueología 72 (1999), p. 212; M. Rielo Ricón y M. Forte Cutillas, «Cincuenta años de investigación en Santa María de Melque», Urbs Regia 8 (2024), p. 63; Planta con la cerca, las presas y la iglesia, Wikimedia Commons (CC BY 4.0)",
+  "pos": [
+   -76,
+   -10.07,
+   -10
+  ],
+  "mira": [
+   -100,
+   -14.1,
+   6
+  ],
+  "marca": [
+   -78.1,
+   -9.1,
+   -8.2
+  ]
+ }
+]

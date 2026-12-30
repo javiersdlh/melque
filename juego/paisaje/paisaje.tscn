@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://paisaje/paisaje.gd" id="1_xsveu"]
+[ext_resource type="PackedScene" path="res://paisaje/terreno.scn" id="2_m36a6"]
+[ext_resource type="PackedScene" path="res://paisaje/edificios.scn" id="3_ff7h5"]
+[ext_resource type="PackedScene" path="res://paisaje/vegetacion.scn" id="4_dvyxq"]
+[ext_resource type="PackedScene" path="res://paisaje/colision.scn" id="5_hoa8m"]
+
+[node name="Paisaje" type="Node3D" unique_id=1174706720]
+script = ExtResource("1_xsveu")
+
+[node name="Terreno" type="Node3D" parent="." unique_id=723455077 instance=ExtResource("2_m36a6")]
+
+[node name="Edificios" type="Node3D" parent="." unique_id=1862036745 instance=ExtResource("3_ff7h5")]
+
+[node name="Vegetacion" type="Node3D" parent="." unique_id=1655971064 instance=ExtResource("4_dvyxq")]
+
+[node name="Colision" type="Node3D" parent="." unique_id=1845989088 instance=ExtResource("5_hoa8m")]

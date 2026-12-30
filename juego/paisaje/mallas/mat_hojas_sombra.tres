@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://paisaje/sombreadores/hojas_sombra.gdshader" id="1_ygiud"]
+[ext_resource type="Texture2D" path="res://paisaje/texturas/ramillas.png" id="2_kmgv1"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_ygiud")
+shader_parameter/color_tex = ExtResource("2_kmgv1")

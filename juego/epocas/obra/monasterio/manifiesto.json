@@ -1,0 +1,289 @@
+[
+ {
+  "archivo": "edificio_este.glb",
+  "epocas": [
+   "a770",
+   "b820"
+  ],
+  "colision": "edificio_este_col.glb",
+  "certeza": "probable",
+  "nombre": "Edificio este del monasterio",
+  "nota": "Los muros del tercio norte y las impostas talladas del portal se excavaron; el resto de la planta es probable, y la altura y los tejados, hipótesis.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "refectorio.glb",
+  "epocas": [
+   "a770",
+   "b820"
+  ],
+  "colision": "refectorio_col.glb",
+  "certeza": "hipotesis",
+  "nombre": "Refectorio",
+  "nota": "El excavador cree que el comedor estaba en este edificio; el sitio de la sala, las mesas y el atril son hipótesis.",
+  "lejos": 70,
+  "repite": null
+ },
+ {
+  "archivo": "edificio_norte.glb",
+  "epocas": [
+   "a770",
+   "b820"
+  ],
+  "colision": "edificio_norte_col.glb",
+  "certeza": "probable",
+  "nombre": "Edificio norte y sus pórticos",
+  "nota": "Se excavaron el extremo suroeste y los pilares de granito; el resto de la planta es probable y los alzados, hipótesis. Los propios excavadores dudan del pórtico de madera.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "dormitorio.glb",
+  "epocas": [
+   "a770",
+   "b820"
+  ],
+  "colision": "dormitorio_col.glb",
+  "certeza": "hipotesis",
+  "nombre": "Dormitorio",
+  "nota": "Que en este edificio se durmiera es idea del excavador; el sitio, los jergones y las mantas son hipótesis.",
+  "lejos": 60,
+  "repite": null
+ },
+ {
+  "archivo": "recinto_servicios.glb",
+  "epocas": [
+   "a770",
+   "b820"
+  ],
+  "colision": "recinto_servicios_col.glb",
+  "certeza": "probable",
+  "nombre": "Tercer recinto: servicios",
+  "nota": "Se excavó el lado norte; el resto del trazado es probable. Los usos y las alturas son hipótesis.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "cocina.glb",
+  "epocas": [
+   "a770",
+   "b820"
+  ],
+  "colision": "cocina_col.glb",
+  "certeza": "hipotesis",
+  "nombre": "Cocina y horno",
+  "nota": "Hubo un recinto de servicios; que la cocina y el horno estuvieran aquí es hipótesis.",
+  "lejos": 60,
+  "repite": null
+ },
+ {
+  "archivo": "ala_sureste.glb",
+  "epocas": [
+   "a770",
+   "b820"
+  ],
+  "colision": "ala_sureste_col.glb",
+  "certeza": "probable",
+  "nombre": "Muro sureste",
+  "nota": "Solo se conoce el arranque; el trazado es probable, y el cierre hasta el primer recinto, hipótesis.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "muros_recintos.glb",
+  "epocas": [
+   "a770"
+  ],
+  "colision": "muros_recintos_col.glb",
+  "certeza": "documentado",
+  "nombre": "Muro entre los dos primeros recintos",
+  "nota": "Los cimientos y el paso se excavaron; la altura es hipótesis.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "muros_recintos_b.glb",
+  "epocas": [
+   "b820"
+  ],
+  "colision": "muros_recintos_b_col.glb",
+  "certeza": "documentado",
+  "nombre": "Muro entre recintos, con el paso estrechado",
+  "nota": "Los cimientos y el paso estrecho se excavaron; la altura es hipótesis.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "tapia_primer_recinto.glb",
+  "epocas": [
+   "a770"
+  ],
+  "colision": "tapia_primer_recinto_col.glb",
+  "certeza": "probable",
+  "nombre": "Tapia del primer recinto",
+  "nota": "Solo se comprobó una esquina; la altura y las puertas son hipótesis.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "tapia_caida.glb",
+  "epocas": [
+   "b820"
+  ],
+  "colision": "tapia_caida_col.glb",
+  "certeza": "probable",
+  "nombre": "Tapia abandonada",
+  "nota": "Consta que el primer recinto se abandonó; el aspecto de la ruina es hipótesis.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "pileta_canal.glb",
+  "epocas": [
+   "a770",
+   "b820"
+  ],
+  "colision": "pileta_canal_col.glb",
+  "certeza": "documentado",
+  "nombre": "Pileta y canal del patio",
+  "nota": "Se excavaron los dos; el brocal y el agua son hipótesis.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "tumbas_a.glb",
+  "epocas": [
+   "a770"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Primeras tumbas",
+  "nota": "Las tumbas existen; que estas ya estuvieran hacia 770 es hipótesis.",
+  "lejos": 90,
+  "repite": null
+ },
+ {
+  "archivo": "ajuar.glb",
+  "epocas": [
+   "a770",
+   "b820"
+  ],
+  "colision": "ajuar_col.glb",
+  "certeza": "hipotesis",
+  "nombre": "Objetos de la vida diaria",
+  "nota": "Leña, cántaros, aperos y ropa tendida: hipótesis para dar vida al patio.",
+  "lejos": 60,
+  "repite": null
+ },
+ {
+  "archivo": "sillares_obra.glb",
+  "epocas": [
+   "a770"
+  ],
+  "colision": "sillares_obra_col.glb",
+  "certeza": "hipotesis",
+  "nombre": "Sillares por labrar",
+  "nota": "El monasterio se acababa de construir; este tajo de cantero es hipótesis.",
+  "lejos": 70,
+  "repite": null
+ },
+ {
+  "archivo": "muralla.glb",
+  "epocas": [
+   "b820"
+  ],
+  "colision": "muralla_col.glb",
+  "certeza": "documentado",
+  "nombre": "Muralla y puerta de rastrillos",
+  "nota": "Los dos muros, la puerta de doble rastrillo y el torreón se excavaron; el adarve, las almenas y todas las alturas son hipótesis de los dibujos de los excavadores.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "guardia.glb",
+  "epocas": [
+   "b820"
+  ],
+  "colision": "guardia_col.glb",
+  "certeza": "documentado",
+  "nombre": "Escalera y cuerpo de guardia",
+  "nota": "Se hallaron los arranques; el alzado es hipótesis.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "tapias_patio.glb",
+  "epocas": [
+   "b820"
+  ],
+  "colision": "tapias_patio_col.glb",
+  "certeza": "documentado",
+  "nombre": "Tapias del patio",
+  "nota": "La planta se excavó; la altura, el paso y las prolongaciones son hipótesis.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "habitacion_tumba.glb",
+  "epocas": [
+   "b820"
+  ],
+  "colision": "habitacion_tumba_col.glb",
+  "certeza": "documentado",
+  "nombre": "Habitación con tumba",
+  "nota": "La planta y la tumba se excavaron; las paredes y el tejado son hipótesis.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "torre_abside.glb",
+  "epocas": [
+   "b820"
+  ],
+  "colision": "torre_abside_col.glb",
+  "certeza": "probable",
+  "nombre": "Torre junto al ábside",
+  "nota": "La planta y el relleno macizo se excavaron; que fuera una torre es probable, y su altura y la galería de madera, hipótesis.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "soportal.glb",
+  "epocas": [
+   "b820"
+  ],
+  "colision": "soportal_col.glb",
+  "certeza": "documentado",
+  "nombre": "Soportal con tumba",
+  "nota": "La planta y la tumba se excavaron; los postes y el tejado son hipótesis.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "cementerio.glb",
+  "epocas": [
+   "b820"
+  ],
+  "colision": "cementerio_col.glb",
+  "certeza": "documentado",
+  "nombre": "Cementerio de los monjes",
+  "nota": "Las tumbas y la cerca baja se excavaron; la altura de la cerca y la fosa abierta son hipótesis.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "ropa_tendida.glb",
+  "epocas": [
+   "a770",
+   "b820"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Ropa tendida",
+  "nota": "Leña, cántaros, aperos y ropa tendida: hipótesis para dar vida al patio.",
+  "lejos": 60,
+  "repite": null,
+  "sin_sombra": true
+ }
+]

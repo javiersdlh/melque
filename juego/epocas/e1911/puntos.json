@@ -1,0 +1,247 @@
+[
+ {
+  "id": "e1911/gomez_moreno",
+  "titulo": "El hombre de blanco del tejado",
+  "certeza": "documentado",
+  "texto": "Ese hombre de blanco es Manuel Gómez-Moreno, el historiador que en 1919 publicó fotografías de esta iglesia en su libro Iglesias mozárabes. En una de ellas aparece así, subido a la cubierta. Lo acompañan otros tres hombres: dos sentados en lo alto y uno al pie del ábside. A él lo identificó Luis Caballero.",
+  "desacuerdo": "Los sitios están calculados sobre esa fotografía (lámina II del libro), con un margen de más de un metro. No sabemos quiénes eran los otros tres. La cámara de placas es una suposición. Las personas que ve son una recreación.",
+  "interior": false,
+  "fuentes": "M. Gómez-Moreno, Iglesias mozárabes (1919), pp. 14-27 y láms. II-IX; L. Caballero Zoreda, «Iglesia y monasterio mozárabes de Santa María de Melque», Urbs Regia 5 (2020), pp. 72-73",
+  "pos": [
+   10.2,
+   0.68,
+   -12.4
+  ],
+  "mira": [
+   3.1,
+   7.8,
+   -5.4
+  ],
+  "marca": [
+   9.2,
+   2.68,
+   -11
+  ]
+ },
+ {
+  "id": "e1911/torre_rota",
+  "imagen": {"archivo": "res://datos/fotos/lamperez_exterior.jpg", "pie": "La iglesia con la torre rota, vista desde el suroeste, a comienzos del siglo XX. Fotografía de Vicente Lampérez (1861-1923), publicada en su Historia de la arquitectura cristiana española en la Edad Media, tomo I (edición de 1930). Dominio público."},
+  "titulo": "La torre rota",
+  "certeza": "documentado",
+  "texto": "De la torre quedaba una esquina en punta, de unos 17 metros de alto, y muros en escalera. El lado de poniente había caído casi entero. Las fotografías que Manuel Gómez-Moreno publicó en 1919 en su libro Iglesias mozárabes muestran también cruces blancas pintadas y manchas de cal junto a las ventanas redondas del cuerpo central.",
+  "desacuerdo": "Las alturas están medidas sobre las fotografías del libro de Gómez-Moreno, con un margen de unos 70 centímetros.",
+  "interior": false,
+  "fuentes": "M. Gómez-Moreno, Iglesias mozárabes (1919), láms. II-IX; L. Caballero Zoreda, «Iglesia y monasterio mozárabes de Santa María de Melque», Urbs Regia 5 (2020), pp. 72-73; V. Lampérez, Historia de la arquitectura cristiana española en la Edad Media, tomo I (2.ª ed., 1930), fig. 99",
+  "pos": [
+   13.5,
+   0.45,
+   6.5
+  ],
+  "mira": [
+   1.5,
+   13.5,
+   0
+  ],
+  "marca": [
+   12,
+   2.43,
+   7.6
+  ]
+ },
+ {
+  "id": "e1911/cubiertas",
+  "titulo": "Hierba en las bóvedas",
+  "certeza": "documentado",
+  "texto": "No quedaban tejas. Sobre las bóvedas había tierra, piedra suelta y hierba seca, y el muro del brazo sur había perdido su frontón. También el suelo de fuera estaba más alto que hoy: los rellenos que retiraron los arqueólogos en 1994 y 1995 llegaban a los dos metros.",
+  "desacuerdo": "Cuánto subía el suelo en cada lado es una estimación nuestra. La hemos hecho sobre una fotografía que Gómez-Moreno publicó en 1919, tomando a un hombre como escala.",
+  "interior": false,
+  "fuentes": "M. Gómez-Moreno, Iglesias mozárabes (1919), láms. II-V; L. Caballero Zoreda y M. Fernández Mier, Archivo Español de Arqueología 72 (1999), p. 199",
+  "pos": [
+   17.5,
+   0.73,
+   -1.5
+  ],
+  "mira": [
+   6.5,
+   7,
+   0
+  ],
+  "marca": [
+   16.2,
+   2.6,
+   -2.8
+  ]
+ },
+ {
+  "id": "e1911/puerta",
+  "titulo": "La puerta del establo",
+  "certeza": "documentado",
+  "texto": "La puerta de los pies era la entrada de un establo. A la izquierda se apoyaba otro, con tejado propio; según Manuel Gómez-Moreno, el arquitecto Vicente Lampérez había llegado a fotografiar la fachada sin él. En el muro quedaban la marca en zigzag de un tejado anterior y las dos franjas rotas del pórtico perdido.",
+  "desacuerdo": "Las medidas del establo pequeño son una hipótesis.",
+  "interior": false,
+  "fuentes": "M. Gómez-Moreno, Iglesias mozárabes (1919), p. 20 y láms. III y V",
+  "pos": [
+   1.8,
+   0.66,
+   18.6
+  ],
+  "mira": [
+   0.45,
+   2.6,
+   11.2
+  ],
+  "marca": [
+   2.6,
+   2.36,
+   16.6
+  ]
+ },
+ {
+  "id": "e1911/pesebre",
+  "imagen": {"archivo": "res://datos/fotos/lamperez_interior.jpg", "pie": "El centro de la iglesia a comienzos del siglo XX. Lo blanco con separaciones de abajo a la izquierda parece el pesebre. Fotografía de Vicente Lampérez (1861-1923), publicada en su Historia de la arquitectura cristiana española en la Edad Media, tomo I (edición de 1930). Dominio público."},
+  "titulo": "Un pesebre en el crucero",
+  "certeza": "documentado",
+  "texto": "En el centro de la iglesia había un pesebre corrido y encalado para los animales. Las paredes tenían manchas de cal y las bóvedas estaban ennegrecidas. «Sólo en gracia de esta utilidad se ha mantenido el edificio», escribió Manuel Gómez-Moreno.",
+  "desacuerdo": "El pesebre se ve en una fotografía que Manuel Gómez-Moreno publicó en 1919 en su libro Iglesias mozárabes (lámina VI); su sitio exacto y las mulas son probables. Las personas que ve son una recreación.",
+  "interior": true,
+  "fuentes": "M. Gómez-Moreno, Iglesias mozárabes (1919), p. 15 y láms. VI y VII; V. Lampérez, Historia de la arquitectura cristiana española en la Edad Media, tomo I (2.ª ed., 1930), fig. 102",
+  "pos": [
+   0.3,
+   0.0,
+   5.2
+  ],
+  "mira": [
+   0,
+   1.0,
+   1.5
+  ],
+  "marca": [
+   1.7,
+   1.7,
+   4.4
+  ]
+ },
+ {
+  "id": "e1911/coro",
+  "imagen": {"archivo": "res://datos/fotos/lamperez_interior.jpg", "pie": "El arco del coro, a la izquierda, cerrado por un muro con una puerta pequeña, a comienzos del siglo XX. Fotografía de Vicente Lampérez (1861-1923), publicada en su Historia de la arquitectura cristiana española en la Edad Media, tomo I (edición de 1930). Dominio público."},
+  "titulo": "El coro, tapiado",
+  "certeza": "documentado",
+  "texto": "Un muro revocado cerraba el arco del coro casi hasta donde empieza la curva. Tenía una puerta pequeña a la derecha y, encima, un montón de ramas. La antigua imagen de la Virgen se había llevado a La Puebla de Montalbán.",
+  "desacuerdo": "No sabemos qué se guardaba detrás. Hemos hecho la puerta algo mayor que la que se ve en una fotografía publicada por Gómez-Moreno en 1919 (lámina VI) para que pueda usted pasar.",
+  "interior": true,
+  "fuentes": "M. Gómez-Moreno, Iglesias mozárabes (1919), p. 15 y lám. VI; V. Lampérez, Historia de la arquitectura cristiana española en la Edad Media, tomo I (2.ª ed., 1930), fig. 102",
+  "pos": [
+   0.9,
+   0.0,
+   -0.7
+  ],
+  "mira": [
+   0.3,
+   1.8,
+   -2.6
+  ],
+  "marca": [
+   1.6,
+   2.1,
+   -1.6
+  ]
+ },
+ {
+  "id": "e1911/pajar",
+  "titulo": "El pajar",
+  "certeza": "documentado",
+  "texto": "Uno de los brazos de la iglesia estaba cerrado con piedras y tablones, y entre las tablas asomaba la paja. Lo prueba una fotografía que Manuel Gómez-Moreno publicó en 1919 en su libro Iglesias mozárabes, y las piedras que se ven en ella coinciden con las del brazo sur.",
+  "desacuerdo": "Nada de lo que hemos leído dice qué brazo era. Lo del sur es una deducción nuestra, hecha al comparar esa fotografía (lámina VII del libro) con la iglesia. La fotografía no enseña la parte baja del muro, que es supuesta. Las personas que ve son una recreación.",
+  "interior": true,
+  "fuentes": "M. Gómez-Moreno, Iglesias mozárabes (1919), p. 15 y lám. VII",
+  "pos": [
+   0.5,
+   0.0,
+   0.1
+  ],
+  "mira": [
+   2.55,
+   2.1,
+   0.05
+  ],
+  "marca": [
+   2.15,
+   2.15,
+   0.8
+  ]
+ },
+ {
+  "id": "e1911/arcos",
+  "titulo": "«El cementerio»",
+  "certeza": "documentado",
+  "texto": "Así se llamaba aún la sala de los arcos. No tenía techo y estaba llena de escombro hasta el arranque de los arquillos. En una fotografía que Manuel Gómez-Moreno publicó en 1919 en su libro Iglesias mozárabes hay dos hombres sentados sobre las piedras.",
+  "desacuerdo": "Gómez-Moreno pensaba que debió de ser un cementerio; Luis Caballero propone un osario, un lugar para guardar huesos. El sitio de los dos hombres es aproximado. Las personas que ve son una recreación.",
+  "interior": false,
+  "fuentes": "M. Gómez-Moreno, Iglesias mozárabes (1919), p. 20 y láms. III y IX; L. Caballero Zoreda, «Iglesia y monasterio mozárabes de Santa María de Melque», Urbs Regia 5 (2020), p. 78",
+  "pos": [
+   -12,
+   0.96,
+   7.4
+  ],
+  "mira": [
+   -6.5,
+   1.8,
+   7.4
+  ],
+  "marca": [
+   -11,
+   3.16,
+   8.8
+  ]
+ },
+ {
+  "id": "e1911/casas",
+  "imagen": {"archivo": "res://datos/fotos/aerea_1956_casas.jpg", "pie": "Melque en una fotografía aérea del vuelo que el ejército estadounidense hizo sobre España en 1956-1957. El norte está arriba; en amarillo, el contorno aproximado de la iglesia. Obra derivada de Orto-AMS 1956-1957 CC-BY 4.0 ejercito.defensa.gob.es"},
+  "titulo": "Las casas de labor",
+  "certeza": "probable",
+  "texto": "Aquí vivían y trabajaban labradores. Está documentado que las casas se usaron al menos hasta comienzos del siglo XX; su planta es probable, porque la hemos tomado de una fotografía aérea que hizo el ejército estadounidense en su vuelo de 1956-1957 sobre España. Las eras, donde se trillaba el trigo en verano, quedan al sur.",
+  "desacuerdo": "No sabemos si en 1911 había las mismas construcciones que en 1956. Las personas que ve son una recreación.",
+  "interior": false,
+  "fuentes": "L. Caballero Zoreda y M. Fernández Mier, Archivo Español de Arqueología 72 (1999), p. 217; P. Guerrero Ventas, Por tierras de Montalbán (1988), p. 7; Fotografía aérea del vuelo americano, serie B: Orto-AMS 1956-1957 CC-BY 4.0 ejercito.defensa.gob.es",
+  "pos": [
+   3.2,
+   2.21,
+   34
+  ],
+  "mira": [
+   12,
+   1.8,
+   36
+  ],
+  "marca": [
+   4.4,
+   4.12,
+   32.6
+  ]
+ },
+ {
+  "id": "e1911/presa_v",
+  "imagen": {"archivo": "res://datos/fotos/aerea_1956_embalse.jpg", "pie": "Melque en una fotografía aérea del vuelo que el ejército estadounidense hizo sobre España en 1956-1957. El embalse de la presa rota ya no tenía agua y su fondo estaba labrado. Obra derivada de Orto-AMS 1956-1957 CC-BY 4.0 ejercito.defensa.gob.es"},
+  "titulo": "Una presa rota y otra útil",
+  "certeza": "documentado",
+  "texto": "De las cinco presas antiguas de Melque, solo consta que entonces sirviera una: la que está aguas abajo de aquí, en el mismo arroyo. La que tiene delante tenía el dique roto. Por la brecha pasa el arroyo, y el fondo lo hemos puesto labrado.",
+  "desacuerdo": "Gómez-Moreno escribió que uno de los dos embalses de este arroyo era «aun útil» y que el otro, aguas arriba, tenía el dique roto. Por las medidas que da, el roto es el que tiene delante. El nivel del agua es una hipótesis; el fondo labrado lo tomamos de una fotografía aérea que hizo el ejército estadounidense en su vuelo de 1956-1957 sobre España.",
+  "interior": false,
+  "fuentes": "M. Gómez-Moreno, Iglesias mozárabes (1919), p. 25; M. Barahona, Archivo Español de Arqueología 93 (2020), pp. 254-267; Fotografía aérea del vuelo americano, serie B: Orto-AMS 1956-1957 CC-BY 4.0 ejercito.defensa.gob.es",
+  "pos": [
+   -34,
+   -2.78,
+   30
+  ],
+  "mira": [
+   -95,
+   -8,
+   0
+  ],
+  "marca": [
+   -36,
+   -1.4,
+   28.5
+  ]
+ }
+]

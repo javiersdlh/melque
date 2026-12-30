@@ -1,0 +1,127 @@
+{
+ "piezas": [],
+ "entorno": {
+  "nombre": "Suelo, agua y vegetación",
+  "guion": "entorno_epoca.gd",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "archivo": null,
+  "colision": null,
+  "certeza": "probable",
+  "nota": "El relieve es el real sin lo moderno; la dehesa sigue los pólenes y carbones hallados, y el sitio de cada árbol, senda y bancal es supuesto.",
+  "lejos": 0,
+  "repite": null,
+  "sustituye": [
+   8,
+   9,
+   11,
+   12,
+   16,
+   17,
+   18,
+   19
+  ],
+  "tapas": [
+   "t08",
+   "t09",
+   "t11"
+  ],
+  "consulta": [
+   {
+    "que": "Presa I",
+    "epocas": [
+     "a770",
+     "b820",
+     "c950",
+     "d1200",
+     "e1911"
+    ],
+    "certeza": "documentado",
+    "sitio": [
+     185,
+     -201
+    ],
+    "nota": "Medidas y trazado publicados. El nivel del agua es hipótesis; que en 1911 estuviera seca es probable."
+   },
+   {
+    "que": "Presa II",
+    "epocas": [
+     "b820",
+     "c950",
+     "d1200",
+     "e1911"
+    ],
+    "certeza": "documentado",
+    "sitio": [
+     45,
+     -126
+    ],
+    "nota": "Es posterior a la I y la IV; que ya estuviera hacia 820 es probable. El nivel del agua es hipótesis."
+   },
+   {
+    "que": "Presa IV",
+    "epocas": [
+     "a770",
+     "b820",
+     "c950",
+     "d1200",
+     "e1911"
+    ],
+    "certeza": "documentado",
+    "sitio": [
+     -94,
+     1
+    ],
+    "nota": "Medidas y taludes escalonados publicados. El nivel del agua es hipótesis; en 1911 ya estaba rota."
+   },
+   {
+    "que": "Presa V",
+    "epocas": [
+     "b820",
+     "c950",
+     "d1200",
+     "e1911"
+    ],
+    "certeza": "documentado",
+    "sitio": [
+     -160,
+     -122
+    ],
+    "nota": "Es posterior a la I y la IV; que ya estuviera hacia 820 es probable. Gómez-Moreno escribió en 1919 que aún era útil. El nivel del agua es hipótesis."
+   },
+   {
+    "que": "Cerca de la finca",
+    "epocas": [
+     "a770",
+     "b820",
+     "c950",
+     "d1200",
+     "e1911"
+    ],
+    "certeza": "documentado",
+    "sitio": [
+     -157,
+     59
+    ],
+    "nota": "Existencia y trazado documentados; la altura, la puerta y qué tramos habían caído en cada época son hipótesis."
+   },
+   {
+    "que": "Foso",
+    "epocas": [
+     "d1200"
+    ],
+    "certeza": "documentado",
+    "sitio": [
+     12,
+     -8
+    ],
+    "nota": "Hubo foso al este y al sur, con tumbas; su borde exterior es hipótesis."
+   }
+  ]
+ }
+}

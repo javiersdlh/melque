@@ -1,0 +1,4171 @@
+{
+ "acompanante": {
+  "ruta": "res://epocas/gente/acompanante.glb",
+  "clips": [
+   "andar",
+   "hablar",
+   "otear",
+   "reposo",
+   "sentado",
+   "sentado_hablar",
+   "sentado_suelo",
+   "tocar_piedra"
+  ],
+  "lod": "res://epocas/gente/lod/acompanante.glb",
+  "altura": 1.7,
+  "una_vez": [],
+  "utiles": {
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ]
+  },
+  "andar": 1.318
+ },
+ "acompanante_2": {
+  "ruta": "res://epocas/gente/acompanante_2.glb",
+  "clips": [
+   "andar",
+   "hablar",
+   "otear",
+   "reposo",
+   "sentado",
+   "sentado_hablar"
+  ],
+  "lod": "res://epocas/gente/lod/acompanante_2.glb",
+  "altura": 1.75,
+  "una_vez": [],
+  "utiles": {
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ]
+  },
+  "andar": 1.366
+ },
+ "andalusi": {
+  "ruta": "res://epocas/gente/andalusi.glb",
+  "clips": [
+   "andar",
+   "andar_ramal",
+   "hablar",
+   "otear",
+   "ramal_quieto",
+   "reposo",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "sentado_suelo"
+  ],
+  "lod": "res://epocas/gente/lod/andalusi.glb",
+  "altura": 1.72,
+  "una_vez": [],
+  "utiles": {
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ]
+  },
+  "andar": 1.348,
+  "andar_ramal": 1.348
+ },
+ "andalusi_2": {
+  "ruta": "res://epocas/gente/andalusi_2.glb",
+  "clips": [
+   "andar",
+   "andar_baston",
+   "apoyado_baston",
+   "cargar",
+   "cargar_quieto",
+   "hablar",
+   "otear",
+   "reposo",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "sentado_suelo",
+   "verter"
+  ],
+  "lod": "res://epocas/gente/lod/andalusi_2.glb",
+  "altura": 1.68,
+  "una_vez": [],
+  "utiles": {
+   "andar_baston": [
+    {
+     "id": "garrota",
+     "hueso": "utensilio_r",
+     "escala": 0.988
+    }
+   ],
+   "apoyado_baston": [
+    {
+     "id": "garrota",
+     "hueso": "utensilio_r",
+     "escala": 0.988
+    }
+   ],
+   "cargar": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cargar_quieto": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "verter": [
+    {
+     "id": "capazo",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "andar": 1.315,
+  "andar_baston": 1.315,
+  "cargar": 1.118
+ },
+ "andalusi_campesino": {
+  "ruta": "res://epocas/gente/andalusi_campesino.glb",
+  "clips": [
+   "amasar",
+   "amasar_pie",
+   "andar",
+   "andar_ramal",
+   "aventar",
+   "bajar_cuerda",
+   "cargar",
+   "cargar_quieto",
+   "cavar",
+   "cribar",
+   "hablar",
+   "lavar",
+   "levantar",
+   "llana",
+   "llevar_dos",
+   "otear",
+   "ramal_quieto",
+   "reposo",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "sentado_suelo",
+   "tirar_cuerda",
+   "verter"
+  ],
+  "lod": "res://epocas/gente/lod/andalusi_campesino.glb",
+  "altura": 1.7,
+  "una_vez": [],
+  "utiles": {
+   "amasar": [
+    {
+     "id": "artesa",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "amasar_pie": [
+    {
+     "id": "artesa_pie",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "aventar": [
+    {
+     "id": "bieldo",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "bajar_cuerda": [
+    {
+     "id": "soga",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "cargar": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cargar_quieto": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cavar": [
+    {
+     "id": "azada",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "cribar": [
+    {
+     "id": "criba",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "lavar": [
+    {
+     "id": "barreno",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "levantar": [
+    {
+     "id": "angarillas_piedra",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "llana": [
+    {
+     "id": "llana",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "llevar_dos": [
+    {
+     "id": "angarillas_piedra",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "tirar_cuerda": [
+    {
+     "id": "cuerda_vertical",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "verter": [
+    {
+     "id": "capazo",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "andar": 1.33,
+  "andar_ramal": 1.33,
+  "cargar": 1.131,
+  "llevar_dos": 0.931
+ },
+ "andalusi_mujer": {
+  "ruta": "res://epocas/gente/andalusi_mujer.glb",
+  "clips": [
+   "amasar",
+   "amasar_pie",
+   "andar",
+   "barrer",
+   "cargar",
+   "cargar_quieto",
+   "cribar",
+   "hablar",
+   "hilar",
+   "lavar",
+   "majar",
+   "moler",
+   "reposo",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "sentado_suelo",
+   "verter"
+  ],
+  "lod": "res://epocas/gente/lod/andalusi_mujer.glb",
+  "altura": 1.61,
+  "una_vez": [],
+  "utiles": {
+   "amasar": [
+    {
+     "id": "artesa",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "amasar_pie": [
+    {
+     "id": "artesa_pie",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "barrer": [
+    {
+     "id": "escoba",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "cargar": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cargar_quieto": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cribar": [
+    {
+     "id": "criba",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "hilar": [
+    {
+     "id": "rueca",
+     "hueso": "utensilio_l",
+     "escala": 1.0
+    },
+    {
+     "id": "huso",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "lavar": [
+    {
+     "id": "barreno",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "majar": [
+    {
+     "id": "mazo",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    },
+    {
+     "id": "tronco_lino",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "moler": [
+    {
+     "id": "molino_base",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "molino_muela",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "verter": [
+    {
+     "id": "capazo",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "andar": 1.212,
+  "cargar": 1.03
+ },
+ "andalusi_mujer_2": {
+  "ruta": "res://epocas/gente/andalusi_mujer_2.glb",
+  "clips": [
+   "amasar",
+   "amasar_pie",
+   "andar",
+   "barrer",
+   "cargar",
+   "cargar_quieto",
+   "cribar",
+   "hablar",
+   "hilar",
+   "lavar",
+   "majar",
+   "moler",
+   "reposo",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "sentado_suelo",
+   "verter"
+  ],
+  "lod": "res://epocas/gente/lod/andalusi_mujer_2.glb",
+  "altura": 1.57,
+  "una_vez": [],
+  "utiles": {
+   "amasar": [
+    {
+     "id": "artesa",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "amasar_pie": [
+    {
+     "id": "artesa_pie",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "barrer": [
+    {
+     "id": "escoba",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "cargar": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cargar_quieto": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cribar": [
+    {
+     "id": "criba",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "hilar": [
+    {
+     "id": "rueca",
+     "hueso": "utensilio_l",
+     "escala": 1.0
+    },
+    {
+     "id": "huso",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "lavar": [
+    {
+     "id": "barreno",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "majar": [
+    {
+     "id": "mazo",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    },
+    {
+     "id": "tronco_lino",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "moler": [
+    {
+     "id": "molino_base",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "molino_muela",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "verter": [
+    {
+     "id": "capazo",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "andar": 1.183,
+  "cargar": 1.006
+ },
+ "buey": {
+  "ruta": "res://epocas/gente/animales/buey.glb",
+  "clips": [
+   "andar",
+   "comer_pesebre",
+   "estar",
+   "pastar"
+  ],
+  "lod": "res://epocas/gente/lod/buey.glb",
+  "altura": 1.36,
+  "una_vez": [],
+  "utiles": {},
+  "andar": 0.76
+ },
+ "burro": {
+  "ruta": "res://epocas/gente/animales/burro.glb",
+  "clips": [
+   "andar",
+   "comer_pesebre",
+   "estar",
+   "pastar"
+  ],
+  "lod": "res://epocas/gente/lod/burro.glb",
+  "altura": 1.08,
+  "una_vez": [],
+  "utiles": {},
+  "andar": 0.916
+ },
+ "burro_carga": {
+  "ruta": "res://epocas/gente/animales/burro_carga.glb",
+  "clips": [
+   "andar",
+   "comer_pesebre",
+   "estar",
+   "pastar"
+  ],
+  "lod": "res://epocas/gente/lod/burro_carga.glb",
+  "altura": 1.08,
+  "una_vez": [],
+  "utiles": {},
+  "andar": 0.916
+ },
+ "caballo": {
+  "ruta": "res://epocas/gente/animales/caballo.glb",
+  "clips": [
+   "andar",
+   "comer_pesebre",
+   "estar",
+   "pastar"
+  ],
+  "lod": "res://epocas/gente/lod/caballo.glb",
+  "altura": 1.46,
+  "una_vez": [],
+  "utiles": {},
+  "andar": 1.065
+ },
+ "cabra": {
+  "ruta": "res://epocas/gente/animales/cabra.glb",
+  "clips": [
+   "andar",
+   "estar",
+   "pastar"
+  ],
+  "lod": "res://epocas/gente/lod/cabra.glb",
+  "altura": 0.68,
+  "una_vez": [],
+  "utiles": {},
+  "andar": 0.558
+ },
+ "cabra_clara": {
+  "ruta": "res://epocas/gente/animales/cabra_clara.glb",
+  "clips": [
+   "andar",
+   "estar",
+   "pastar"
+  ],
+  "lod": "res://epocas/gente/lod/cabra_clara.glb",
+  "altura": 0.66,
+  "una_vez": [],
+  "utiles": {},
+  "andar": 0.541
+ },
+ "carnero": {
+  "ruta": "res://epocas/gente/animales/carnero.glb",
+  "clips": [
+   "andar",
+   "estar",
+   "pastar"
+  ],
+  "lod": "res://epocas/gente/lod/carnero.glb",
+  "altura": 0.72,
+  "una_vez": [],
+  "utiles": {},
+  "andar": 0.59
+ },
+ "cerdo": {
+  "ruta": "res://epocas/gente/animales/cerdo.glb",
+  "clips": [
+   "andar",
+   "estar",
+   "pastar"
+  ],
+  "lod": "res://epocas/gente/lod/cerdo.glb",
+  "altura": 0.68,
+  "una_vez": [],
+  "utiles": {},
+  "andar": 0.437
+ },
+ "collera": {
+  "ruta": "res://epocas/gente/utensilios/collera.glb",
+  "clips": [],
+  "lod": "",
+  "utiles": {}
+ },
+ "cordero": {
+  "ruta": "res://epocas/gente/animales/cordero.glb",
+  "clips": [
+   "andar",
+   "estar",
+   "pastar"
+  ],
+  "lod": "res://epocas/gente/lod/cordero.glb",
+  "altura": 0.42,
+  "una_vez": [],
+  "utiles": {},
+  "andar": 0.43
+ },
+ "gallina": {
+  "ruta": "res://epocas/gente/animales/gallina.glb",
+  "clips": [
+   "andar",
+   "estar",
+   "pastar"
+  ],
+  "lod": "res://epocas/gente/lod/gallina.glb",
+  "altura": 0.36,
+  "una_vez": [],
+  "utiles": {},
+  "andar": 0.42
+ },
+ "gallina_negra": {
+  "ruta": "res://epocas/gente/animales/gallina_negra.glb",
+  "clips": [
+   "andar",
+   "estar",
+   "pastar"
+  ],
+  "lod": "res://epocas/gente/lod/gallina_negra.glb",
+  "altura": 0.35,
+  "una_vez": [],
+  "utiles": {},
+  "andar": 0.42
+ },
+ "gallo": {
+  "ruta": "res://epocas/gente/animales/gallo.glb",
+  "clips": [
+   "andar",
+   "estar",
+   "pastar"
+  ],
+  "lod": "res://epocas/gente/lod/gallo.glb",
+  "altura": 0.46,
+  "una_vez": [],
+  "utiles": {},
+  "andar": 0.5
+ },
+ "gallo_1911": {
+  "ruta": "res://epocas/gente/animales/gallo_1911.glb",
+  "clips": [
+   "andar",
+   "estar",
+   "pastar"
+  ],
+  "lod": "res://epocas/gente/lod/gallo.glb",
+  "altura": 0.46,
+  "una_vez": [],
+  "utiles": {},
+  "andar": 0.5
+ },
+ "mula": {
+  "ruta": "res://epocas/gente/animales/mula.glb",
+  "clips": [
+   "andar",
+   "comer_pesebre",
+   "estar",
+   "pastar"
+  ],
+  "lod": "res://epocas/gente/lod/mula.glb",
+  "altura": 1.42,
+  "una_vez": [],
+  "utiles": {},
+  "andar": 1.05
+ },
+ "mula_torda": {
+  "ruta": "res://epocas/gente/animales/mula_torda.glb",
+  "clips": [
+   "andar",
+   "comer_pesebre",
+   "estar",
+   "pastar"
+  ],
+  "lod": "res://epocas/gente/lod/mula_torda.glb",
+  "altura": 1.38,
+  "una_vez": [],
+  "utiles": {},
+  "andar": 1.035
+ },
+ "oveja": {
+  "ruta": "res://epocas/gente/animales/oveja.glb",
+  "clips": [
+   "andar",
+   "estar",
+   "pastar"
+  ],
+  "lod": "res://epocas/gente/lod/oveja.glb",
+  "altura": 0.66,
+  "una_vez": [],
+  "utiles": {},
+  "andar": 0.541
+ },
+ "oveja_negra": {
+  "ruta": "res://epocas/gente/animales/oveja_negra.glb",
+  "clips": [
+   "andar",
+   "estar",
+   "pastar"
+  ],
+  "lod": "res://epocas/gente/lod/oveja_negra.glb",
+  "altura": 0.65,
+  "una_vez": [],
+  "utiles": {},
+  "andar": 0.533
+ },
+ "perro": {
+  "ruta": "res://epocas/gente/animales/perro.glb",
+  "clips": [
+   "andar",
+   "estar",
+   "pastar",
+   "sentado"
+  ],
+  "lod": "res://epocas/gente/lod/perro.glb",
+  "altura": 0.62,
+  "una_vez": [],
+  "utiles": {},
+  "andar": 0.635
+ },
+ "campesina": {
+  "ruta": "res://epocas/gente/campesina.glb",
+  "clips": [
+   "amasar",
+   "amasar_pie",
+   "andar",
+   "arrodillarse",
+   "barrer",
+   "cargar",
+   "cargar_quieto",
+   "cribar",
+   "hablar",
+   "hilar",
+   "lavar",
+   "levantar",
+   "manos_juntas",
+   "moler",
+   "orante",
+   "reposo",
+   "rezar_arrodillado",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "sentado_suelo",
+   "verter"
+  ],
+  "lod": "res://epocas/gente/lod/campesina.glb",
+  "altura": 1.58,
+  "una_vez": [
+   "arrodillarse"
+  ],
+  "utiles": {
+   "amasar": [
+    {
+     "id": "artesa",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "amasar_pie": [
+    {
+     "id": "artesa_pie",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "barrer": [
+    {
+     "id": "escoba",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "cargar": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cargar_quieto": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cribar": [
+    {
+     "id": "criba",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "hilar": [
+    {
+     "id": "rueca",
+     "hueso": "utensilio_l",
+     "escala": 1.0
+    },
+    {
+     "id": "huso",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "lavar": [
+    {
+     "id": "barreno",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "levantar": [
+    {
+     "id": "angarillas_piedra",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "moler": [
+    {
+     "id": "molino_base",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "molino_muela",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "verter": [
+    {
+     "id": "capazo",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "andar": 1.185,
+  "cargar": 1.007
+ },
+ "campesina_2": {
+  "ruta": "res://epocas/gente/campesina_2.glb",
+  "clips": [
+   "amasar",
+   "amasar_pie",
+   "andar",
+   "arrodillarse",
+   "barrer",
+   "cargar",
+   "cargar_quieto",
+   "cribar",
+   "hablar",
+   "hilar",
+   "lavar",
+   "levantar",
+   "manos_juntas",
+   "moler",
+   "orante",
+   "reposo",
+   "rezar_arrodillado",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "sentado_suelo",
+   "verter"
+  ],
+  "lod": "res://epocas/gente/lod/campesina_2.glb",
+  "altura": 1.62,
+  "una_vez": [
+   "arrodillarse"
+  ],
+  "utiles": {
+   "amasar": [
+    {
+     "id": "artesa",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "amasar_pie": [
+    {
+     "id": "artesa_pie",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "barrer": [
+    {
+     "id": "escoba",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "cargar": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cargar_quieto": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cribar": [
+    {
+     "id": "criba",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "hilar": [
+    {
+     "id": "rueca",
+     "hueso": "utensilio_l",
+     "escala": 1.0
+    },
+    {
+     "id": "huso",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "lavar": [
+    {
+     "id": "barreno",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "levantar": [
+    {
+     "id": "angarillas_piedra",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "moler": [
+    {
+     "id": "molino_base",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "molino_muela",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "verter": [
+    {
+     "id": "capazo",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "andar": 1.211,
+  "cargar": 1.029
+ },
+ "campesino": {
+  "ruta": "res://epocas/gente/campesino.glb",
+  "clips": [
+   "andar",
+   "arrodillarse",
+   "aventar",
+   "bajar_cuerda",
+   "barrer",
+   "cargar",
+   "cargar_quieto",
+   "cavar",
+   "cribar",
+   "echar_paja",
+   "hablar",
+   "izar",
+   "levantar",
+   "llevar_dos",
+   "manos_juntas",
+   "orante",
+   "reposo",
+   "rezar_arrodillado",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "sentado_suelo",
+   "tirar_cuerda",
+   "verter"
+  ],
+  "lod": "res://epocas/gente/lod/campesino.glb",
+  "altura": 1.69,
+  "una_vez": [
+   "arrodillarse"
+  ],
+  "utiles": {
+   "aventar": [
+    {
+     "id": "bieldo",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "bajar_cuerda": [
+    {
+     "id": "soga",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "barrer": [
+    {
+     "id": "escoba",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "cargar": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cargar_quieto": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cavar": [
+    {
+     "id": "azada",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "cribar": [
+    {
+     "id": "criba",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "echar_paja": [
+    {
+     "id": "horca_paja",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "izar": [
+    {
+     "id": "polea",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "espuerta_tejas",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "levantar": [
+    {
+     "id": "angarillas_piedra",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "llevar_dos": [
+    {
+     "id": "angarillas_piedra",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "tirar_cuerda": [
+    {
+     "id": "cuerda_vertical",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "verter": [
+    {
+     "id": "capazo",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "andar": 1.321,
+  "cargar": 1.123,
+  "llevar_dos": 0.925
+ },
+ "campesino_2": {
+  "ruta": "res://epocas/gente/campesino_2.glb",
+  "clips": [
+   "andar",
+   "andar_ramal",
+   "arrodillarse",
+   "aventar",
+   "bajar_cuerda",
+   "barrer",
+   "cargar",
+   "cargar_quieto",
+   "cavar",
+   "cribar",
+   "echar_paja",
+   "hablar",
+   "izar",
+   "levantar",
+   "llevar_dos",
+   "manos_juntas",
+   "orante",
+   "ramal_quieto",
+   "reposo",
+   "rezar_arrodillado",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "tirar_cuerda",
+   "verter"
+  ],
+  "lod": "res://epocas/gente/lod/campesino_2.glb",
+  "altura": 1.73,
+  "una_vez": [
+   "arrodillarse"
+  ],
+  "utiles": {
+   "aventar": [
+    {
+     "id": "bieldo",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "bajar_cuerda": [
+    {
+     "id": "soga",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "barrer": [
+    {
+     "id": "escoba",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "cargar": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cargar_quieto": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cavar": [
+    {
+     "id": "azada",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "cribar": [
+    {
+     "id": "criba",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "echar_paja": [
+    {
+     "id": "horca_paja",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "izar": [
+    {
+     "id": "polea",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "espuerta_tejas",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "levantar": [
+    {
+     "id": "angarillas_piedra",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "llevar_dos": [
+    {
+     "id": "angarillas_piedra",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "tirar_cuerda": [
+    {
+     "id": "cuerda_vertical",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "verter": [
+    {
+     "id": "capazo",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "andar": 1.356,
+  "andar_ramal": 1.356,
+  "cargar": 1.153,
+  "llevar_dos": 0.949
+ },
+ "campesino_3": {
+  "ruta": "res://epocas/gente/campesino_3.glb",
+  "clips": [
+   "andar",
+   "andar_baston",
+   "apoyado_baston",
+   "arrodillarse",
+   "aventar",
+   "barrer",
+   "cargar",
+   "cargar_quieto",
+   "cavar",
+   "cribar",
+   "echar_paja",
+   "hablar",
+   "manos_juntas",
+   "orante",
+   "reposo",
+   "rezar_arrodillado",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "verter"
+  ],
+  "lod": "res://epocas/gente/lod/campesino_3.glb",
+  "altura": 1.65,
+  "una_vez": [
+   "arrodillarse"
+  ],
+  "utiles": {
+   "andar_baston": [
+    {
+     "id": "garrota",
+     "hueso": "utensilio_r",
+     "escala": 0.971
+    }
+   ],
+   "apoyado_baston": [
+    {
+     "id": "garrota",
+     "hueso": "utensilio_r",
+     "escala": 0.971
+    }
+   ],
+   "aventar": [
+    {
+     "id": "bieldo",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "barrer": [
+    {
+     "id": "escoba",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "cargar": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cargar_quieto": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cavar": [
+    {
+     "id": "azada",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "cribar": [
+    {
+     "id": "criba",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "echar_paja": [
+    {
+     "id": "horca_paja",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "verter": [
+    {
+     "id": "capazo",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "andar": 1.282,
+  "andar_baston": 1.282,
+  "cargar": 1.09
+ },
+ "cura": {
+  "ruta": "res://epocas/gente/cura.glb",
+  "clips": [
+   "andar",
+   "hablar",
+   "leer",
+   "manos_juntas",
+   "orante",
+   "reposo",
+   "sostener"
+  ],
+  "lod": "res://epocas/gente/lod/cura.glb",
+  "altura": 1.7,
+  "una_vez": [],
+  "utiles": {
+   "leer": [
+    {
+     "id": "codice",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sostener": [
+    {
+     "id": "caliz",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "andar": 1.327
+ },
+ "cura_entierro": {
+  "ruta": "res://epocas/gente/cura_entierro.glb",
+  "clips": [
+   "andar",
+   "hablar",
+   "leer",
+   "manos_juntas",
+   "orante",
+   "reposo"
+  ],
+  "lod": "res://epocas/gente/lod/cura_entierro.glb",
+  "altura": 1.7,
+  "una_vez": [],
+  "utiles": {
+   "leer": [
+    {
+     "id": "codice",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "andar": 1.327
+ },
+ "diacono": {
+  "ruta": "res://epocas/gente/diacono.glb",
+  "clips": [
+   "andar",
+   "encender",
+   "hablar",
+   "leer",
+   "manos_juntas",
+   "orante",
+   "reposo",
+   "sostener"
+  ],
+  "lod": "res://epocas/gente/lod/diacono.glb",
+  "altura": 1.73,
+  "una_vez": [],
+  "utiles": {
+   "encender": [
+    {
+     "id": "candil",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "leer": [
+    {
+     "id": "codice",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sostener": [
+    {
+     "id": "caliz",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "andar": 1.354
+ },
+ "gomez_moreno": {
+  "ruta": "res://epocas/gente/gomez_moreno.glb",
+  "clips": [
+   "andar",
+   "hablar",
+   "otear",
+   "reposo",
+   "sentado"
+  ],
+  "lod": "res://epocas/gente/lod/gomez_moreno.glb",
+  "altura": 1.72,
+  "una_vez": [],
+  "utiles": {
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ]
+  },
+  "andar": 1.34
+ },
+ "guardia": {
+  "ruta": "res://epocas/gente/guardia.glb",
+  "clips": [
+   "andar",
+   "andar_lanza",
+   "apoyado_lanza",
+   "hablar",
+   "otear",
+   "reposo",
+   "sentado",
+   "sentado_hablar",
+   "tirar_cuerda"
+  ],
+  "lod": "res://epocas/gente/lod/guardia.glb",
+  "altura": 1.76,
+  "una_vez": [],
+  "utiles": {
+   "andar_lanza": [
+    {
+     "id": "lanza",
+     "hueso": "utensilio_r",
+     "escala": 1.035
+    }
+   ],
+   "apoyado_lanza": [
+    {
+     "id": "lanza",
+     "hueso": "utensilio_r",
+     "escala": 1.035
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "tirar_cuerda": [
+    {
+     "id": "cuerda_vertical",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ]
+  },
+  "andar": 1.382,
+  "andar_lanza": 1.382
+ },
+ "labrador": {
+  "ruta": "res://epocas/gente/labrador.glb",
+  "clips": [
+   "andar",
+   "andar_ramal",
+   "aventar",
+   "barrer",
+   "cargar",
+   "cargar_quieto",
+   "cavar",
+   "cribar",
+   "echar_paja",
+   "hablar",
+   "ramal_quieto",
+   "reposo",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "sentado_suelo",
+   "verter"
+  ],
+  "lod": "res://epocas/gente/lod/labrador.glb",
+  "altura": 1.66,
+  "una_vez": [],
+  "utiles": {
+   "aventar": [
+    {
+     "id": "bieldo",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "barrer": [
+    {
+     "id": "escoba",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "cargar": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cargar_quieto": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cavar": [
+    {
+     "id": "azada",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "cribar": [
+    {
+     "id": "criba",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "echar_paja": [
+    {
+     "id": "horca_paja",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "verter": [
+    {
+     "id": "capazo",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "andar": 1.295,
+  "andar_ramal": 1.295,
+  "cargar": 1.101
+ },
+ "labradora": {
+  "ruta": "res://epocas/gente/labradora.glb",
+  "clips": [
+   "amasar",
+   "amasar_pie",
+   "andar",
+   "barrer",
+   "cargar",
+   "cargar_quieto",
+   "cribar",
+   "hablar",
+   "hilar",
+   "lavar",
+   "reposo",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "sentado_suelo",
+   "verter"
+  ],
+  "lod": "res://epocas/gente/lod/labradora.glb",
+  "altura": 1.585,
+  "una_vez": [],
+  "utiles": {
+   "amasar": [
+    {
+     "id": "artesa",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "amasar_pie": [
+    {
+     "id": "artesa_pie",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "barrer": [
+    {
+     "id": "escoba",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "cargar": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cargar_quieto": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cribar": [
+    {
+     "id": "criba",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "hilar": [
+    {
+     "id": "rueca",
+     "hueso": "utensilio_l",
+     "escala": 1.0
+    },
+    {
+     "id": "huso",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "lavar": [
+    {
+     "id": "barreno",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "verter": [
+    {
+     "id": "capazo",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "andar": 1.188,
+  "cargar": 1.01
+ },
+ "labriego": {
+  "ruta": "res://epocas/gente/labriego.glb",
+  "clips": [
+   "andar",
+   "andar_ramal",
+   "aventar",
+   "barrer",
+   "cargar",
+   "cargar_quieto",
+   "cavar",
+   "cribar",
+   "echar_paja",
+   "hablar",
+   "otear",
+   "ramal_quieto",
+   "reposo",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "sentado_suelo",
+   "verter"
+  ],
+  "lod": "res://epocas/gente/lod/labriego.glb",
+  "altura": 1.7,
+  "una_vez": [],
+  "utiles": {
+   "aventar": [
+    {
+     "id": "bieldo",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "barrer": [
+    {
+     "id": "escoba",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "cargar": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cargar_quieto": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cavar": [
+    {
+     "id": "azada",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "cribar": [
+    {
+     "id": "criba",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "echar_paja": [
+    {
+     "id": "horca_paja",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "verter": [
+    {
+     "id": "capazo",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "andar": 1.323,
+  "andar_ramal": 1.323,
+  "cargar": 1.125
+ },
+ "laico_1": {
+  "ruta": "res://epocas/gente/laico_1.glb",
+  "clips": [
+   "amasar",
+   "amasar_pie",
+   "andar",
+   "andar_ramal",
+   "arrodillarse",
+   "bajar_cuerda",
+   "barrer",
+   "cargar",
+   "cargar_quieto",
+   "cavar",
+   "hablar",
+   "lavar",
+   "levantar",
+   "llana",
+   "llevar_dos",
+   "manos_juntas",
+   "orante",
+   "ramal_quieto",
+   "reposo",
+   "rezar_arrodillado",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "sentado_suelo",
+   "tallar_piedra",
+   "tirar_cuerda",
+   "verter"
+  ],
+  "lod": "res://epocas/gente/lod/laico_1.glb",
+  "altura": 1.67,
+  "una_vez": [
+   "arrodillarse"
+  ],
+  "utiles": {
+   "amasar": [
+    {
+     "id": "artesa",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "amasar_pie": [
+    {
+     "id": "artesa_pie",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "bajar_cuerda": [
+    {
+     "id": "soga",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "barrer": [
+    {
+     "id": "escoba",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "cargar": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cargar_quieto": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cavar": [
+    {
+     "id": "azada",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "lavar": [
+    {
+     "id": "barreno",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "levantar": [
+    {
+     "id": "angarillas_piedra",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "llana": [
+    {
+     "id": "llana",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "llevar_dos": [
+    {
+     "id": "angarillas_piedra",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "tallar_piedra": [
+    {
+     "id": "maza",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    },
+    {
+     "id": "cincel",
+     "hueso": "utensilio_l",
+     "escala": 1.0
+    },
+    {
+     "id": "sillar",
+     "hueso": "",
+     "escala": 0.982
+    }
+   ],
+   "tirar_cuerda": [
+    {
+     "id": "cuerda_vertical",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "verter": [
+    {
+     "id": "capazo",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "andar": 1.302,
+  "andar_ramal": 1.302,
+  "cargar": 1.107,
+  "llevar_dos": 0.911
+ },
+ "laico_2": {
+  "ruta": "res://epocas/gente/laico_2.glb",
+  "clips": [
+   "amasar",
+   "amasar_pie",
+   "andar",
+   "andar_ramal",
+   "arrodillarse",
+   "bajar_cuerda",
+   "cargar",
+   "cargar_quieto",
+   "cavar",
+   "hablar",
+   "lavar",
+   "levantar",
+   "llana",
+   "llevar_dos",
+   "manos_juntas",
+   "orante",
+   "ramal_quieto",
+   "reposo",
+   "rezar_arrodillado",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "sentado_suelo",
+   "tallar_piedra",
+   "tirar_cuerda",
+   "verter"
+  ],
+  "lod": "res://epocas/gente/lod/laico_2.glb",
+  "altura": 1.72,
+  "una_vez": [
+   "arrodillarse"
+  ],
+  "utiles": {
+   "amasar": [
+    {
+     "id": "artesa",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "amasar_pie": [
+    {
+     "id": "artesa_pie",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "bajar_cuerda": [
+    {
+     "id": "soga",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "cargar": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cargar_quieto": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cavar": [
+    {
+     "id": "azada",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "lavar": [
+    {
+     "id": "barreno",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "levantar": [
+    {
+     "id": "angarillas_piedra",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "llana": [
+    {
+     "id": "llana",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "llevar_dos": [
+    {
+     "id": "angarillas_piedra",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "tallar_piedra": [
+    {
+     "id": "maza",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    },
+    {
+     "id": "cincel",
+     "hueso": "utensilio_l",
+     "escala": 1.0
+    },
+    {
+     "id": "sillar",
+     "hueso": "",
+     "escala": 1.012
+    }
+   ],
+   "tirar_cuerda": [
+    {
+     "id": "cuerda_vertical",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "verter": [
+    {
+     "id": "capazo",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "andar": 1.345,
+  "andar_ramal": 1.345,
+  "cargar": 1.143,
+  "llevar_dos": 0.941
+ },
+ "monje_2": {
+  "ruta": "res://epocas/gente/monje_2.glb",
+  "clips": [
+   "amasar",
+   "amasar_pie",
+   "andar",
+   "arrodillarse",
+   "bajar_cuerda",
+   "barrer",
+   "cargar",
+   "cargar_quieto",
+   "cavar",
+   "hablar",
+   "levantar",
+   "llevar_dos",
+   "manos_juntas",
+   "orante",
+   "postrarse",
+   "reposo",
+   "rezar_arrodillado",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "sostener",
+   "verter"
+  ],
+  "lod": "res://epocas/gente/lod/monje_2.glb",
+  "altura": 1.71,
+  "una_vez": [
+   "arrodillarse"
+  ],
+  "utiles": {
+   "amasar": [
+    {
+     "id": "artesa",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "amasar_pie": [
+    {
+     "id": "artesa_pie",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "bajar_cuerda": [
+    {
+     "id": "soga",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "barrer": [
+    {
+     "id": "escoba",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "cargar": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cargar_quieto": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cavar": [
+    {
+     "id": "azada",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "levantar": [
+    {
+     "id": "angarillas_piedra",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "llevar_dos": [
+    {
+     "id": "angarillas_piedra",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sostener": [
+    {
+     "id": "caliz",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "verter": [
+    {
+     "id": "capazo",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "andar": 1.339,
+  "cargar": 1.138,
+  "llevar_dos": 0.937
+ },
+ "monje_3": {
+  "ruta": "res://epocas/gente/monje_3.glb",
+  "clips": [
+   "andar",
+   "arrodillarse",
+   "bajar_cuerda",
+   "cargar",
+   "cargar_quieto",
+   "cavar",
+   "hablar",
+   "lavar",
+   "levantar",
+   "llevar_dos",
+   "manos_juntas",
+   "orante",
+   "postrarse",
+   "reposo",
+   "rezar_arrodillado",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "sostener",
+   "verter"
+  ],
+  "lod": "res://epocas/gente/lod/monje_3.glb",
+  "altura": 1.76,
+  "una_vez": [
+   "arrodillarse"
+  ],
+  "utiles": {
+   "bajar_cuerda": [
+    {
+     "id": "soga",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "cargar": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cargar_quieto": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cavar": [
+    {
+     "id": "azada",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "lavar": [
+    {
+     "id": "barreno",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "levantar": [
+    {
+     "id": "angarillas_piedra",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "llevar_dos": [
+    {
+     "id": "angarillas_piedra",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sostener": [
+    {
+     "id": "caliz",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "verter": [
+    {
+     "id": "capazo",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "andar": 1.373,
+  "cargar": 1.167,
+  "llevar_dos": 0.961
+ },
+ "monje_4": {
+  "ruta": "res://epocas/gente/monje_4.glb",
+  "clips": [
+   "andar",
+   "arrodillarse",
+   "hablar",
+   "leer",
+   "manos_juntas",
+   "orante",
+   "postrarse",
+   "reposo",
+   "rezar_arrodillado",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "sentado_leer",
+   "sostener"
+  ],
+  "lod": "res://epocas/gente/lod/monje_4.glb",
+  "altura": 1.66,
+  "una_vez": [
+   "arrodillarse"
+  ],
+  "utiles": {
+   "leer": [
+    {
+     "id": "codice",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_leer": [
+    {
+     "id": "codice",
+     "hueso": "carga",
+     "escala": 1.0
+    },
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sostener": [
+    {
+     "id": "caliz",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "andar": 1.302
+ },
+ "monje_joven": {
+  "ruta": "res://epocas/gente/monje_joven.glb",
+  "clips": [
+   "amasar",
+   "amasar_pie",
+   "andar",
+   "arrodillarse",
+   "bajar_cuerda",
+   "barrer",
+   "cargar",
+   "cargar_quieto",
+   "encender",
+   "hablar",
+   "lavar",
+   "leer",
+   "manos_juntas",
+   "orante",
+   "postrarse",
+   "reposo",
+   "rezar_arrodillado",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "sostener",
+   "verter"
+  ],
+  "lod": "res://epocas/gente/lod/monje_joven.glb",
+  "altura": 1.74,
+  "una_vez": [
+   "arrodillarse"
+  ],
+  "utiles": {
+   "amasar": [
+    {
+     "id": "artesa",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "amasar_pie": [
+    {
+     "id": "artesa_pie",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "bajar_cuerda": [
+    {
+     "id": "soga",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "barrer": [
+    {
+     "id": "escoba",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "cargar": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cargar_quieto": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "encender": [
+    {
+     "id": "candil",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "lavar": [
+    {
+     "id": "barreno",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "leer": [
+    {
+     "id": "codice",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sostener": [
+    {
+     "id": "caliz",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "verter": [
+    {
+     "id": "capazo",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "andar": 1.368,
+  "cargar": 1.163
+ },
+ "monje_mayor": {
+  "ruta": "res://epocas/gente/monje_mayor.glb",
+  "clips": [
+   "andar",
+   "apoyado_baston",
+   "arrodillarse",
+   "encender",
+   "hablar",
+   "leer",
+   "manos_juntas",
+   "orante",
+   "postrarse",
+   "reposo",
+   "rezar_arrodillado",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "sentado_leer",
+   "sostener"
+  ],
+  "lod": "res://epocas/gente/lod/monje_mayor.glb",
+  "altura": 1.68,
+  "una_vez": [
+   "arrodillarse"
+  ],
+  "utiles": {
+   "apoyado_baston": [
+    {
+     "id": "garrota",
+     "hueso": "utensilio_r",
+     "escala": 0.988
+    }
+   ],
+   "encender": [
+    {
+     "id": "candil",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "leer": [
+    {
+     "id": "codice",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_leer": [
+    {
+     "id": "codice",
+     "hueso": "carga",
+     "escala": 1.0
+    },
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sostener": [
+    {
+     "id": "caliz",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "andar": 1.305
+ },
+ "mozo": {
+  "ruta": "res://epocas/gente/mozo.glb",
+  "clips": [
+   "andar",
+   "andar_ramal",
+   "aventar",
+   "barrer",
+   "cargar",
+   "cargar_quieto",
+   "cavar",
+   "cribar",
+   "echar_paja",
+   "hablar",
+   "ramal_quieto",
+   "reposo",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "sentado_suelo",
+   "tirar_cuerda",
+   "verter"
+  ],
+  "lod": "res://epocas/gente/lod/mozo.glb",
+  "altura": 1.69,
+  "una_vez": [],
+  "utiles": {
+   "aventar": [
+    {
+     "id": "bieldo",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "barrer": [
+    {
+     "id": "escoba",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "cargar": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cargar_quieto": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cavar": [
+    {
+     "id": "azada",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "cribar": [
+    {
+     "id": "criba",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "echar_paja": [
+    {
+     "id": "horca_paja",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "tirar_cuerda": [
+    {
+     "id": "cuerda_vertical",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "verter": [
+    {
+     "id": "capazo",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "andar": 1.313,
+  "andar_ramal": 1.313,
+  "cargar": 1.116
+ },
+ "muchacho": {
+  "ruta": "res://epocas/gente/muchacho.glb",
+  "clips": [
+   "andar",
+   "andar_baston",
+   "andar_ramal",
+   "apoyado_baston",
+   "cargar",
+   "cargar_quieto",
+   "hablar",
+   "ramal_quieto",
+   "reposo",
+   "sentado_suelo",
+   "verter"
+  ],
+  "lod": "res://epocas/gente/lod/muchacho.glb",
+  "altura": 1.52,
+  "una_vez": [],
+  "utiles": {
+   "andar_baston": [
+    {
+     "id": "garrota",
+     "hueso": "utensilio_r",
+     "escala": 0.894
+    }
+   ],
+   "apoyado_baston": [
+    {
+     "id": "garrota",
+     "hueso": "utensilio_r",
+     "escala": 0.894
+    }
+   ],
+   "cargar": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cargar_quieto": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "verter": [
+    {
+     "id": "capazo",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "andar": 1.178,
+  "andar_baston": 1.178,
+  "andar_ramal": 1.178,
+  "cargar": 1.001
+ },
+ "mujer_velo": {
+  "ruta": "res://epocas/gente/mujer_velo.glb",
+  "clips": [
+   "andar",
+   "arrodillarse",
+   "cargar",
+   "cargar_quieto",
+   "hablar",
+   "hilar",
+   "manos_juntas",
+   "orante",
+   "reposo",
+   "rezar_arrodillado",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "sentado_suelo",
+   "tocar_piedra",
+   "verter"
+  ],
+  "lod": "res://epocas/gente/lod/mujer_velo.glb",
+  "altura": 1.6,
+  "una_vez": [
+   "arrodillarse"
+  ],
+  "utiles": {
+   "cargar": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cargar_quieto": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "hilar": [
+    {
+     "id": "rueca",
+     "hueso": "utensilio_l",
+     "escala": 1.0
+    },
+    {
+     "id": "huso",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "verter": [
+    {
+     "id": "capazo",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "andar": 1.199,
+  "cargar": 1.019
+ },
+ "nina": {
+  "ruta": "res://epocas/gente/nina.glb",
+  "clips": [
+   "andar",
+   "cargar",
+   "cargar_quieto",
+   "hablar",
+   "ovillar",
+   "reposo",
+   "sentado_suelo"
+  ],
+  "lod": "res://epocas/gente/lod/nina.glb",
+  "altura": 1.2,
+  "una_vez": [],
+  "utiles": {
+   "cargar": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cargar_quieto": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "ovillar": [
+    {
+     "id": "ovillo",
+     "hueso": "utensilio_l",
+     "escala": 1.0
+    }
+   ]
+  },
+  "andar": 0.897,
+  "cargar": 0.762
+ },
+ "nino": {
+  "ruta": "res://epocas/gente/nino.glb",
+  "clips": [
+   "andar",
+   "hablar",
+   "otear",
+   "ovillar",
+   "reposo",
+   "sentado_suelo"
+  ],
+  "lod": "res://epocas/gente/lod/nino.glb",
+  "altura": 1.28,
+  "una_vez": [],
+  "utiles": {
+   "ovillar": [
+    {
+     "id": "ovillo",
+     "hueso": "utensilio_l",
+     "escala": 1.0
+    }
+   ]
+  },
+  "andar": 0.977
+ },
+ "nino_1911": {
+  "ruta": "res://epocas/gente/nino_1911.glb",
+  "clips": [
+   "andar",
+   "andar_baston",
+   "apoyado_baston",
+   "hablar",
+   "reposo",
+   "sentado",
+   "sentado_suelo"
+  ],
+  "lod": "res://epocas/gente/lod/nino_1911.glb",
+  "altura": 1.3,
+  "una_vez": [],
+  "utiles": {
+   "andar_baston": [
+    {
+     "id": "garrota",
+     "hueso": "utensilio_r",
+     "escala": 0.765
+    }
+   ],
+   "apoyado_baston": [
+    {
+     "id": "garrota",
+     "hueso": "utensilio_r",
+     "escala": 0.765
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ]
+  },
+  "andar": 0.991,
+  "andar_baston": 0.991
+ },
+ "pastor": {
+  "ruta": "res://epocas/gente/pastor.glb",
+  "clips": [
+   "andar",
+   "andar_baston",
+   "apoyado_baston",
+   "hablar",
+   "otear",
+   "reposo",
+   "sentado",
+   "sentado_hablar",
+   "sentado_suelo"
+  ],
+  "lod": "res://epocas/gente/lod/pastor.glb",
+  "altura": 1.65,
+  "una_vez": [],
+  "utiles": {
+   "andar_baston": [
+    {
+     "id": "garrota",
+     "hueso": "utensilio_r",
+     "escala": 0.971
+    }
+   ],
+   "apoyado_baston": [
+    {
+     "id": "garrota",
+     "hueso": "utensilio_r",
+     "escala": 0.971
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ]
+  },
+  "andar": 1.285,
+  "andar_baston": 1.285
+ },
+ "pastor_medieval": {
+  "ruta": "res://epocas/gente/pastor_medieval.glb",
+  "clips": [
+   "andar",
+   "andar_baston",
+   "apoyado_baston",
+   "hablar",
+   "otear",
+   "reposo",
+   "sentado",
+   "sentado_suelo"
+  ],
+  "lod": "res://epocas/gente/lod/pastor_medieval.glb",
+  "altura": 1.68,
+  "una_vez": [],
+  "utiles": {
+   "andar_baston": [
+    {
+     "id": "garrota",
+     "hueso": "utensilio_r",
+     "escala": 0.988
+    }
+   ],
+   "apoyado_baston": [
+    {
+     "id": "garrota",
+     "hueso": "utensilio_r",
+     "escala": 0.988
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ]
+  },
+  "andar": 1.308,
+  "andar_baston": 1.308
+ },
+ "presbitero": {
+  "ruta": "res://epocas/gente/presbitero.glb",
+  "clips": [
+   "andar",
+   "hablar",
+   "leer",
+   "manos_juntas",
+   "orante",
+   "reposo",
+   "sostener"
+  ],
+  "lod": "res://epocas/gente/lod/presbitero.glb",
+  "altura": 1.72,
+  "una_vez": [],
+  "utiles": {
+   "leer": [
+    {
+     "id": "codice",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sostener": [
+    {
+     "id": "caliz",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "andar": 1.342
+ },
+ "senor": {
+  "ruta": "res://epocas/gente/senor.glb",
+  "clips": [
+   "andar",
+   "hablar",
+   "reposo",
+   "sentado",
+   "sentado_hablar",
+   "tocar_piedra"
+  ],
+  "lod": "res://epocas/gente/lod/senor.glb",
+  "altura": 1.73,
+  "una_vez": [],
+  "utiles": {
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ]
+  },
+  "andar": 1.347
+ },
+ "templario": {
+  "ruta": "res://epocas/gente/templario.glb",
+  "clips": [
+   "andar",
+   "andar_ramal",
+   "hablar",
+   "manos_juntas",
+   "otear",
+   "ramal_quieto",
+   "reposo",
+   "sentado",
+   "sentado_hablar"
+  ],
+  "lod": "res://epocas/gente/lod/templario.glb",
+  "altura": 1.78,
+  "una_vez": [],
+  "utiles": {
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ]
+  },
+  "andar": 1.401,
+  "andar_ramal": 1.401
+ },
+ "templario_pardo": {
+  "ruta": "res://epocas/gente/templario_pardo.glb",
+  "clips": [
+   "andar",
+   "andar_ramal",
+   "hablar",
+   "manos_juntas",
+   "otear",
+   "ramal_quieto",
+   "reposo",
+   "sentado",
+   "sentado_hablar"
+  ],
+  "lod": "res://epocas/gente/lod/templario_pardo.glb",
+  "altura": 1.74,
+  "una_vez": [],
+  "utiles": {
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ]
+  },
+  "andar": 1.373,
+  "andar_ramal": 1.373
+ },
+ "amortajado": {
+  "ruta": "res://epocas/gente/utensilios/amortajado.glb",
+  "clips": [],
+  "lod": "",
+  "utiles": {}
+ },
+ "angarillas": {
+  "ruta": "res://epocas/gente/utensilios/angarillas.glb",
+  "clips": [],
+  "lod": "",
+  "utiles": {}
+ },
+ "angarillas_piedra": {
+  "ruta": "res://epocas/gente/utensilios/angarillas_piedra.glb",
+  "clips": [],
+  "hueso": "carga",
+  "escala": 1.0,
+  "lod": "",
+  "utiles": {}
+ },
+ "artesa": {
+  "ruta": "res://epocas/gente/utensilios/artesa.glb",
+  "clips": [],
+  "hueso": "",
+  "escala": 1.0,
+  "lod": "",
+  "utiles": {}
+ },
+ "artesa_pie": {
+  "ruta": "res://epocas/gente/utensilios/artesa_pie.glb",
+  "clips": [],
+  "hueso": "",
+  "escala": 1.0,
+  "lod": "",
+  "utiles": {}
+ },
+ "azada": {
+  "ruta": "res://epocas/gente/utensilios/azada.glb",
+  "clips": [],
+  "hueso": "utensilio_r",
+  "escala": 1.0,
+  "lod": "",
+  "utiles": {}
+ },
+ "banco": {
+  "ruta": "res://epocas/gente/utensilios/banco.glb",
+  "clips": [],
+  "hueso": "",
+  "escala": 1.0,
+  "lod": "",
+  "utiles": {}
+ },
+ "barreno": {
+  "ruta": "res://epocas/gente/utensilios/barreno.glb",
+  "clips": [],
+  "hueso": "",
+  "escala": 1.0,
+  "lod": "",
+  "utiles": {}
+ },
+ "bieldo": {
+  "ruta": "res://epocas/gente/utensilios/bieldo.glb",
+  "clips": [],
+  "hueso": "utensilio_r",
+  "escala": 1.0,
+  "lod": "",
+  "utiles": {}
+ },
+ "bieldo_1911": {
+  "ruta": "res://epocas/gente/utensilios/bieldo_1911.glb",
+  "clips": [],
+  "lod": "",
+  "utiles": {}
+ },
+ "cajita": {
+  "ruta": "res://epocas/gente/utensilios/cajita.glb",
+  "clips": [],
+  "lod": "",
+  "utiles": {}
+ },
+ "caliz": {
+  "ruta": "res://epocas/gente/utensilios/caliz.glb",
+  "clips": [],
+  "hueso": "carga",
+  "escala": 1.0,
+  "lod": "",
+  "utiles": {}
+ },
+ "camara_placas": {
+  "ruta": "res://epocas/gente/utensilios/camara_placas.glb",
+  "clips": [],
+  "lod": "",
+  "utiles": {}
+ },
+ "candil": {
+  "ruta": "res://epocas/gente/utensilios/candil.glb",
+  "clips": [],
+  "hueso": "utensilio_r",
+  "escala": 1.0,
+  "lod": "",
+  "utiles": {}
+ },
+ "candil_a770": {
+  "ruta": "res://epocas/gente/utensilios/candil_a770.glb",
+  "clips": []
+ },
+ "candil_b820": {
+  "ruta": "res://epocas/gente/utensilios/candil_b820.glb",
+  "clips": []
+ },
+ "candil_c950": {
+  "ruta": "res://epocas/gente/utensilios/candil_c950.glb",
+  "clips": []
+ },
+ "cantaro": {
+  "ruta": "res://epocas/gente/utensilios/cantaro.glb",
+  "clips": [],
+  "lod": "",
+  "utiles": {}
+ },
+ "cantaro_brazos": {
+  "ruta": "res://epocas/gente/utensilios/cantaro_brazos.glb",
+  "clips": [],
+  "lod": "",
+  "utiles": {}
+ },
+ "capazo": {
+  "ruta": "res://epocas/gente/utensilios/capazo.glb",
+  "clips": [],
+  "hueso": "carga",
+  "escala": 1.0,
+  "lod": "",
+  "utiles": {}
+ },
+ "capazo_grano": {
+  "ruta": "res://epocas/gente/utensilios/capazo_grano.glb",
+  "clips": [],
+  "lod": "",
+  "utiles": {}
+ },
+ "cesto": {
+  "ruta": "res://epocas/gente/utensilios/cesto.glb",
+  "clips": [],
+  "hueso": "carga",
+  "escala": 1.0,
+  "lod": "",
+  "utiles": {}
+ },
+ "cincel": {
+  "ruta": "res://epocas/gente/utensilios/cincel.glb",
+  "clips": [],
+  "hueso": "utensilio_l",
+  "escala": 1.0,
+  "lod": "",
+  "utiles": {}
+ },
+ "codice": {
+  "ruta": "res://epocas/gente/utensilios/codice.glb",
+  "clips": [],
+  "hueso": "carga",
+  "escala": 1.0,
+  "lod": "",
+  "utiles": {}
+ },
+ "criba": {
+  "ruta": "res://epocas/gente/utensilios/criba.glb",
+  "clips": [],
+  "hueso": "carga",
+  "escala": 1.0,
+  "lod": "",
+  "utiles": {}
+ },
+ "cuenco": {
+  "ruta": "res://epocas/gente/utensilios/cuenco.glb",
+  "clips": [],
+  "hueso": "carga",
+  "escala": 1.0,
+  "lod": "",
+  "utiles": {}
+ },
+ "cuerda_vertical": {
+  "ruta": "res://epocas/gente/utensilios/cuerda_vertical.glb",
+  "clips": [],
+  "hueso": "",
+  "escala": 1.0,
+  "lod": "",
+  "utiles": {}
+ },
+ "envoltorio": {
+  "ruta": "res://epocas/gente/utensilios/envoltorio.glb",
+  "clips": [],
+  "lod": "",
+  "utiles": {}
+ },
+ "escoba": {
+  "ruta": "res://epocas/gente/utensilios/escoba.glb",
+  "clips": [],
+  "hueso": "utensilio_r",
+  "escala": 1.0,
+  "lod": "",
+  "utiles": {}
+ },
+ "espuerta_tejas": {
+  "ruta": "res://epocas/gente/utensilios/espuerta_tejas.glb",
+  "clips": [],
+  "hueso": "carga",
+  "escala": 1.0,
+  "lod": "",
+  "utiles": {}
+ },
+ "farol": {
+  "ruta": "res://epocas/gente/utensilios/farol.glb",
+  "clips": []
+ },
+ "garrota": {
+  "ruta": "res://epocas/gente/utensilios/garrota.glb",
+  "clips": [],
+  "hueso": "utensilio_r",
+  "escala": 0.988,
+  "lod": "",
+  "utiles": {}
+ },
+ "hacha": {
+  "ruta": "res://epocas/gente/utensilios/hacha.glb",
+  "clips": [],
+  "lod": "",
+  "utiles": {}
+ },
+ "horca": {
+  "ruta": "res://epocas/gente/utensilios/horca.glb",
+  "clips": [],
+  "lod": "",
+  "utiles": {}
+ },
+ "horca_paja": {
+  "ruta": "res://epocas/gente/utensilios/horca_paja.glb",
+  "clips": [],
+  "hueso": "utensilio_r",
+  "escala": 1.0,
+  "lod": "",
+  "utiles": {}
+ },
+ "huso": {
+  "ruta": "res://epocas/gente/utensilios/huso.glb",
+  "clips": [],
+  "hueso": "utensilio_r",
+  "escala": 1.0,
+  "lod": "",
+  "utiles": {}
+ },
+ "jarra": {
+  "ruta": "res://epocas/gente/utensilios/jarra.glb",
+  "clips": [],
+  "lod": "",
+  "utiles": {}
+ },
+ "lanza": {
+  "ruta": "res://epocas/gente/utensilios/lanza.glb",
+  "clips": [],
+  "hueso": "utensilio_r",
+  "escala": 1.035,
+  "lod": "",
+  "utiles": {}
+ },
+ "llana": {
+  "ruta": "res://epocas/gente/utensilios/llana.glb",
+  "clips": [],
+  "hueso": "utensilio_r",
+  "escala": 1.0,
+  "lod": "",
+  "utiles": {}
+ },
+ "maza": {
+  "ruta": "res://epocas/gente/utensilios/maza.glb",
+  "clips": [],
+  "hueso": "utensilio_r",
+  "escala": 1.0,
+  "lod": "",
+  "utiles": {}
+ },
+ "mazo": {
+  "ruta": "res://epocas/gente/utensilios/mazo.glb",
+  "clips": [],
+  "hueso": "utensilio_r",
+  "escala": 1.0,
+  "lod": "",
+  "utiles": {}
+ },
+ "molino_base": {
+  "ruta": "res://epocas/gente/utensilios/molino_base.glb",
+  "clips": [],
+  "hueso": "",
+  "escala": 1.0,
+  "lod": "",
+  "utiles": {}
+ },
+ "molino_muela": {
+  "ruta": "res://epocas/gente/utensilios/molino_muela.glb",
+  "clips": [],
+  "hueso": "",
+  "escala": 1.0,
+  "lod": "",
+  "utiles": {}
+ },
+ "olla": {
+  "ruta": "res://epocas/gente/utensilios/olla.glb",
+  "clips": [],
+  "lod": "",
+  "utiles": {}
+ },
+ "olla_cobre": {
+  "ruta": "res://epocas/gente/utensilios/olla_cobre.glb",
+  "clips": [],
+  "lod": "",
+  "utiles": {}
+ },
+ "ovillo": {
+  "ruta": "res://epocas/gente/utensilios/ovillo.glb",
+  "clips": [],
+  "hueso": "utensilio_l",
+  "escala": 1.0,
+  "lod": "",
+  "utiles": {}
+ },
+ "piedra_asiento": {
+  "ruta": "res://epocas/gente/utensilios/piedra_asiento.glb",
+  "clips": [],
+  "lod": "",
+  "utiles": {}
+ },
+ "polea": {
+  "ruta": "res://epocas/gente/utensilios/polea.glb",
+  "clips": [],
+  "hueso": "",
+  "escala": 1.0,
+  "lod": "",
+  "utiles": {}
+ },
+ "rueca": {
+  "ruta": "res://epocas/gente/utensilios/rueca.glb",
+  "clips": [],
+  "hueso": "utensilio_l",
+  "escala": 1.0,
+  "lod": "",
+  "utiles": {}
+ },
+ "saco": {
+  "ruta": "res://epocas/gente/utensilios/saco.glb",
+  "clips": [],
+  "lod": "",
+  "utiles": {}
+ },
+ "sillar": {
+  "ruta": "res://epocas/gente/utensilios/sillar.glb",
+  "clips": [],
+  "hueso": "",
+  "escala": 0.982,
+  "lod": "",
+  "utiles": {}
+ },
+ "soga": {
+  "ruta": "res://epocas/gente/utensilios/soga.glb",
+  "clips": [],
+  "hueso": "",
+  "escala": 1.0,
+  "lod": "",
+  "utiles": {}
+ },
+ "soga_entierro": {
+  "ruta": "res://epocas/gente/utensilios/soga_entierro.glb",
+  "clips": []
+ },
+ "trillo": {
+  "ruta": "res://epocas/gente/utensilios/trillo.glb",
+  "clips": [],
+  "lod": "",
+  "utiles": {}
+ },
+ "trillo_tiro": {
+  "ruta": "res://epocas/gente/utensilios/trillo_tiro.glb",
+  "clips": [],
+  "lod": "",
+  "utiles": {}
+ },
+ "tronco_lino": {
+  "ruta": "res://epocas/gente/utensilios/tronco_lino.glb",
+  "clips": [],
+  "hueso": "",
+  "escala": 1.0,
+  "lod": "",
+  "utiles": {}
+ },
+ "vara": {
+  "ruta": "res://epocas/gente/utensilios/vara.glb",
+  "clips": [],
+  "lod": "",
+  "utiles": {}
+ },
+ "vela": {
+  "ruta": "res://epocas/gente/utensilios/vela.glb",
+  "clips": [],
+  "lod": "",
+  "utiles": {}
+ },
+ "viejo_baston": {
+  "ruta": "res://epocas/gente/viejo_baston.glb",
+  "clips": [
+   "andar",
+   "andar_baston",
+   "apoyado_baston",
+   "arrodillarse",
+   "hablar",
+   "manos_juntas",
+   "orante",
+   "reposo",
+   "rezar_arrodillado",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "tocar_piedra"
+  ],
+  "lod": "res://epocas/gente/lod/viejo_baston.glb",
+  "altura": 1.61,
+  "una_vez": [
+   "arrodillarse"
+  ],
+  "utiles": {
+   "andar_baston": [
+    {
+     "id": "garrota",
+     "hueso": "utensilio_r",
+     "escala": 0.947
+    }
+   ],
+   "apoyado_baston": [
+    {
+     "id": "garrota",
+     "hueso": "utensilio_r",
+     "escala": 0.947
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ]
+  },
+  "andar": 1.25,
+  "andar_baston": 1.25
+ }
+}

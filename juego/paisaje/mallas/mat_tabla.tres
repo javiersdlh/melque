@@ -1,0 +1,18 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://paisaje/sombreadores/obra.gdshader" id="1_dxq75"]
+[ext_resource type="Texture2D" path="res://paisaje/texturas/tabla.jpg" id="2_6nqkt"]
+[ext_resource type="Texture2D" path="res://paisaje/texturas/tabla_n.png" id="3_vyl5f"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_dxq75")
+shader_parameter/color_tex = ExtResource("2_6nqkt")
+shader_parameter/normal_tex = ExtResource("3_vyl5f")
+shader_parameter/escala = 0.55
+shader_parameter/tinte = Vector3(1.3, 1.1, 0.94)
+shader_parameter/relieve = 1.0
+shader_parameter/variacion = 0.0
+shader_parameter/manchas = 0.0
+shader_parameter/alterna = false
+shader_parameter/revoco = Color(0.8, 0.7, 0.58, 1)

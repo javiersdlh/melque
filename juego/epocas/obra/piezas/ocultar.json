@@ -1,0 +1,41 @@
+{
+ "nota": "Etiquetas del escaneo que sustituyen las piezas de este equipo, por época; \"tapas\" son mallas de tapas.glb que también hay que esconder en todas ellas.",
+ "a770": [
+  1,
+  2,
+  10,
+  11,
+  13,
+  20,
+  22
+ ],
+ "b820": [
+  1,
+  2,
+  10,
+  11,
+  13,
+  20,
+  22
+ ],
+ "c950": [
+  2,
+  10,
+  11,
+  13,
+  20,
+  22
+ ],
+ "d1200": [
+  2,
+  10,
+  11,
+  13,
+  20,
+  22
+ ],
+ "tapas": [
+  "t10_anexo_suelo",
+  "t08"
+ ]
+}

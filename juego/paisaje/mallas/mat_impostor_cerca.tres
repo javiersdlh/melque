@@ -1,0 +1,15 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://paisaje/sombreadores/impostor.gdshader" id="1_7x3fh"]
+[ext_resource type="Texture2D" path="res://paisaje/texturas/impostor.png" id="2_nk4s4"]
+[ext_resource type="Texture2D" path="res://paisaje/texturas/impostor_n.png" id="3_lwuo7"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_7x3fh")
+shader_parameter/color_tex = ExtResource("2_nk4s4")
+shader_parameter/normal_tex = ExtResource("3_lwuo7")
+shader_parameter/k = 1.0
+shader_parameter/cerca = true
+shader_parameter/filas = Vector2(8, 10)
+shader_parameter/brillo = 1.0

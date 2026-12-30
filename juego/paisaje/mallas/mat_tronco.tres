@@ -1,0 +1,16 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://paisaje/sombreadores/solido.gdshader" id="1_3uum7"]
+[ext_resource type="Texture2D" path="res://paisaje/texturas/corteza.jpg" id="2_18eik"]
+[ext_resource type="Texture2D" path="res://paisaje/texturas/corteza_n.png" id="3_igkqy"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_3uum7")
+shader_parameter/color_tex = ExtResource("2_18eik")
+shader_parameter/normal_tex = ExtResource("3_igkqy")
+shader_parameter/k = 1.0
+shader_parameter/fin = 98.0
+shader_parameter/copa = true
+shader_parameter/tinte = Vector3(1.35, 1.32, 1.24)
+shader_parameter/relieve = 1.4

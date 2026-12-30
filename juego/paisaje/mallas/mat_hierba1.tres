@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://paisaje/sombreadores/hierba.gdshader" id="1_8ut6q"]
+[ext_resource type="Texture2D" path="res://paisaje/texturas/hierba_seca.png" id="2_c04hu"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_8ut6q")
+shader_parameter/color_tex = ExtResource("2_c04hu")
+shader_parameter/lod_ini = 8.0
+shader_parameter/lod_fin = 19.0
+shader_parameter/k = 1.0
+shader_parameter/viento = 1.0

@@ -1,0 +1,50 @@
+Santa María de Melque. Créditos del vídeo
+
+Vídeo grabado dentro del juego. No admite uso comercial, porque el modelo de la iglesia es CC BY-NC 4.0.
+Recreación: parte está documentada y parte es hipótesis.
+
+Iglesia: «Santa María de Melque (Toledo, Spain)», de Global Digital Heritage, CC BY-NC 4.0 (creativecommons.org/licenses/by-nc/4.0), zenodo.org/records/21370373. Modificada. Uso no comercial.
+
+Terreno: Obra derivada de MDT05-cob1 2008-2015 CC-BY 4.0 scne.es y de PNOA 2024 CC-BY 4.0 scne.es. Casas de 1911: obra derivada de Orto-AMS 1956-1957 CC-BY 4.0 ejercito.defensa.gob.es.
+
+Planos: Amadeo Felipez, con dibujo de J. I. Latorre, CC BY 4.0, commons.wikimedia.org. Levantados en tres dimensiones.
+
+Personas: MakeHuman (CC0), con velo de Elvaerwyn (CC BY), botas de punkduck y zapatos de Mindfront (CC BY 4.0), static.makehumancommunity.org. Movimiento: The 100STYLE Dataset - Ian Mason, CC BY 4.0, zenodo.org/records/8127870. Modificados.
+
+Sonido: Cantos: The Tudor Consort, dir. Simon Ravens, «Giovanni Animuccia: Missa Victimae Paschali Laudes», CC BY 3.0, freemusicarchive.org. Salmo 50: LibriVox, dominio público. Cincel: «Mining Pick», de spookymodem, CC BY 3.0, opengameart.org. Modificados.
+
+Animales: Aves, de iNaturalist y Wikimedia Commons, CC BY 4.0: Cristobal Jimenez, Yves Bas, Pedro Eça, Albert Rainbow, Andrew Skotnicki, Gianni Del Bufalo, Thibaud, Fionn Ó Marcaigh, David Delon, Clément Maouche, Jan Ebr e Ivana Ebrová, y Oscar Hazell. Cerdos: The Soundwel Database, Elodie F. Briefer y otros, CC BY 4.0, zenodo.org/records/8252482. Modificados.
+
+CC0: Poly Haven, BigSoundBank, Kenney y otros. Estrellas: NASA/Goddard Space Flight Center Scientific Visualization Studio; la NASA no avala este juego.
+
+Licencias: creativecommons.org/licenses/by/4.0 y creativecommons.org/licenses/by/3.0. Hecho con Godot Engine. Enlaces de cada obra, en CREDITOS.md: github.com/javiersdlh/melque
+
+Obras con licencia CC BY del juego y sus enlaces
+
+- cogujada_1 a 2 | Galerida cristata | Cristobal Jimenez | CC BY 4.0 | https://www.inaturalist.org/observations/96767908
+- cogujada_3 a 5 | Galerida cristata | Yves Bas | CC BY 4.0 | https://www.inaturalist.org/observations/335582102
+- triguero_1 | Emberiza calandra | Cristobal Jimenez | CC BY 4.0 | https://www.inaturalist.org/observations/150123095
+- gorrion_6 a 9 | Passer domesticus | Yves Bas | CC BY 4.0 | https://www.inaturalist.org/observations/211773219
+- rabilargo_5 a 6 | Cyanopica cooki | Pedro Eça | CC BY 4.0 | https://www.inaturalist.org/observations/130349634
+- cernicalo_3 a 5 | Falco tinnunculus | Yves Bas | CC BY 4.0 | https://www.inaturalist.org/observations/325171034
+- cernicalo_6 | Falco tinnunculus | Albert Rainbow | CC BY 4.0 | https://www.inaturalist.org/observations/326768910
+- abubilla_1 a 5, y las aves lejanas del ambiente de mañana y tarde | Upupa epops y otras | Andrew Skotnicki | CC BY 4.0 | https://www.inaturalist.org/observations/286615861
+- mirlo_1 a 3 | Turdus merula | Gianni Del Bufalo bygdb | CC BY 4.0 | https://www.inaturalist.org/observations/257935618
+- mirlo_4 a 5 | Turdus merula | Thibaud | CC BY 4.0 | https://www.inaturalist.org/observations/71058007
+- golondrina_3 | Hirundo rustica | Yves Bas | CC BY 4.0 | https://www.inaturalist.org/observations/316503563
+- [Melque. Planta de la iglesia](https://commons.wikimedia.org/wiki/File:Melque._Planta_de_la_iglesia.jpg) | Amadeo Felipez; dibujo de J. I. Latorre (1980), según Wikimedia Commons | CC BY 4.0 | Pórtico, habitaciones, muralla y tumbas; pasado a coordenadas y levantado en tres dimensiones
+- [Melque. Planta de la zona residencial](https://commons.wikimedia.org/wiki/File:Melque._Planta_de_la_zona_residencial.jpg) | Amadeo Felipez, según Wikimedia Commons | CC BY 4.0 | Edificios del monasterio; mismos cambios
+- [Melque. Parcela](https://commons.wikimedia.org/wiki/File:Melque._Parcela.jpg) | Amadeo Felipez, según Wikimedia Commons | CC BY 4.0 | Cerca de la finca, presas y embalses; ajustado a la ortofoto
+- Velo elvs_charity_veil1 | Elvaerwyn | CC BY | [hats03](https://static.makehumancommunity.org/assets/assetpacks/hats03.html) | mujer_velo, andalusíes y campesinas; color, anchura y reducción
+- Botas punkduck_medieval_boots | punkduck | CC BY 4.0 | [shoes03](https://static.makehumancommunity.org/assets/assetpacks/shoes03.html) | Campesinos, pastor, cura y templarios de 1200; color y reducción
+- Zapatos mindfront_shoes_oxford_male | Mindfront | CC BY 4.0 | [shoes02](https://static.makehumancommunity.org/assets/assetpacks/shoes02.html) | Gómez-Moreno, sus acompañantes y senor; color y reducción
+- The 100STYLE Dataset | Ian Mason | CC BY 4.0 | https://zenodo.org/records/8127870 | Estar de pie, andar y piernas al cargar; en los protagonistas, los mismos clips que el visitante. Recortado, en bucle y adaptado a cada esqueleto
+- autillo_1 a 4 (Otus scops) | Fionn Ó Marcaigh | CC BY 4.0 | https://www.inaturalist.org/observations/311415332
+- autillo_5 | David Delon | CC BY 4.0 | https://www.inaturalist.org/observations/205292760
+- autillo_6 a 8 | Clément Maouche | CC BY 4.0 | https://www.inaturalist.org/observations/268988527
+- mochuelo_8 y 9 (Athene noctua) | Yves Bas | CC BY 4.0 | https://www.inaturalist.org/observations/325035330
+- chotacabras_1 a 4 (Caprimulgus ruficollis) | Jan Ebr e Ivana Ebrová | CC BY 4.0 | https://www.inaturalist.org/observations/74259291
+- chotacabras_5 | Oscar Hazell | CC BY 4.0 | https://www.inaturalist.org/observations/370151594
+- cerdo_ (gruñidos reales de cerdos de granja, reunidos en series) | Elodie F. Briefer y otros | CC BY 4.0 | The Soundwel Database, https://zenodo.org/records/8252482
+- cincel_ (pico contra roca, "Mining Pick") | spookymodem | CC BY 3.0 | https://opengameart.org/content/mining-pick
+- rezo_bucle (introito "Resurrexi et adhuc tecum sum", con el salmo 138), pater_ ("Pater noster") y misa_ (colecta "Deus, qui hodierna" y poscomunión "Spiritum nobis, Domine") | The Tudor Consort, dir. Simon Ravens; grabación de John Button, catedral de San Pablo de Wellington, 1992 | CC BY 3.0 | «Giovanni Animuccia: Missa Victimae Paschali Laudes», https://freemusicarchive.org/music/The_Tudor_Consort/Giovanni_Animuccia_Missa_Victimae_Paschali_Laudes/ , bajado de https://archive.org/details/Giovanni_Animuccia_Missa_Victimae_Paschali_Laudes-7165 y https://commons.wikimedia.org/wiki/File:The_Tudor_Consort_-_05_-_Collect_-_Deus_Qui_Hodierna.ogg

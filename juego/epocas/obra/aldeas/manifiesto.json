@@ -1,0 +1,916 @@
+[
+ {
+  "archivo": "casas_c950.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": "casas_c950_col.glb",
+  "certeza": "hipotesis",
+  "nombre": "Casas de adobe junto a la iglesia",
+  "nota": "Hubo casas aquí: se excavaron hogares, un horno y muros de adobe. La planta, los silos, los muebles y el telar son una propuesta.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "cerca_c950.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": "cerca_c950_col.glb",
+  "certeza": "hipotesis",
+  "nombre": "Cerca junto a la iglesia",
+  "nota": "La cerca existió; por dónde iba y su altura son una propuesta.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "ruinas_c950.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": "ruinas_c950_col.glb",
+  "certeza": "documentado",
+  "nombre": "Ruinas del monasterio con casas apoyadas",
+  "nota": "El pueblo creció sobre los muros arruinados del monasterio; dónde se apoyaba cada casa es una propuesta.",
+  "lejos": 180,
+  "repite": null
+ },
+ {
+  "archivo": "poblado_lejos.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": "poblado_lejos_col.glb",
+  "certeza": "hipotesis",
+  "nombre": "Poblado amurallado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "muro_poblado.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Muro del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": null
+ },
+ {
+  "archivo": "poblado_b00.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Patio del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": null
+ },
+ {
+  "archivo": "poblado_b01.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Patio del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": null
+ },
+ {
+  "archivo": "poblado_b02.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Patio del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": null
+ },
+ {
+  "archivo": "poblado_b03.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Patio del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": null
+ },
+ {
+  "archivo": "poblado_b04.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Patio del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": null
+ },
+ {
+  "archivo": "poblado_b05.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Patio del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": null
+ },
+ {
+  "archivo": "poblado_b06.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Patio del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": null
+ },
+ {
+  "archivo": "poblado_b07.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Patio del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": null
+ },
+ {
+  "archivo": "poblado_b08.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Patio del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": null
+ },
+ {
+  "archivo": "poblado_b09.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Patio del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": null
+ },
+ {
+  "archivo": "poblado_b10.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Patio del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": null
+ },
+ {
+  "archivo": "poblado_b11.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Patio del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": null
+ },
+ {
+  "archivo": "poblado_b12.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Patio del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": null
+ },
+ {
+  "archivo": "poblado_b13.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Patio del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": null
+ },
+ {
+  "archivo": "poblado_b14.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Patio del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": null
+ },
+ {
+  "archivo": "poblado_b15.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Patio del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": null
+ },
+ {
+  "archivo": "poblado_b16.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Patio del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": null
+ },
+ {
+  "archivo": "poblado_b17.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Patio del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": null
+ },
+ {
+  "archivo": "poblado_b18.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Patio del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": null
+ },
+ {
+  "archivo": "poblado_b19.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Patio del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": null
+ },
+ {
+  "archivo": "casa_v0.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b00_v0.json"
+ },
+ {
+  "archivo": "casa_v2.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b00_v2.json"
+ },
+ {
+  "archivo": "casa_v5.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b00_v5.json"
+ },
+ {
+  "archivo": "casa_v0.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b01_v0.json"
+ },
+ {
+  "archivo": "casa_v5.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b01_v5.json"
+ },
+ {
+  "archivo": "casa_v0.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b02_v0.json"
+ },
+ {
+  "archivo": "casa_v3.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b02_v3.json"
+ },
+ {
+  "archivo": "casa_v5.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b02_v5.json"
+ },
+ {
+  "archivo": "casa_v0.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b03_v0.json"
+ },
+ {
+  "archivo": "casa_v3.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b03_v3.json"
+ },
+ {
+  "archivo": "casa_v5.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b03_v5.json"
+ },
+ {
+  "archivo": "casa_v0.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b04_v0.json"
+ },
+ {
+  "archivo": "casa_v3.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b04_v3.json"
+ },
+ {
+  "archivo": "casa_v0.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b05_v0.json"
+ },
+ {
+  "archivo": "casa_v3.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b05_v3.json"
+ },
+ {
+  "archivo": "casa_v6.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b05_v6.json"
+ },
+ {
+  "archivo": "casa_v0.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b06_v0.json"
+ },
+ {
+  "archivo": "casa_v3.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b06_v3.json"
+ },
+ {
+  "archivo": "casa_v6.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b06_v6.json"
+ },
+ {
+  "archivo": "casa_v3.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b07_v3.json"
+ },
+ {
+  "archivo": "casa_v6.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b07_v6.json"
+ },
+ {
+  "archivo": "casa_v1.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b08_v1.json"
+ },
+ {
+  "archivo": "casa_v6.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b08_v6.json"
+ },
+ {
+  "archivo": "casa_v1.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b09_v1.json"
+ },
+ {
+  "archivo": "casa_v6.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b09_v6.json"
+ },
+ {
+  "archivo": "casa_v1.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b10_v1.json"
+ },
+ {
+  "archivo": "casa_v6.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b10_v6.json"
+ },
+ {
+  "archivo": "casa_v1.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b11_v1.json"
+ },
+ {
+  "archivo": "casa_v4.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b11_v4.json"
+ },
+ {
+  "archivo": "casa_v1.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b12_v1.json"
+ },
+ {
+  "archivo": "casa_v4.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b12_v4.json"
+ },
+ {
+  "archivo": "casa_v1.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b13_v1.json"
+ },
+ {
+  "archivo": "casa_v4.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b13_v4.json"
+ },
+ {
+  "archivo": "casa_v4.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b14_v4.json"
+ },
+ {
+  "archivo": "casa_v7.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b14_v7.json"
+ },
+ {
+  "archivo": "casa_v4.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b15_v4.json"
+ },
+ {
+  "archivo": "casa_v7.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b15_v7.json"
+ },
+ {
+  "archivo": "casa_v4.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b16_v4.json"
+ },
+ {
+  "archivo": "casa_v7.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b16_v7.json"
+ },
+ {
+  "archivo": "casa_v2.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b17_v2.json"
+ },
+ {
+  "archivo": "casa_v7.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b17_v7.json"
+ },
+ {
+  "archivo": "casa_v2.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b18_v2.json"
+ },
+ {
+  "archivo": "casa_v7.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b18_v7.json"
+ },
+ {
+  "archivo": "casa_v2.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b19_v2.json"
+ },
+ {
+  "archivo": "casa_v7.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casa del poblado",
+  "nota": "La extensión del poblado y que estaba amurallado son seguros; no se ha excavado, así que casas, calles y altura del muro son una propuesta.",
+  "lejos": 85,
+  "repite": "inst_b19_v7.json"
+ },
+ {
+  "archivo": "caserio_d1200.glb",
+  "epocas": [
+   "d1200"
+  ],
+  "colision": "caserio_d1200_col.glb",
+  "certeza": "hipotesis",
+  "nombre": "Caserío al norte de la iglesia",
+  "nota": "La aldea cristiana estuvo al norte en los siglos XII y XIII; la forma de las casas, corrales y aperos es una propuesta.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "caserio_d1200_canales.glb",
+  "epocas": [
+   "d1200"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Caserío al norte de la iglesia",
+  "nota": "La forma de las casas y sus tejados es una propuesta.",
+  "lejos": 0,
+  "repite": null,
+  "sin_sombra": true
+ },
+ {
+  "archivo": "casas_c950_canales.glb",
+  "epocas": [
+   "c950"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Casas de adobe junto a la iglesia",
+  "nota": "La forma de las casas y sus tejados es una propuesta.",
+  "lejos": 0,
+  "repite": null,
+  "sin_sombra": true
+ },
+ {
+  "archivo": "foso_d1200.glb",
+  "epocas": [
+   "d1200"
+  ],
+  "colision": "foso_d1200_col.glb",
+  "certeza": "documentado",
+  "nombre": "Tumbas del foso",
+  "nota": "El foso y el lugar de las tumbas son seguros; los montículos, las lajas, las cruces de madera y el entibado son una propuesta.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "portico_d1200.glb",
+  "epocas": [
+   "d1200"
+  ],
+  "colision": "portico_d1200_col.glb",
+  "certeza": "hipotesis",
+  "nombre": "Pórtico hundido",
+  "nota": "La planta del pórtico es segura; no se sabe cuándo cayó.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "recrecido_d1200.glb",
+  "epocas": [
+   "d1200"
+  ],
+  "colision": null,
+  "certeza": "probable",
+  "nombre": "Recrecido del ábside",
+  "nota": "Este muro tosco envuelve el frontón en una fotografía de hacia 1911 que Gómez-Moreno publicó en 1919. No se sabe si es de época islámica o cristiana; que ya estuviera en 1200 es probable.",
+  "lejos": 0,
+  "repite": null
+ }
+]

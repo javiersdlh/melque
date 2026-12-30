@@ -1,0 +1,1430 @@
+{
+ "anio": "Hacia 820",
+ "nombre": "Un monasterio que se defiende",
+ "documentado": "tras un ataque se levantó una muralla de dos muros con puerta de rastrillo, se pusieron tres altares y un suelo rojizo. Junto al pórtico se enterraba bajo losas de granito.",
+ "probable": "la torre junto a la cabecera y dos presas más.",
+ "hipotesis": "la altura de muros y torre, las almenas y para qué servía la sala de los arcos, quizá un osario.",
+ "resumen": "Nadie sabe quién atacó. Los arqueólogos fechan la reforma en torno al año 800.",
+ "inicio": [
+  0.7,
+  22.0,
+  0
+ ],
+ "mapa": [
+  -56,
+  -58,
+  110
+ ],
+ "suelo": "piedra",
+ "dentro": [
+  [
+   4.0,
+   6.3,
+   -8.3,
+   -5.1
+  ],
+  [
+   4.1,
+   6.45,
+   -5.2,
+   -2.3
+  ],
+  [
+   -8.4,
+   -4.3,
+   3.6,
+   10.6
+  ]
+ ],
+ "sondas": [
+  [
+   5.2,
+   1.4,
+   -5.6,
+   3.4,
+   5.4,
+   6.2
+  ],
+  [
+   -6.4,
+   1.7,
+   7.2,
+   4.6,
+   6.0,
+   7.4
+  ],
+  [
+   0.6,
+   1.8,
+   13.6,
+   4.8,
+   5.4,
+   5.4,
+   0,
+   4.0
+  ],
+  [
+   -24.55,
+   1.6,
+   -7.05,
+   22.5,
+   5.0,
+   3.4,
+   -51.7,
+   4.0
+  ]
+ ],
+ "ruta": [
+  [
+   0.6,
+   17.5
+  ],
+  [
+   0.4,
+   9.0
+  ],
+  [
+   0,
+   0.5
+  ],
+  [
+   -6,
+   0.3
+  ],
+  [
+   -5.9,
+   5.5
+  ],
+  [
+   -6,
+   0.3
+  ],
+  [
+   6,
+   -0.2
+  ],
+  [
+   0,
+   -1.5
+  ],
+  [
+   -0.4,
+   -6.4
+  ],
+  [
+   0.3,
+   7
+  ],
+  [
+   0.7,
+   19
+  ]
+ ],
+ "fuera": [
+  [
+   2.5,
+   20.5
+  ],
+  [
+   -5,
+   18.3
+  ],
+  [
+   -9.5,
+   17
+  ],
+  [
+   2.5,
+   20.5
+  ],
+  [
+   4.8,
+   19
+  ]
+ ],
+ "salas": [
+  [
+   -20.8,
+   0,
+   -35.9,
+   0.783,
+   -0.622
+  ],
+  [
+   -30.86,
+   0,
+   -26.07,
+   0.783,
+   -0.622
+  ],
+  [
+   -31.37,
+   0.1,
+   -7.73,
+   0.64,
+   0.77
+  ],
+  [
+   -50,
+   -4.8,
+   -55,
+   0.629,
+   0.777
+  ]
+ ],
+ "rebote_noche": 0.08,
+ "hogar_sin_caja": true,
+ "sin_pared": [
+  [
+   3.85,
+   0.56,
+   -6.0,
+   6.2,
+   1.02,
+   -5.62
+  ],
+  [
+   8.17,
+   0.13,
+   -1.37,
+   9.09,
+   0.97,
+   0.89
+  ]
+ ],
+ "pared_fina": [
+  [
+   3.9,
+   0.55,
+   -5.7,
+   5.05,
+   1.03,
+   -5.64
+  ],
+  [
+   5.05,
+   0.55,
+   -5.7,
+   6.2,
+   1.03,
+   -5.64
+  ],
+  [
+   8.24,
+   0.14,
+   -1.3,
+   9.02,
+   0.86,
+   0.82
+  ]
+ ],
+ "fichas_zona": [
+  {
+   "nombre": "Cortinas del cancel",
+   "certeza": "probable",
+   "nota": "El cancel está documentado; que llevara cortinas es probable.",
+   "cajas": [
+    [
+     -1.8,
+     0.13,
+     -2.74,
+     -1.0,
+     3.69,
+     -2.61
+    ],
+    [
+     -0.5,
+     0.13,
+     -2.74,
+     0.04,
+     3.69,
+     -2.61
+    ],
+    [
+     -0.04,
+     1.29,
+     -2.74,
+     0.3,
+     3.69,
+     -2.62
+    ],
+    [
+     0.86,
+     1.29,
+     -2.74,
+     1.57,
+     3.69,
+     -2.62
+    ]
+   ]
+  },
+  {
+   "nombre": "Suelo rojizo",
+   "certeza": "documentado",
+   "nota": "Suelo de mortero rojizo con cerámica machacada: documentado.",
+   "suelo": true,
+   "cajas": [
+    [
+     -1.75,
+     -0.14,
+     -11.75,
+     1.5,
+     0.3,
+     9.5
+    ],
+    [
+     -8.75,
+     -0.13,
+     -1.75,
+     -1.75,
+     0.19,
+     2.0
+    ],
+    [
+     1.5,
+     -0.1,
+     -2.0,
+     8.0,
+     0.21,
+     1.75
+    ],
+    [
+     -6.75,
+     -0.1,
+     -8.25,
+     -4.75,
+     0.26,
+     -1.75
+    ],
+    [
+     1.5,
+     -0.14,
+     3.0,
+     2.5,
+     0.18,
+     10.0
+    ],
+    [
+     4.25,
+     -0.09,
+     -5.0,
+     6.5,
+     0.14,
+     -2.0
+    ],
+    [
+     -2.5,
+     -0.04,
+     -11.75,
+     -1.75,
+     0.31,
+     -3.25
+    ],
+    [
+     1.5,
+     -0.06,
+     -7.5,
+     2.25,
+     0.25,
+     -3.5
+    ],
+    [
+     -4.75,
+     -0.04,
+     -7.0,
+     -2.5,
+     0.17,
+     -6.0
+    ],
+    [
+     -2.25,
+     -0.13,
+     3.25,
+     -1.75,
+     0.17,
+     7.25
+    ],
+    [
+     4.75,
+     -0.1,
+     1.75,
+     8.0,
+     0.18,
+     2.25
+    ],
+    [
+     -8.75,
+     -0.13,
+     2.0,
+     -3.0,
+     0.18,
+     2.25
+    ],
+    [
+     -1.75,
+     0.02,
+     -12.25,
+     1.0,
+     0.31,
+     -11.75
+    ],
+    [
+     2.25,
+     -0.06,
+     -7.5,
+     3.25,
+     0.24,
+     -6.25
+    ],
+    [
+     -7.0,
+     -0.05,
+     -8.25,
+     -6.75,
+     0.26,
+     -3.5
+    ],
+    [
+     -6.5,
+     -0.12,
+     2.25,
+     -5.5,
+     0.1,
+     3.25
+    ],
+    [
+     1.5,
+     -0.03,
+     -11.5,
+     1.75,
+     0.3,
+     -7.5
+    ],
+    [
+     -8.5,
+     -0.11,
+     -2.25,
+     -7.0,
+     0.19,
+     -1.75
+    ],
+    [
+     -2.75,
+     0.0,
+     -11.0,
+     -2.5,
+     0.23,
+     -8.25
+    ],
+    [
+     -4.75,
+     -0.03,
+     -8.25,
+     -4.25,
+     0.26,
+     -7.0
+    ],
+    [
+     1.5,
+     -0.11,
+     1.75,
+     2.0,
+     0.1,
+     3.0
+    ],
+    [
+     2.5,
+     -0.05,
+     3.25,
+     2.75,
+     0.18,
+     5.75
+    ],
+    [
+     -7.25,
+     0.05,
+     -7.0,
+     -7.0,
+     0.26,
+     -5.0
+    ],
+    [
+     -4.75,
+     -0.04,
+     -6.0,
+     -4.25,
+     0.16,
+     -5.0
+    ],
+    [
+     -1.75,
+     -0.13,
+     9.5,
+     -0.75,
+     0.15,
+     10.0
+    ],
+    [
+     6.5,
+     0.0,
+     -4.5,
+     6.75,
+     0.2,
+     -2.5
+    ]
+   ]
+  },
+  {
+   "nombre": "Losas de las tumbas",
+   "certeza": "documentado",
+   "nota": "Junto al pórtico se enterraba bajo losas de granito.",
+   "suelo": true,
+   "cajas": [
+    [
+     -8.96,
+     -0.04,
+     12.25,
+     -8.24,
+     0.63,
+     14.35
+    ],
+    [
+     -7.66,
+     -0.03,
+     12.75,
+     -6.94,
+     0.64,
+     14.85
+    ],
+    [
+     -6.36,
+     -0.04,
+     12.95,
+     -5.64,
+     0.63,
+     15.05
+    ],
+    [
+     -5.26,
+     -0.03,
+     12.55,
+     -4.54,
+     0.64,
+     14.65
+    ],
+    [
+     -5.56,
+     0.03,
+     15.15,
+     -4.84,
+     0.7,
+     17.25
+    ],
+    [
+     -4.66,
+     0.02,
+     15.35,
+     -3.94,
+     0.69,
+     17.45
+    ],
+    [
+     -3.56,
+     0.0,
+     15.35,
+     -2.84,
+     0.67,
+     17.45
+    ],
+    [
+     -6.36,
+     0.17,
+     19.35,
+     -5.64,
+     0.84,
+     21.45
+    ],
+    [
+     -3.96,
+     0.17,
+     19.75,
+     -3.24,
+     0.84,
+     21.85
+    ],
+    [
+     -3.56,
+     -0.03,
+     12.65,
+     -2.84,
+     0.64,
+     14.75
+    ]
+   ]
+  }
+ ],
+ "id": "b820",
+ "mallas_fuera": [
+  "e00_original_p0_13",
+  "e00_original_p0_14",
+  "e00_original_p0_22",
+  "e00_original_p0_23",
+  "e00_original_p0_24",
+  "e00_original_p0_33",
+  "e00_original_p1_12",
+  "e00_original_p1_13",
+  "e00_original_p1_14",
+  "e00_original_p1_22",
+  "e00_original_p1_23",
+  "e00_original_p1_24",
+  "e00_original_p1_33",
+  "e00_original_p2_12",
+  "e00_original_p2_13",
+  "e00_original_p2_14",
+  "e00_original_p2_22",
+  "e00_original_p2_23",
+  "e00_original_p2_24",
+  "e00_original_p2_33",
+  "e00_original_p3_12",
+  "e00_original_p3_13",
+  "e00_original_p3_14",
+  "e00_original_p3_22",
+  "e00_original_p3_23",
+  "e00_original_p3_24",
+  "e00_original_p3_33"
+ ],
+ "sin_c00": true,
+ "ocultar": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22
+ ],
+ "sin_tapas": [
+  "t01",
+  "t05",
+  "t07",
+  "t08",
+  "t09",
+  "t10",
+  "t10_anexo_esquina",
+  "t10_anexo_pared_brazo",
+  "t10_anexo_pared_nave",
+  "t11",
+  "t11_pie_fachada"
+ ],
+ "obra": [
+  {
+   "certeza": "documentado",
+   "nombre": "Sillares de la iglesia",
+   "nota": "Muros reales escaneados; donde había obra moderna se ha continuado la sillería con piedras del propio edificio.",
+   "sombra_doble": true,
+   "lejos": 0,
+   "equipo": "huecos",
+   "archivo": "res://epocas/obra/huecos/silleria_b820.glb",
+   "colision": "res://epocas/obra/huecos/colision_b820.glb",
+   "repite": null
+  },
+  {
+   "certeza": "probable",
+   "nombre": "Cubiertas",
+   "nota": "Se hallaron restos de cinco cruces caladas de piedra; que coronaran los tejados es hipótesis. Las tejas son probables.",
+   "lejos": 0,
+   "equipo": "huecos",
+   "archivo": "res://epocas/obra/huecos/cubiertas_b820.glb",
+   "colision": null,
+   "repite": null
+  },
+  {
+   "certeza": "documentado",
+   "nombre": "Suelo interior",
+   "nota": "Suelo de mortero rojizo con cerámica machacada: documentado.",
+   "lejos": 0,
+   "equipo": "huecos",
+   "archivo": "res://epocas/obra/huecos/suelos_b820.glb",
+   "colision": null,
+   "repite": null
+  },
+  {
+   "certeza": "hipotesis",
+   "nombre": "Puertas y rejas",
+   "nota": "Las ventanas tuvieron rejas de barrotes y las puertas se cerraban; su dibujo es supuesto.",
+   "lejos": 0,
+   "equipo": "huecos",
+   "archivo": "res://epocas/obra/huecos/carpinteria_b820.glb",
+   "colision": null,
+   "repite": null
+  },
+  {
+   "certeza": "probable",
+   "nombre": "Cubiertas",
+   "nota": "La pendiente sale de los frontones; la teja está documentada en el monasterio y es probable en la iglesia.",
+   "sin_sombra": true,
+   "lejos": 0,
+   "equipo": "huecos",
+   "archivo": "res://epocas/obra/huecos/canales_b820.glb",
+   "colision": null,
+   "repite": null
+  },
+  {
+   "certeza": "documentado",
+   "nombre": "Sillares de la iglesia",
+   "nota": "Muros reales escaneados; donde había obra moderna o daños posteriores se ha continuado la sillería con piedras del propio edificio.",
+   "sombra_doble": true,
+   "lejos": 0,
+   "equipo": "huecos",
+   "archivo": "res://epocas/obra/huecos/silleria_ab.glb",
+   "colision": "res://epocas/obra/huecos/silleria_ab_col.glb",
+   "repite": null
+  },
+  {
+   "certeza": "documentado",
+   "nombre": "Sillares de la iglesia",
+   "nota": "El tapiado del fondo de las capillas; las piedras son del propio edificio.",
+   "lejos": 0,
+   "equipo": "huecos",
+   "archivo": "res://epocas/obra/huecos/silleria_ab_b820.glb",
+   "colision": null,
+   "repite": null
+  },
+  {
+   "certeza": "documentado",
+   "nombre": "Sillares de la iglesia",
+   "nota": "Relleno del muro por detrás de las piedras.",
+   "lejos": 0,
+   "equipo": "huecos",
+   "archivo": "res://epocas/obra/huecos/arreglos_ab.glb",
+   "colision": null,
+   "repite": null
+  },
+  {
+   "certeza": "hipotesis",
+   "nombre": "Peldaños de la puerta norte",
+   "nota": "El suelo de la habitación con tumba queda más bajo; los peldaños son hipótesis.",
+   "lejos": 0,
+   "equipo": "huecos",
+   "archivo": "res://epocas/obra/huecos/arreglos_b820.glb",
+   "colision": "res://epocas/obra/huecos/arreglos_b820_col.glb",
+   "repite": null
+  },
+  {
+   "certeza": "documentado",
+   "nombre": "Pórtico",
+   "nota": "La planta y los tres huecos se excavaron; los arcos de herradura y la bóveda son probables, y las alturas, supuestas. No se sabe cuándo se hundió.",
+   "lejos": 0,
+   "equipo": "piezas",
+   "archivo": "res://epocas/obra/piezas/portico.glb",
+   "colision": "res://epocas/obra/piezas/portico_col.glb",
+   "repite": null
+  },
+  {
+   "certeza": "documentado",
+   "nombre": "Habitación sur",
+   "nota": "Se excavó la planta y se sabe que tenía bóveda de cañón de herradura; la altura y el tejado son supuestos.",
+   "lejos": 0,
+   "equipo": "piezas",
+   "archivo": "res://epocas/obra/piezas/habitacion_sur.glb",
+   "colision": "res://epocas/obra/piezas/habitacion_sur_col.glb",
+   "repite": null
+  },
+  {
+   "certeza": "documentado",
+   "nombre": "Habitación de los arcos",
+   "nota": "Muros y nichos se conservan; la bóveda es probable, y la altura y el tejado, supuestos. No se sabe con seguridad para qué servía ni cuándo perdió la bóveda.",
+   "lejos": 0,
+   "equipo": "piezas",
+   "archivo": "res://epocas/obra/piezas/habitacion_arcos.glb",
+   "colision": "res://epocas/obra/piezas/habitacion_arcos_col.glb",
+   "repite": null
+  },
+  {
+   "certeza": "hipotesis",
+   "nombre": "Envoltorios y vasijas de los nichos",
+   "nota": "No se sabe qué guardaban los nichos; quizá huesos o reliquias.",
+   "lejos": 25,
+   "equipo": "piezas",
+   "archivo": "res://epocas/obra/piezas/nichos_b820.glb",
+   "colision": null,
+   "repite": null
+  },
+  {
+   "certeza": "documentado",
+   "nombre": "Cancel del coro",
+   "nota": "En la reforma quedó un solo cancel, con un larguero viejo usado de umbral. Las cortinas son probables.",
+   "lejos": 30,
+   "equipo": "piezas",
+   "archivo": "res://epocas/obra/piezas/cancel_crucero_b820.glb",
+   "colision": "res://epocas/obra/piezas/cancel_crucero_b820_col.glb",
+   "repite": null
+  },
+  {
+   "certeza": "probable",
+   "nombre": "Altar mayor",
+   "nota": "Se conocen trozos de su pie de mármol y un dibujo de 1788; cómo se montaba es probable y el sitio exacto, supuesto.",
+   "lejos": 30,
+   "equipo": "piezas",
+   "archivo": "res://epocas/obra/piezas/altar_mayor.glb",
+   "colision": "res://epocas/obra/piezas/altar_mayor_col.glb",
+   "repite": null
+  },
+  {
+   "certeza": "documentado",
+   "nombre": "Altares de las capillas",
+   "nota": "Se conoce un soporte, un trozo de columna con hueco para reliquias; del otro, solo la huella redonda. La altura es supuesta.",
+   "lejos": 25,
+   "equipo": "piezas",
+   "archivo": "res://epocas/obra/piezas/altares_capillas.glb",
+   "colision": "res://epocas/obra/piezas/altares_capillas_col.glb",
+   "repite": null
+  },
+  {
+   "certeza": "documentado",
+   "nombre": "Columnas del ábside",
+   "nota": "Hubo dos columnas a la entrada del ábside; no se sabe si llevaban capiteles, y los lisos que ve son una suposición.",
+   "lejos": 30,
+   "equipo": "piezas",
+   "archivo": "res://epocas/obra/piezas/columnas_abside.glb",
+   "colision": "res://epocas/obra/piezas/columnas_abside_col.glb",
+   "repite": null
+  },
+  {
+   "certeza": "hipotesis",
+   "nombre": "Sepulcro del brazo sur",
+   "nota": "El nicho con arco se conserva; el sarcófago liso es supuesto. La inscripción se perdió y no la hemos inventado.",
+   "lejos": 25,
+   "equipo": "piezas",
+   "archivo": "res://epocas/obra/piezas/arcosolio.glb",
+   "colision": "res://epocas/obra/piezas/arcosolio_col.glb",
+   "repite": null
+  },
+  {
+   "certeza": "documentado",
+   "nombre": "Estucos de los arcos",
+   "nota": "Quedan restos en el arco sur: roleos que salen de una copa y un friso de lises. En los demás arcos son probables.",
+   "lejos": 40,
+   "equipo": "piezas",
+   "archivo": "res://epocas/obra/piezas/estucos.glb",
+   "colision": null,
+   "repite": null
+  },
+  {
+   "certeza": "hipotesis",
+   "nombre": "Lámparas de aceite",
+   "nota": "Una iglesia así necesitaba luz, pero no conocemos ninguna lámpara hallada aquí.",
+   "lejos": 25,
+   "equipo": "piezas",
+   "archivo": "res://epocas/obra/piezas/lamparas_monasterio.glb",
+   "colision": null,
+   "repite": null
+  },
+  {
+   "certeza": "probable",
+   "nombre": "Edificio este del monasterio",
+   "nota": "Los muros del tercio norte y las impostas talladas del portal se excavaron; el resto de la planta es probable, y la altura y los tejados, hipótesis.",
+   "lejos": 0,
+   "equipo": "monasterio",
+   "archivo": "res://epocas/obra/monasterio/edificio_este.glb",
+   "colision": "res://epocas/obra/monasterio/edificio_este_col.glb",
+   "repite": null
+  },
+  {
+   "certeza": "hipotesis",
+   "nombre": "Refectorio",
+   "nota": "El excavador cree que el comedor estaba en este edificio; el sitio de la sala, las mesas y el atril son hipótesis.",
+   "lejos": 70,
+   "equipo": "monasterio",
+   "archivo": "res://epocas/obra/monasterio/refectorio.glb",
+   "colision": "res://epocas/obra/monasterio/refectorio_col.glb",
+   "repite": null
+  },
+  {
+   "certeza": "probable",
+   "nombre": "Edificio norte y sus pórticos",
+   "nota": "Se excavaron el extremo suroeste y los pilares de granito; el resto de la planta es probable y los alzados, hipótesis. Los propios excavadores dudan del pórtico de madera.",
+   "lejos": 0,
+   "equipo": "monasterio",
+   "archivo": "res://epocas/obra/monasterio/edificio_norte.glb",
+   "colision": "res://epocas/obra/monasterio/edificio_norte_col.glb",
+   "repite": null
+  },
+  {
+   "certeza": "hipotesis",
+   "nombre": "Dormitorio",
+   "nota": "Que en este edificio se durmiera es idea del excavador; el sitio, los jergones y las mantas son hipótesis.",
+   "lejos": 60,
+   "equipo": "monasterio",
+   "archivo": "res://epocas/obra/monasterio/dormitorio.glb",
+   "colision": "res://epocas/obra/monasterio/dormitorio_col.glb",
+   "repite": null
+  },
+  {
+   "certeza": "probable",
+   "nombre": "Tercer recinto: servicios",
+   "nota": "Se excavó el lado norte; el resto del trazado es probable. Los usos y las alturas son hipótesis.",
+   "lejos": 0,
+   "equipo": "monasterio",
+   "archivo": "res://epocas/obra/monasterio/recinto_servicios.glb",
+   "colision": "res://epocas/obra/monasterio/recinto_servicios_col.glb",
+   "repite": null
+  },
+  {
+   "certeza": "hipotesis",
+   "nombre": "Cocina y horno",
+   "nota": "Hubo un recinto de servicios; que la cocina y el horno estuvieran aquí es hipótesis.",
+   "lejos": 60,
+   "equipo": "monasterio",
+   "archivo": "res://epocas/obra/monasterio/cocina.glb",
+   "colision": "res://epocas/obra/monasterio/cocina_col.glb",
+   "repite": null
+  },
+  {
+   "certeza": "probable",
+   "nombre": "Muro sureste",
+   "nota": "Solo se conoce el arranque; el trazado es probable, y el cierre hasta el primer recinto, hipótesis.",
+   "lejos": 0,
+   "equipo": "monasterio",
+   "archivo": "res://epocas/obra/monasterio/ala_sureste.glb",
+   "colision": "res://epocas/obra/monasterio/ala_sureste_col.glb",
+   "repite": null
+  },
+  {
+   "certeza": "documentado",
+   "nombre": "Muro entre recintos, con el paso estrechado",
+   "nota": "Los cimientos y el paso estrecho se excavaron. Más al sur no se conoce cómo seguía. La altura es hipótesis.",
+   "lejos": 0,
+   "equipo": "monasterio",
+   "archivo": "res://epocas/obra/monasterio/muros_recintos_b.glb",
+   "colision": "res://epocas/obra/monasterio/muros_recintos_b_col.glb",
+   "repite": null
+  },
+  {
+   "certeza": "probable",
+   "nombre": "Tapia abandonada",
+   "nota": "Consta que el primer recinto se abandonó; el aspecto de la ruina es hipótesis.",
+   "lejos": 0,
+   "equipo": "monasterio",
+   "archivo": "res://epocas/obra/monasterio/tapia_caida.glb",
+   "colision": "res://epocas/obra/monasterio/tapia_caida_col.glb",
+   "repite": null
+  },
+  {
+   "certeza": "documentado",
+   "nombre": "Pileta y canal del patio",
+   "nota": "Se excavaron los dos; el brocal y el agua son hipótesis.",
+   "lejos": 0,
+   "equipo": "monasterio",
+   "archivo": "res://epocas/obra/monasterio/pileta_canal.glb",
+   "colision": "res://epocas/obra/monasterio/pileta_canal_col.glb",
+   "repite": null
+  },
+  {
+   "certeza": "hipotesis",
+   "nombre": "Objetos de la vida diaria",
+   "nota": "Leña, cántaros, aperos y ropa tendida: hipótesis para dar vida al patio.",
+   "lejos": 60,
+   "equipo": "monasterio",
+   "archivo": "res://epocas/obra/monasterio/ajuar.glb",
+   "colision": "res://epocas/obra/monasterio/ajuar_col.glb",
+   "repite": null
+  },
+  {
+   "certeza": "documentado",
+   "nombre": "Muralla y puerta de rastrillos",
+   "nota": "Los dos muros, la puerta de doble rastrillo y el torreón se excavaron, hasta unos 3 metros más allá de la puerta; lo que sigue lo suponen los excavadores. El adarve, las barandillas, las almenas y todas las alturas son hipótesis.",
+   "lejos": 0,
+   "equipo": "monasterio",
+   "archivo": "res://epocas/obra/monasterio/muralla.glb",
+   "colision": "res://epocas/obra/monasterio/muralla_col.glb",
+   "repite": null
+  },
+  {
+   "certeza": "documentado",
+   "nombre": "Escalera y cuerpo de guardia",
+   "nota": "Se hallaron los arranques; el alzado es hipótesis.",
+   "lejos": 0,
+   "equipo": "monasterio",
+   "archivo": "res://epocas/obra/monasterio/guardia.glb",
+   "colision": "res://epocas/obra/monasterio/guardia_col.glb",
+   "repite": null
+  },
+  {
+   "certeza": "documentado",
+   "nombre": "Tapias del patio",
+   "nota": "Dividían el patio en zonas. Se excavaron hasta donde acaban aquí; el resto no se conoce. La altura, el paso y el remate son hipótesis.",
+   "lejos": 0,
+   "equipo": "monasterio",
+   "archivo": "res://epocas/obra/monasterio/tapias_patio.glb",
+   "colision": "res://epocas/obra/monasterio/tapias_patio_col.glb",
+   "repite": null
+  },
+  {
+   "certeza": "documentado",
+   "nombre": "Habitación con tumba",
+   "nota": "La planta y la tumba se excavaron; las paredes y el tejado son hipótesis.",
+   "lejos": 0,
+   "equipo": "monasterio",
+   "archivo": "res://epocas/obra/monasterio/habitacion_tumba.glb",
+   "colision": "res://epocas/obra/monasterio/habitacion_tumba_col.glb",
+   "repite": null
+  },
+  {
+   "certeza": "probable",
+   "nombre": "Torre junto al ábside",
+   "nota": "La planta y el relleno macizo se excavaron; que fuera una torre es probable, y su altura y la galería de madera, hipótesis.",
+   "lejos": 0,
+   "equipo": "monasterio",
+   "archivo": "res://epocas/obra/monasterio/torre_abside.glb",
+   "colision": "res://epocas/obra/monasterio/torre_abside_col.glb",
+   "repite": null
+  },
+  {
+   "certeza": "documentado",
+   "nombre": "Soportal con tumba",
+   "nota": "La planta y la tumba se excavaron; los postes y el tejado son hipótesis.",
+   "lejos": 0,
+   "equipo": "monasterio",
+   "archivo": "res://epocas/obra/monasterio/soportal.glb",
+   "colision": "res://epocas/obra/monasterio/soportal_col.glb",
+   "repite": null
+  },
+  {
+   "certeza": "documentado",
+   "nombre": "Cementerio de los monjes",
+   "nota": "Las tumbas y el comienzo de la cerca se excavaron; los excavadores suponen que seguía recta. La altura, el cierre con la muralla y la fosa abierta son hipótesis.",
+   "lejos": 0,
+   "equipo": "monasterio",
+   "archivo": "res://epocas/obra/monasterio/cementerio.glb",
+   "colision": "res://epocas/obra/monasterio/cementerio_col.glb",
+   "repite": null
+  },
+  {
+   "certeza": "hipotesis",
+   "nombre": "Ropa tendida",
+   "nota": "Leña, cántaros, aperos y ropa tendida: hipótesis para dar vida al patio.",
+   "lejos": 60,
+   "sin_sombra": true,
+   "equipo": "monasterio",
+   "archivo": "res://epocas/obra/monasterio/ropa_tendida.glb",
+   "colision": null,
+   "repite": null
+  },
+  {
+   "certeza": "hipotesis",
+   "lejos": 0,
+   "nombre": "Sillares de la iglesia",
+   "nota": "Donde el escaneo tiene un roto o una junta mal cerrada se ha continuado la piedra con piedra del mismo muro.",
+   "sombra_doble": true,
+   "equipo": "juntas",
+   "archivo": "res://epocas/obra/juntas/juntas_piedra_b820.glb",
+   "colision": null,
+   "repite": null
+  },
+  {
+   "certeza": "hipotesis",
+   "lejos": 0,
+   "nombre": "Dinteles y juntas",
+   "nota": "Donde el escaneo tiene un roto o una junta mal cerrada se ha continuado la piedra con piedra del mismo muro.",
+   "luz_como": "huecos/carpinteria_b820.glb",
+   "equipo": "juntas",
+   "archivo": "res://epocas/obra/juntas/juntas_obra_b820.glb",
+   "colision": null,
+   "repite": null
+  },
+  {
+   "certeza": "hipotesis",
+   "lejos": 0,
+   "nombre": "Tejado",
+   "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+   "sin_sombra": true,
+   "luz_como": "piezas/portico.glb",
+   "equipo": "juntas",
+   "archivo": "res://epocas/obra/juntas/tejas_portico.glb",
+   "colision": null,
+   "repite": null
+  },
+  {
+   "certeza": "hipotesis",
+   "lejos": 0,
+   "nombre": "Tejado",
+   "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+   "sin_sombra": true,
+   "luz_como": "piezas/habitacion_sur.glb",
+   "equipo": "juntas",
+   "archivo": "res://epocas/obra/juntas/tejas_habitacion_sur.glb",
+   "colision": null,
+   "repite": null
+  },
+  {
+   "certeza": "hipotesis",
+   "lejos": 0,
+   "nombre": "Tejado",
+   "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+   "sin_sombra": true,
+   "luz_como": "piezas/habitacion_arcos.glb",
+   "equipo": "juntas",
+   "archivo": "res://epocas/obra/juntas/tejas_habitacion_arcos.glb",
+   "colision": null,
+   "repite": null
+  },
+  {
+   "certeza": "hipotesis",
+   "lejos": 0,
+   "nombre": "Tejado",
+   "nota": "Barro entre el lecho y la teja, como se cierran los tejados de teja curva.",
+   "sin_sombra": true,
+   "luz_como": "monasterio/habitacion_tumba.glb",
+   "equipo": "juntas",
+   "archivo": "res://epocas/obra/juntas/tejas_habitacion_tumba.glb",
+   "colision": null,
+   "repite": null
+  },
+  {
+   "certeza": "hipotesis",
+   "lejos": 0,
+   "nombre": "Refectorio",
+   "nota": "El excavador cree que el comedor estaba en este edificio; el sitio de la sala, las mesas y el atril son hipótesis.",
+   "luz_como": "monasterio/edificio_este.glb",
+   "equipo": "juntas",
+   "archivo": "res://epocas/obra/juntas/r1_refectorio.glb",
+   "colision": null,
+   "repite": null
+  },
+  {
+   "certeza": "hipotesis",
+   "lejos": 0,
+   "nombre": "Cocina",
+   "nota": "Masa de pan en la artesa: hipótesis.",
+   "luz_como": "monasterio/cocina.glb",
+   "equipo": "juntas",
+   "archivo": "res://epocas/obra/juntas/r1_cocina.glb",
+   "colision": null,
+   "repite": null
+  },
+  {
+   "certeza": "hipotesis",
+   "lejos": 60,
+   "nombre": "Leña",
+   "nota": "Leña, cántaros, aperos y ropa tendida: hipótesis para dar vida al patio.",
+   "sin_sombra": true,
+   "luz_como": "monasterio/ajuar.glb",
+   "equipo": "juntas",
+   "archivo": "res://epocas/obra/juntas/r1_lena_ajuar.glb",
+   "colision": null,
+   "repite": null
+  },
+  {
+   "certeza": "hipotesis",
+   "lejos": 0,
+   "nombre": "Leña",
+   "nota": "Leña apilada junto al horno: hipótesis.",
+   "sin_sombra": true,
+   "luz_como": "monasterio/cocina.glb",
+   "equipo": "juntas",
+   "archivo": "res://epocas/obra/juntas/r1_lena_cocina.glb",
+   "colision": null,
+   "repite": null
+  },
+  {
+   "certeza": "hipotesis",
+   "lejos": 0,
+   "nombre": "Pórtico",
+   "nota": "La altura y el tejado del pórtico son una hipótesis.",
+   "luz_como": "monasterio/edificio_norte.glb",
+   "equipo": "juntas",
+   "archivo": "res://epocas/obra/juntas/r1_portico_norte.glb",
+   "colision": null,
+   "repite": null
+  },
+  {
+   "certeza": "hipotesis",
+   "lejos": 0,
+   "nombre": "Sillares de la iglesia",
+   "nota": "Donde el escaneo tiene un roto, una junta mal cerrada o un cable de hoy se ha continuado la piedra con piedra del mismo muro.",
+   "sombra_doble": true,
+   "luz_como": "huecos/silleria_b820.glb",
+   "equipo": "juntas",
+   "archivo": "res://epocas/obra/juntas/juntas_piedra_r1_b820.glb",
+   "colision": null,
+   "repite": null
+  },
+  {
+   "certeza": "hipotesis",
+   "lejos": 0,
+   "nombre": "Sillares de la iglesia",
+   "nota": "Donde el escaneo tiene una junta abierta se ha continuado la piedra.",
+   "sombra_doble": true,
+   "luz_como": "huecos/silleria_b820.glb",
+   "equipo": "juntas",
+   "archivo": "res://epocas/obra/juntas/r1_fondos_b820.glb",
+   "colision": null,
+   "repite": null
+  },
+  {
+   "certeza": "documentado",
+   "lejos": 0,
+   "nombre": "Muralla y puerta de rastrillos",
+   "nota": "Los dos muros, la puerta de doble rastrillo y el torreón se excavaron, hasta unos 3 metros más allá de la puerta; lo que sigue lo suponen los excavadores. El adarve, las barandillas, las almenas y todas las alturas son hipótesis.",
+   "luz_como": "monasterio/muralla.glb",
+   "equipo": "juntas",
+   "archivo": "res://epocas/obra/juntas/r1_muralla_b820.glb",
+   "colision": "res://epocas/obra/juntas/r1_muralla_b820_col.glb",
+   "repite": null
+  },
+  {
+   "certeza": "hipotesis",
+   "lejos": 0,
+   "nombre": "Habitación con tumba",
+   "nota": "La planta y la tumba se excavaron; las paredes y el tejado son hipótesis.",
+   "luz_como": "monasterio/habitacion_tumba.glb",
+   "equipo": "juntas",
+   "archivo": "res://epocas/obra/juntas/r1_tumba_b820.glb",
+   "colision": "res://epocas/obra/juntas/r1_tumba_b820_col.glb",
+   "repite": null
+  },
+  {
+   "certeza": "documentado",
+   "lejos": 0,
+   "nombre": "Cementerio de los monjes",
+   "nota": "Las tumbas y el comienzo de la cerca se excavaron; los excavadores suponen que seguía recta. La altura, el cierre con la muralla y la fosa abierta son hipótesis.",
+   "sin_sombra": true,
+   "luz_como": "monasterio/cementerio.glb",
+   "equipo": "juntas",
+   "archivo": "res://epocas/obra/juntas/r2_cementerio.glb",
+   "colision": null,
+   "repite": null
+  },
+  {
+   "certeza": "probable",
+   "lejos": 0,
+   "nombre": "Tapia abandonada",
+   "nota": "Consta que el primer recinto se abandonó; el aspecto de la ruina es hipótesis.",
+   "sin_sombra": true,
+   "luz_como": "monasterio/tapia_caida.glb",
+   "equipo": "juntas",
+   "archivo": "res://epocas/obra/juntas/r2_tapia_caida.glb",
+   "colision": null,
+   "repite": null
+  },
+  {
+   "certeza": "probable",
+   "lejos": 0,
+   "nombre": "Muro sureste",
+   "nota": "Solo se conoce el arranque; el trazado es probable, y el cierre hasta el primer recinto, hipótesis.",
+   "sin_sombra": true,
+   "luz_como": "monasterio/ala_sureste.glb",
+   "equipo": "juntas",
+   "archivo": "res://epocas/obra/juntas/r2_ala_sureste.glb",
+   "colision": null,
+   "repite": null
+  },
+  {
+   "certeza": "hipotesis",
+   "lejos": 0,
+   "nombre": "Habitación de los arcos",
+   "nota": "Muros y nichos se conservan; la bóveda es probable, y la altura y el tejado, supuestos.",
+   "luz_como": "piezas/habitacion_arcos.glb",
+   "equipo": "juntas",
+   "archivo": "res://epocas/obra/juntas/r2b_fondo_arcos_b820.glb",
+   "colision": null,
+   "repite": null
+  },
+  {
+   "certeza": "hipotesis",
+   "lejos": 0,
+   "nombre": "Sillares de la iglesia",
+   "nota": "Donde el escaneo tiene un roto, una junta mal cerrada o un cable de hoy se ha continuado la piedra con piedra del mismo muro.",
+   "sombra_doble": true,
+   "luz_como": "huecos/silleria_b820.glb",
+   "equipo": "juntas",
+   "archivo": "res://epocas/obra/juntas/r2_piedra_b820.glb",
+   "colision": null,
+   "repite": null
+  },
+  {
+   "certeza": "hipotesis",
+   "lejos": 0,
+   "nombre": "Habitación sur",
+   "nota": "Se excavó la planta y se sabe que tenía bóveda de cañón de herradura; la altura y el tejado son supuestos.",
+   "sombra_doble": true,
+   "luz_como": "piezas/habitacion_sur.glb",
+   "equipo": "juntas",
+   "archivo": "res://epocas/obra/juntas/r2_habsur_b820.glb",
+   "colision": null,
+   "repite": null
+  },
+  {
+   "certeza": "hipotesis",
+   "lejos": 0,
+   "nombre": "Sillares de la iglesia",
+   "nota": "La esquina con el pórtico está rehecha; el resto del muro es el escaneado.",
+   "sombra_doble": true,
+   "luz_como": "piezas/portico.glb",
+   "equipo": "juntas",
+   "archivo": "res://epocas/obra/juntas/r2_esquina_b820.glb",
+   "colision": "res://epocas/obra/juntas/r2_fosa_b820_col.glb",
+   "repite": null
+  },
+  {
+   "certeza": "documentado",
+   "lejos": 0,
+   "nombre": "Pileta y canal del patio",
+   "nota": "Se excavaron los dos; el brocal y el agua son hipótesis.",
+   "luz_como": "monasterio/pileta_canal.glb",
+   "equipo": "juntas",
+   "archivo": "res://epocas/obra/juntas/r2_pileta_b820.glb",
+   "colision": null,
+   "repite": null
+  },
+  {
+   "certeza": "hipotesis",
+   "lejos": 0,
+   "nombre": "Sillares de la iglesia",
+   "nota": "Donde el escaneo tiene un roto, una junta mal cerrada o un cable de hoy se ha continuado la piedra con piedra del mismo muro.",
+   "sombra_doble": true,
+   "luz_como": "huecos/silleria_b820.glb",
+   "equipo": "juntas",
+   "archivo": "res://epocas/obra/juntas/r3_piedra_b820.glb",
+   "colision": null,
+   "repite": null
+  },
+  {
+   "certeza": "documentado",
+   "lejos": 0,
+   "nombre": "Pileta y canal del patio",
+   "nota": "Se excavaron los dos; el brocal y el agua son hipótesis.",
+   "luz_como": "monasterio/pileta_canal.glb",
+   "equipo": "juntas",
+   "archivo": "res://epocas/obra/juntas/r3_canal_b820.glb",
+   "colision": null,
+   "repite": null
+  },
+  {
+   "certeza": "hipotesis",
+   "lejos": 0,
+   "nombre": "Edificio este",
+   "nota": "Los muros del tercio norte y las impostas talladas del portal se excavaron; el resto de la planta es probable, y la altura y los tejados, hipótesis.",
+   "sombra_doble": true,
+   "luz_como": "monasterio/edificio_este.glb",
+   "equipo": "juntas",
+   "archivo": "res://epocas/obra/juntas/r3_este_b820.glb",
+   "colision": null,
+   "repite": null
+  }
+ ],
+ "entorno": "res://epocas/obra/entorno/entorno_epoca.gd",
+ "consulta": [
+  {
+   "que": "Presa I",
+   "certeza": "documentado",
+   "sitio": [
+    185,
+    -201
+   ],
+   "nota": "Medidas y trazado publicados. El nivel del agua es hipótesis; que en 1911 estuviera seca es probable."
+  },
+  {
+   "que": "Presa II",
+   "certeza": "documentado",
+   "sitio": [
+    45,
+    -126
+   ],
+   "nota": "Es posterior a la I y la IV; que ya estuviera hacia 820 es probable. El nivel del agua es hipótesis."
+  },
+  {
+   "que": "Presa IV",
+   "certeza": "documentado",
+   "sitio": [
+    -94,
+    1
+   ],
+   "nota": "Medidas y taludes escalonados publicados. El nivel del agua es hipótesis; en 1911 ya estaba rota."
+  },
+  {
+   "que": "Presa V",
+   "certeza": "documentado",
+   "sitio": [
+    -160,
+    -122
+   ],
+   "nota": "Es posterior a la I y la IV; que ya estuviera hacia 820 es probable. Gómez-Moreno escribió en 1919 que aún era útil. El nivel del agua es hipótesis."
+  },
+  {
+   "que": "Cerca de la finca",
+   "certeza": "documentado",
+   "sitio": [
+    -157,
+    59
+   ],
+   "nota": "La cerca y su trazado están documentados, con un margen de unos 15 metros: por eso no llega a tocar los edificios. La altura, la puerta y qué tramos habían caído en cada época son hipótesis."
+  }
+ ],
+ "luz": {
+  "bloques": {
+   "huecos/silleria_b820.glb": 0,
+   "huecos/cubiertas_b820.glb": 20,
+   "huecos/suelos_b820.glb": 150,
+   "huecos/carpinteria_b820.glb": 199,
+   "huecos/canales_b820.glb": 239,
+   "huecos/silleria_ab.glb": 338,
+   "huecos/silleria_ab_b820.glb": 339,
+   "huecos/arreglos_ab.glb": 341,
+   "huecos/arreglos_b820.glb": 350,
+   "piezas/portico.glb": 352,
+   "piezas/habitacion_sur.glb": 406,
+   "piezas/habitacion_arcos.glb": 436,
+   "piezas/nichos_b820.glb": 524,
+   "piezas/cancel_crucero_b820.glb": 533,
+   "piezas/altar_mayor.glb": 555,
+   "piezas/altares_capillas.glb": 568,
+   "piezas/columnas_abside.glb": 569,
+   "piezas/arcosolio.glb": 571,
+   "piezas/estucos.glb": 572,
+   "piezas/lamparas_monasterio.glb": 613,
+   "monasterio/edificio_este.glb": 622,
+   "monasterio/refectorio.glb": 975,
+   "monasterio/edificio_norte.glb": 988,
+   "monasterio/dormitorio.glb": 1285,
+   "monasterio/recinto_servicios.glb": 1298,
+   "monasterio/cocina.glb": 1522,
+   "monasterio/ala_sureste.glb": 1534,
+   "monasterio/muros_recintos_b.glb": 1567,
+   "monasterio/tapia_caida.glb": 1580,
+   "monasterio/pileta_canal.glb": 1614,
+   "monasterio/ajuar.glb": 1618,
+   "monasterio/muralla.glb": 1626,
+   "monasterio/guardia.glb": 1668,
+   "monasterio/tapias_patio.glb": 1681,
+   "monasterio/habitacion_tumba.glb": 1699,
+   "monasterio/torre_abside.glb": 1710,
+   "monasterio/soportal.glb": 1761,
+   "monasterio/cementerio.glb": 1764,
+   "juntas/juntas_obra_b820.glb": 1773,
+   "juntas/tejas_portico.glb": 1778,
+   "juntas/tejas_habitacion_sur.glb": 1779,
+   "juntas/tejas_habitacion_arcos.glb": 1780,
+   "juntas/tejas_habitacion_tumba.glb": 1781
+  }
+ },
+ "sombreador": {
+  "shader": "res://epocas/luz/melque_epoca.gdshader"
+ }
+}

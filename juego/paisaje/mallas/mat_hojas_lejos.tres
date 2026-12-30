@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://paisaje/sombreadores/hojas_lejos.gdshader" id="1_5fid0"]
+[ext_resource type="Texture2D" path="res://paisaje/texturas/ramillas.png" id="2_5bxfb"]
+[ext_resource type="Texture2D" path="res://paisaje/texturas/ramillas_n.png" id="3_iegbi"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_5fid0")
+shader_parameter/color_tex = ExtResource("2_5bxfb")
+shader_parameter/normal_tex = ExtResource("3_iegbi")
+shader_parameter/k = 1.0
+shader_parameter/viento = 1.0
+shader_parameter/tinte = Color(1, 1, 1, 1)

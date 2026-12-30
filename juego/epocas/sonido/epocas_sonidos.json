@@ -1,0 +1,214 @@
+{
+ "nota": "db es una propuesta puesta sin escuchar, en la misma escala que 'db' de las aves: nivel a 10 m. certeza se refiere a que este sonido se oyera en Melque, no a la calidad de la grabación.",
+ "sueltos": [
+  {
+   "n": "campana",
+   "tomas": 3,
+   "toque": "campana_toque",
+   "variantes": [
+    "dentro",
+    "sala"
+   ],
+   "db": 4,
+   "certeza": "hipotesis"
+  },
+  {
+   "n": "simandro",
+   "tomas": 6,
+   "toque": "simandro_toque",
+   "variantes": [
+    "dentro",
+    "sala"
+   ],
+   "db": 3,
+   "certeza": "hipotesis"
+  },
+  {
+   "n": "azada",
+   "tomas": 7,
+   "variantes": [
+    "dentro"
+   ],
+   "db": -5,
+   "certeza": "hipotesis"
+  },
+  {
+   "n": "cincel",
+   "tomas": 8,
+   "variantes": [
+    "dentro",
+    "sala"
+   ],
+   "db": -5,
+   "certeza": "hipotesis"
+  },
+  {
+   "n": "oveja",
+   "tomas": 2,
+   "variantes": [
+    "dentro"
+   ],
+   "db": 0,
+   "certeza": "hipotesis"
+  },
+  {
+   "n": "gallina",
+   "tomas": 6,
+   "variantes": [
+    "dentro"
+   ],
+   "db": -4,
+   "certeza": "hipotesis"
+  },
+  {
+   "n": "gallo",
+   "tomas": 1,
+   "variantes": [
+    "dentro"
+   ],
+   "db": 3,
+   "certeza": "hipotesis"
+  },
+  {
+   "n": "burro",
+   "tomas": 3,
+   "variantes": [
+    "dentro"
+   ],
+   "db": -3,
+   "certeza": "hipotesis"
+  },
+  {
+   "n": "buey",
+   "tomas": 3,
+   "variantes": [
+    "dentro"
+   ],
+   "db": 0,
+   "certeza": "hipotesis"
+  },
+  {
+   "n": "cerdo",
+   "tomas": 3,
+   "variantes": [
+    "dentro"
+   ],
+   "db": -6,
+   "certeza": "hipotesis"
+  }
+ ],
+ "bucles": [
+  {
+   "n": "azada_bucle",
+   "s": 42,
+   "variantes": [
+    "dentro"
+   ],
+   "db": -5,
+   "certeza": "hipotesis"
+  },
+  {
+   "n": "cincel_bucle",
+   "s": 45,
+   "variantes": [
+    "dentro",
+    "sala"
+   ],
+   "db": -5,
+   "certeza": "hipotesis"
+  },
+  {
+   "n": "rebano_bucle",
+   "s": 66,
+   "variantes": [
+    "dentro"
+   ],
+   "db": -3,
+   "certeza": "hipotesis"
+  },
+  {
+   "n": "gallinas_bucle",
+   "s": 48,
+   "variantes": [
+    "dentro"
+   ],
+   "db": -4,
+   "certeza": "hipotesis"
+  },
+  {
+   "n": "fuego_bucle",
+   "s": 39,
+   "variantes": [
+    "dentro",
+    "sala"
+   ],
+   "db": -11,
+   "certeza": "hipotesis"
+  },
+  {
+   "n": "rezo_bucle",
+   "s": 307,
+   "variantes": [
+    "sala"
+   ],
+   "db": -17,
+   "certeza": "hipotesis"
+  },
+  {
+   "n": "pater_bucle",
+   "s": 63,
+   "variantes": [
+    "sala"
+   ],
+   "db": -13,
+   "certeza": "hipotesis"
+  },
+  {
+   "n": "misa_bucle",
+   "s": 151,
+   "variantes": [
+    "sala"
+   ],
+   "db": -16,
+   "certeza": "hipotesis"
+  },
+  {
+   "n": "rezo_solo_bucle",
+   "s": 188,
+   "variantes": [
+    "dentro",
+    "sala"
+   ],
+   "db": -12,
+   "certeza": "hipotesis"
+  },
+  {
+   "n": "arroyo_bucle",
+   "s": 70,
+   "variantes": [
+    "dentro"
+   ],
+   "db": -4,
+   "certeza": "hipotesis"
+  },
+  {
+   "n": "chicharra_bucle",
+   "s": 62,
+   "variantes": [
+    "dentro"
+   ],
+   "db": -4,
+   "certeza": "hipotesis"
+  },
+  {
+   "n": "moscas_bucle",
+   "s": 38,
+   "variantes": [
+    "dentro",
+    "sala"
+   ],
+   "db": -32,
+   "certeza": "hipotesis"
+  }
+ ]
+}

@@ -1,0 +1,208 @@
+[
+ {
+  "archivo": "torre.glb",
+  "epocas": [
+   "e1911"
+  ],
+  "colision": null,
+  "certeza": "documentado",
+  "nombre": "Torre rota",
+  "nota": "El perfil sale de las fotografías que Gómez-Moreno publicó en 1919. Por debajo del corte son las piedras reales; las que faltan hoy se han repuesto con piedras parecidas.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "cubiertas.glb",
+  "epocas": [
+   "e1911"
+  ],
+  "colision": null,
+  "certeza": "documentado",
+  "nombre": "Cubiertas sin teja",
+  "nota": "Tierra, piedra suelta y hierba sobre las bóvedas, y el recrecido del ábside, como en las fotografías que Gómez-Moreno publicó en 1919. La forma exacta de lo que no se ve desde el suelo es supuesta.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "cubiertas_cantos.glb",
+  "epocas": [
+   "e1911"
+  ],
+  "colision": null,
+  "certeza": "documentado",
+  "nombre": "Piedra suelta de las cubiertas",
+  "nota": "Piedra suelta sobre las bóvedas, como en las fotografías que Gómez-Moreno publicó en 1919; el sitio de cada una es supuesto.",
+  "lejos": 110,
+  "repite": null,
+  "sin_sombra": true
+ },
+ {
+  "archivo": "ruina_sur.glb",
+  "epocas": [
+   "e1911"
+  ],
+  "colision": "ruina_sur_col.glb",
+  "certeza": "documentado",
+  "nombre": "Ruina de la habitación sur",
+  "nota": "Montón de sillares con un hueco bajo. La colocación de cada piedra es aproximada.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "habitacion_arcos.glb",
+  "epocas": [
+   "e1911"
+  ],
+  "colision": "habitacion_arcos_col.glb",
+  "certeza": "documentado",
+  "nombre": "«El cementerio»",
+  "nota": "Sala sin techo, llena de escombro hasta los arquillos. Así la llamaban entonces.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "mata_cubierta.glb",
+  "epocas": [
+   "e1911"
+  ],
+  "colision": null,
+  "certeza": "documentado",
+  "nombre": "Hierba seca",
+  "nota": "Hierba sobre las bóvedas.",
+  "lejos": 90,
+  "repite": "matas_cubierta.json"
+ },
+ {
+  "archivo": "mata_seca.glb",
+  "epocas": [
+   "e1911"
+  ],
+  "colision": null,
+  "certeza": "documentado",
+  "nombre": "Hierba seca",
+  "nota": "Hierba en las ruinas.",
+  "lejos": 45,
+  "repite": "matas_ruina.json"
+ },
+ {
+  "archivo": "interior.glb",
+  "epocas": [
+   "e1911"
+  ],
+  "colision": "interior_col.glb",
+  "certeza": "documentado",
+  "nombre": "Pesebre, muro del coro y pajar",
+  "nota": "Los tres salen en las fotografías que Gómez-Moreno publicó en 1919. El pajar está en el brazo sur, por las piedras que se ven en una de ellas. La puerta del coro se ha hecho algo mayor para que se pueda pasar.",
+  "lejos": 40,
+  "repite": null,
+  "solo_dentro": true
+ },
+ {
+  "archivo": "paja_suelta.glb",
+  "epocas": [
+   "e1911"
+  ],
+  "colision": null,
+  "certeza": "documentado",
+  "nombre": "Paja y estiércol",
+  "nota": "El suelo estaba cubierto de paja y estiércol.",
+  "lejos": 30,
+  "repite": "paja_suelta.json"
+ },
+ {
+  "archivo": "aperos_dentro.glb",
+  "epocas": [
+   "e1911"
+  ],
+  "colision": null,
+  "certeza": "hipotesis",
+  "nombre": "Aperos",
+  "nota": "Arado, yugo y horcas como los que se usaban entonces en Castilla; que se guardaran aquí es una suposición.",
+  "lejos": 30,
+  "repite": null
+ },
+ {
+  "archivo": "establo.glb",
+  "epocas": [
+   "e1911"
+  ],
+  "colision": "establo_col.glb",
+  "certeza": "documentado",
+  "nombre": "Establo adosado",
+  "nota": "Sale en dos de las fotografías que Gómez-Moreno publicó en 1919. Las medidas son aproximadas.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "muros_secos.glb",
+  "epocas": [
+   "e1911"
+  ],
+  "colision": "muros_secos_col.glb",
+  "certeza": "documentado",
+  "nombre": "Muros de piedra seca",
+  "nota": "Salen en las fotografías que Gómez-Moreno publicó en 1919: uno arranca de la esquina de la nave y otro toca el brazo sur. Hasta dónde llegaban es probable.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "casas_labor.glb",
+  "epocas": [
+   "e1911"
+  ],
+  "colision": "casas_labor_col.glb",
+  "certeza": "probable",
+  "nombre": "Casas de labor",
+  "nota": "Hubo casas de labradores al menos hasta comienzos del siglo XX. La planta sale de una fotografía aérea de 1956-1957 (vuelo del ejército estadounidense); la de la casa del este se ha acortado. Puertas y ventanas son supuestas.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "corrales.glb",
+  "epocas": [
+   "e1911"
+  ],
+  "colision": "corrales_col.glb",
+  "certeza": "probable",
+  "nombre": "Corrales",
+  "nota": "Trazado tomado de una fotografía aérea de 1956-1957 (vuelo del ejército estadounidense). Los pasos y el extremo caído son supuestos.",
+  "lejos": 0,
+  "repite": null
+ },
+ {
+  "archivo": "era.glb",
+  "epocas": [
+   "e1911"
+  ],
+  "colision": null,
+  "certeza": "probable",
+  "nombre": "Era empedrada",
+  "nota": "La era existe; su uso en 1911 es probable.",
+  "lejos": 130,
+  "repite": null
+ },
+ {
+  "archivo": "carro.glb",
+  "epocas": [
+   "e1911"
+  ],
+  "colision": "carro_col.glb",
+  "certeza": "hipotesis",
+  "nombre": "Carro",
+  "nota": "Carro de varas corriente entonces; no consta que hubiera uno aquí.",
+  "lejos": 90,
+  "repite": null
+ },
+ {
+  "archivo": "camara_placas.glb",
+  "epocas": [
+   "e1911"
+  ],
+  "colision": "camara_placas_col.glb",
+  "certeza": "hipotesis",
+  "nombre": "Cámara de placas",
+  "nota": "Alguien hizo aquí las fotografías que Gómez-Moreno publicó en 1919, seguramente con una cámara de placas; el modelo y el sitio son supuestos.",
+  "lejos": 50,
+  "repite": null
+ }
+]

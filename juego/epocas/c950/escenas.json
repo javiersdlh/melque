@@ -1,0 +1,1338 @@
+{
+ "escenas": [
+  {
+   "id": "lino",
+   "titulo": "Majar el lino",
+   "certeza": "hipotesis",
+   "horas": [
+    "tarde",
+    "manana"
+   ],
+   "gente": [
+    {
+     "p": "andalusi_mujer",
+     "pos": [
+      18.6,
+      9.5
+     ],
+     "mira": [
+      18.6,
+      11
+     ],
+     "actos": [
+      [
+       "majar",
+       40
+      ]
+     ]
+    },
+    {
+     "p": "nina",
+     "pos": [
+      17.2,
+      10.1
+     ],
+     "mira": [
+      18.6,
+      10
+     ],
+     "actos": [
+      [
+       "sentado_suelo",
+       30
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hilar",
+   "titulo": "Hilar a la puerta",
+   "certeza": "probable",
+   "horas": [
+    "tarde",
+    "manana"
+   ],
+   "gente": [
+    {
+     "p": "andalusi_mujer_2",
+     "pos": [
+      11.25,
+      15.5
+     ],
+     "mira": [
+      10.3,
+      17
+     ],
+     "actos": [
+      [
+       "hilar",
+       30
+      ]
+     ]
+    },
+    {
+     "p": "nina",
+     "pos": [
+      10.8,
+      16.8
+     ],
+     "mira": [
+      11.25,
+      15.5
+     ],
+     "actos": [
+      [
+       "ovillar",
+       30
+      ]
+     ],
+     "tinte": "d9c8b0"
+    }
+   ]
+  },
+  {
+   "id": "silo",
+   "titulo": "Llenar el silo",
+   "certeza": "hipotesis",
+   "horas": [
+    "tarde",
+    "manana"
+   ],
+   "gente": [
+    {
+     "p": "andalusi_campesino",
+     "pos": [
+      13.35,
+      9.95
+     ],
+     "mira": [
+      14,
+      9.4
+     ],
+     "actos": [
+      [
+       "verter",
+       30
+      ],
+      [
+       "reposo",
+       9
+      ]
+     ],
+     "cambia": {
+      "capazo": "capazo_grano"
+     }
+    },
+    {
+     "p": "andalusi_2",
+     "pos": [
+      11.4,
+      9.6
+     ],
+     "ruta": [
+      [
+       12.2,
+       9.4,
+       9,
+       "cargar_quieto",
+       [
+        14,
+        9.4
+       ]
+      ],
+      [
+       11.2,
+       9.0
+      ],
+      [
+       11.2,
+       5.5
+      ],
+      [
+       11.1,
+       2.6,
+       8,
+       "cargar_quieto",
+       [
+        13,
+        1.6
+       ]
+      ]
+     ],
+     "marcha": "cargar",
+     "cambia": {
+      "cesto": "capazo_grano"
+     }
+    }
+   ]
+  },
+  {
+   "id": "horno",
+   "titulo": "Moler y cocer",
+   "certeza": "hipotesis",
+   "horas": [
+    "tarde",
+    "manana"
+   ],
+   "gente": [
+    {
+     "p": "andalusi_mujer_2",
+     "pos": [
+      18.5,
+      0.85,
+      5.6
+     ],
+     "mira": [
+      16.5,
+      5.6
+     ],
+     "actos": [
+      [
+       "moler",
+       40
+      ]
+     ],
+     "tinte": "d8c4b0"
+    },
+    {
+     "p": "andalusi_campesino",
+     "pos": [
+      15.35,
+      0.85,
+      5.9
+     ],
+     "mira": [
+      13.6,
+      5.65
+     ],
+     "actos": [
+      [
+       "cargar_quieto",
+       40
+      ]
+     ],
+     "tinte": "c4ccd0"
+    }
+   ],
+   "sonidos": [
+    {
+     "n": "fuego_bucle",
+     "pos": [
+      13.7,
+      0.9,
+      5.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vigia",
+   "titulo": "El vigía de la torre",
+   "certeza": "hipotesis",
+   "horas": [
+    "tarde",
+    "manana",
+    "noche"
+   ],
+   "gente": [
+    {
+     "p": "andalusi",
+     "pos": [
+      0,
+      16.7,
+      2
+     ],
+     "mira": [
+      -4,
+      40
+     ],
+     "actos": [
+      [
+       "otear",
+       30
+      ],
+      [
+       "reposo",
+       10
+      ]
+     ]
+    }
+   ],
+   "requiere": "torre"
+  },
+  {
+   "id": "adobe",
+   "titulo": "Levantar un muro de adobe",
+   "certeza": "hipotesis",
+   "horas": [
+    "tarde",
+    "manana"
+   ],
+   "gente": [
+    {
+     "p": "andalusi_campesino",
+     "pos": [
+      23.45,
+      33.25
+     ],
+     "mira": [
+      24.5,
+      32.45
+     ],
+     "actos": [
+      [
+       "cavar",
+       26
+      ],
+      [
+       "reposo",
+       7
+      ]
+     ],
+     "golpe": "azada"
+    },
+    {
+     "p": "andalusi_2",
+     "pos": [
+      21.0,
+      25.2
+     ],
+     "ruta": [
+      [
+       21.5,
+       24.9,
+       8,
+       "cargar_quieto",
+       [
+        20.6,
+        28.4
+       ]
+      ],
+      [
+       25,
+       24.8,
+       9,
+       "cargar_quieto",
+       [
+        25,
+        27
+       ]
+      ]
+     ],
+     "marcha": "cargar",
+     "cambia": {
+      "cesto": "capazo"
+     },
+     "tinte": "d2c0a4"
+    }
+   ]
+  },
+  {
+   "id": "rebano",
+   "titulo": "La vuelta del rebaño",
+   "certeza": "probable",
+   "horas": [
+    "tarde"
+   ],
+   "gente": [
+    {
+     "p": "muchacho",
+     "pos": [
+      34,
+      51
+     ],
+     "ruta": [
+      [
+       36,
+       55,
+       14,
+       "apoyado_baston",
+       [
+        32,
+        50
+       ]
+      ],
+      [
+       31,
+       48
+      ],
+      [
+       27,
+       42,
+       16,
+       "apoyado_baston",
+       [
+        32,
+        50
+       ]
+      ]
+     ],
+     "marcha": "andar_baston",
+     "vel": 0.6
+    },
+    {
+     "p": "oveja",
+     "pos": [
+      26.6,
+      47
+     ],
+     "actos": [
+      [
+       "pastar",
+       14
+      ],
+      [
+       "estar",
+       7
+      ]
+     ],
+     "animal": true,
+     "ruta": [
+      [
+       28.6,
+       51.5,
+       12,
+       "pastar"
+      ],
+      [
+       25.6,
+       46
+      ],
+      [
+       21.6,
+       40.5,
+       15,
+       "pastar"
+      ]
+     ]
+    },
+    {
+     "p": "cabra",
+     "pos": [
+      25.4,
+      48.4
+     ],
+     "actos": [
+      [
+       "pastar",
+       14
+      ],
+      [
+       "estar",
+       7
+      ]
+     ],
+     "animal": true,
+     "ruta": [
+      [
+       27.4,
+       52.9,
+       15,
+       "pastar"
+      ],
+      [
+       24.4,
+       47.4
+      ],
+      [
+       20.4,
+       41.9,
+       17,
+       "pastar"
+      ]
+     ]
+    },
+    {
+     "p": "oveja_negra",
+     "pos": [
+      32.4,
+      45.8
+     ],
+     "actos": [
+      [
+       "pastar",
+       14
+      ],
+      [
+       "estar",
+       7
+      ]
+     ],
+     "animal": true,
+     "ruta": [
+      [
+       34.4,
+       50.3,
+       18,
+       "pastar"
+      ],
+      [
+       31.4,
+       44.8
+      ],
+      [
+       27.4,
+       39.3,
+       19,
+       "pastar"
+      ]
+     ]
+    },
+    {
+     "p": "oveja",
+     "pos": [
+      32.9,
+      47.9
+     ],
+     "actos": [
+      [
+       "pastar",
+       14
+      ],
+      [
+       "estar",
+       7
+      ]
+     ],
+     "animal": true,
+     "ruta": [
+      [
+       34.9,
+       52.4,
+       21,
+       "pastar"
+      ],
+      [
+       31.9,
+       46.9
+      ],
+      [
+       27.9,
+       41.4,
+       21,
+       "pastar"
+      ]
+     ]
+    },
+    {
+     "p": "cabra_clara",
+     "pos": [
+      27.4,
+      49.4
+     ],
+     "actos": [
+      [
+       "pastar",
+       14
+      ],
+      [
+       "estar",
+       7
+      ]
+     ],
+     "animal": true,
+     "ruta": [
+      [
+       29.4,
+       53.9,
+       24,
+       "pastar"
+      ],
+      [
+       26.4,
+       48.4
+      ],
+      [
+       22.4,
+       42.9,
+       23,
+       "pastar"
+      ]
+     ]
+    },
+    {
+     "p": "cordero",
+     "pos": [
+      31.9,
+      48.6
+     ],
+     "actos": [
+      [
+       "pastar",
+       14
+      ],
+      [
+       "estar",
+       7
+      ]
+     ],
+     "animal": true,
+     "ruta": [
+      [
+       33.9,
+       53.1,
+       27,
+       "pastar"
+      ],
+      [
+       30.9,
+       47.6
+      ],
+      [
+       26.9,
+       42.1,
+       25,
+       "pastar"
+      ]
+     ]
+    },
+    {
+     "p": "oveja",
+     "pos": [
+      24.79,
+      46.0
+     ],
+     "mira": [
+      22.77,
+      49.59
+     ],
+     "actos": [
+      [
+       "pastar",
+       14
+      ],
+      [
+       "estar",
+       7
+      ]
+     ],
+     "animal": true,
+     "fase": 0.0
+    },
+    {
+     "p": "cabra",
+     "pos": [
+      22.91,
+      47.0
+     ],
+     "mira": [
+      26.48,
+      42.27
+     ],
+     "actos": [
+      [
+       "pastar",
+       14
+      ],
+      [
+       "estar",
+       7
+      ]
+     ],
+     "animal": true,
+     "fase": 0.17
+    },
+    {
+     "p": "oveja",
+     "pos": [
+      24.17,
+      44.07
+     ],
+     "mira": [
+      20.31,
+      49.28
+     ],
+     "actos": [
+      [
+       "pastar",
+       14
+      ],
+      [
+       "estar",
+       7
+      ]
+     ],
+     "animal": true,
+     "fase": 0.34
+    },
+    {
+     "p": "oveja",
+     "pos": [
+      25.41,
+      47.83
+     ],
+     "mira": [
+      28.73,
+      43.6
+     ],
+     "actos": [
+      [
+       "pastar",
+       14
+      ],
+      [
+       "estar",
+       7
+      ]
+     ],
+     "animal": true,
+     "fase": 0.51
+    },
+    {
+     "p": "cabra",
+     "pos": [
+      21.42,
+      45.55
+     ],
+     "mira": [
+      18.5,
+      47.18
+     ],
+     "actos": [
+      [
+       "pastar",
+       14
+      ],
+      [
+       "estar",
+       7
+      ]
+     ],
+     "animal": true,
+     "fase": 0.68
+    },
+    {
+     "p": "oveja",
+     "pos": [
+      26.44,
+      44.43
+     ],
+     "mira": [
+      29.9,
+      46.27
+     ],
+     "actos": [
+      [
+       "pastar",
+       14
+      ],
+      [
+       "estar",
+       7
+      ]
+     ],
+     "animal": true,
+     "fase": 0.85
+    },
+    {
+     "p": "perro",
+     "pos": [
+      29.5,
+      43.5
+     ],
+     "mira": [
+      30,
+      48
+     ],
+     "actos": [
+      [
+       "sentado",
+       20
+      ],
+      [
+       "estar",
+       8
+      ]
+     ],
+     "animal": true
+    }
+   ],
+   "sonidos": [
+    {
+     "n": "rebano_bucle",
+     "pos": [
+      27,
+      0.8,
+      45
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trato",
+   "titulo": "Un trato con cobre",
+   "certeza": "hipotesis",
+   "horas": [
+    "tarde",
+    "manana"
+   ],
+   "gente": [
+    {
+     "p": "andalusi",
+     "pos": [
+      0.4,
+      28.3
+     ],
+     "mira": [
+      -0.8,
+      27.2
+     ],
+     "actos": [
+      [
+       "hablar",
+       17
+      ],
+      [
+       "reposo",
+       11
+      ]
+     ]
+    },
+    {
+     "p": "andalusi_2",
+     "pos": [
+      -0.9,
+      27.1
+     ],
+     "mira": [
+      0.4,
+      28.3
+     ],
+     "actos": [
+      [
+       "reposo",
+       15
+      ],
+      [
+       "hablar",
+       13
+      ]
+     ],
+     "tinte": "c8b89c"
+    },
+    {
+     "p": "burro_carga",
+     "pos": [
+      2.4,
+      28.6
+     ],
+     "mira": [
+      5.0,
+      28.7
+     ],
+     "actos": [
+      [
+       "estar",
+       30
+      ]
+     ],
+     "animal": true
+    }
+   ],
+   "objetos": [
+    {
+     "glb": "olla_cobre",
+     "pos": [
+      -0.55,
+      28.35
+     ]
+    },
+    {
+     "glb": "olla_cobre",
+     "pos": [
+      -0.2,
+      28.8
+     ]
+    },
+    {
+     "glb": "jarra",
+     "pos": [
+      -0.85,
+      28.75
+     ]
+    }
+   ]
+  },
+  {
+   "id": "agua",
+   "titulo": "Volver con el agua",
+   "certeza": "hipotesis",
+   "horas": [
+    "tarde",
+    "manana"
+   ],
+   "gente": [
+    {
+     "p": "andalusi_mujer",
+     "pos": [
+      -1.8,
+      24.9
+     ],
+     "ruta": [
+      [
+       -1.8,
+       24.9,
+       4,
+       "cargar_quieto"
+      ],
+      [
+       -3.4,
+       31
+      ],
+      [
+       -8.5,
+       38,
+       9,
+       "cargar_quieto",
+       [
+        -20,
+        48
+       ]
+      ]
+     ],
+     "marcha": "cargar",
+     "cambia": {
+      "cesto": "cantaro_brazos"
+     },
+     "tinte": "c4ccd0"
+    }
+   ]
+  },
+  {
+   "id": "vecinos",
+   "titulo": "Vecinos en la calle",
+   "certeza": "hipotesis",
+   "horas": [
+    "tarde",
+    "manana"
+   ],
+   "gente": [
+    {
+     "p": "andalusi",
+     "pos": [
+      33.5,
+      26.2
+     ],
+     "mira": [
+      34.7,
+      27.0
+     ],
+     "actos": [
+      [
+       "hablar",
+       14
+      ],
+      [
+       "reposo",
+       12
+      ]
+     ],
+     "tinte": "d2c0a4"
+    },
+    {
+     "p": "andalusi_mujer",
+     "pos": [
+      34.8,
+      27.1
+     ],
+     "mira": [
+      33.5,
+      26.2
+     ],
+     "actos": [
+      [
+       "reposo",
+       12
+      ],
+      [
+       "hablar",
+       14
+      ]
+     ]
+    },
+    {
+     "p": "nino",
+     "pos": [
+      36.4,
+      27.2
+     ],
+     "ruta": [
+      [
+       36.4,
+       27.2,
+       5,
+       "reposo"
+      ],
+      [
+       41,
+       27.4,
+       7,
+       "otear",
+       [
+        55,
+        26
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cuadra",
+   "titulo": "El asno en la cuadra",
+   "certeza": "probable",
+   "horas": [
+    "tarde",
+    "manana",
+    "noche"
+   ],
+   "gente": [
+    {
+     "p": "burro",
+     "pos": [
+      14.6,
+      0.75,
+      -1.6
+     ],
+     "mira": [
+      14.4,
+      3
+     ],
+     "actos": [
+      [
+       "estar",
+       30
+      ]
+     ],
+     "animal": true
+    }
+   ]
+  },
+  {
+   "id": "fuego",
+   "titulo": "La noche junto al fuego",
+   "certeza": "hipotesis",
+   "horas": [
+    "noche"
+   ],
+   "gente": [
+    {
+     "p": "andalusi",
+     "pos": [
+      17.6,
+      10.0
+     ],
+     "mira": [
+      18.9,
+      9.6
+     ],
+     "actos": [
+      [
+       "sentado_suelo",
+       40
+      ]
+     ]
+    },
+    {
+     "p": "andalusi_mujer",
+     "pos": [
+      20.1,
+      10.2
+     ],
+     "mira": [
+      18.9,
+      9.6
+     ],
+     "actos": [
+      [
+       "sentado_suelo",
+       40
+      ]
+     ]
+    },
+    {
+     "p": "andalusi_2",
+     "pos": [
+      19.3,
+      8.55
+     ],
+     "mira": [
+      18.9,
+      9.6
+     ],
+     "actos": [
+      [
+       "sentado_suelo",
+       40
+      ]
+     ],
+     "tinte": "d2c0a4"
+    },
+    {
+     "p": "nino",
+     "pos": [
+      20.3,
+      9.05
+     ],
+     "mira": [
+      18.9,
+      9.6
+     ],
+     "actos": [
+      [
+       "sentado_suelo",
+       30
+      ]
+     ]
+    }
+   ],
+   "sonidos": [
+    {
+     "n": "fuego_bucle",
+     "pos": [
+      18.9,
+      0.8,
+      9.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hogar",
+   "titulo": "La casa, de noche",
+   "certeza": "hipotesis",
+   "horas": [
+    "noche"
+   ],
+   "gente": [
+    {
+     "p": "andalusi_mujer_2",
+     "pos": [
+      15.0,
+      0.9,
+      15.4
+     ],
+     "mira": [
+      14.3,
+      14.7
+     ],
+     "actos": [
+      [
+       "hilar",
+       30
+      ]
+     ],
+     "tinte": "d8c4b0",
+     "lejos": 45
+    },
+    {
+     "p": "nina",
+     "pos": [
+      14.9,
+      0.9,
+      13.9
+     ],
+     "mira": [
+      14.25,
+      14.75
+     ],
+     "actos": [
+      [
+       "sentado_suelo",
+       30
+      ]
+     ],
+     "lejos": 45
+    }
+   ]
+  },
+  {
+   "id": "gallinas",
+   "titulo": "Gallinas sueltas",
+   "certeza": "probable",
+   "horas": [
+    "tarde",
+    "manana"
+   ],
+   "gente": [
+    {
+     "p": "gallina",
+     "pos": [
+      16.6,
+      24.4
+     ],
+     "mira": [
+      16.200000000000003,
+      25.299999999999997
+     ],
+     "actos": [
+      [
+       "pastar",
+       9
+      ],
+      [
+       "estar",
+       3
+      ]
+     ],
+     "animal": true,
+     "fase": 0.0
+    },
+    {
+     "p": "gallina_negra",
+     "pos": [
+      17.5,
+      24.9
+     ],
+     "mira": [
+      18.000000000000004,
+      26.299999999999997
+     ],
+     "actos": [
+      [
+       "pastar",
+       9
+      ],
+      [
+       "estar",
+       3
+      ]
+     ],
+     "animal": true,
+     "fase": 0.21
+    },
+    {
+     "p": "gallina",
+     "pos": [
+      16.1,
+      25.4
+     ],
+     "mira": [
+      15.200000000000001,
+      27.299999999999997
+     ],
+     "actos": [
+      [
+       "pastar",
+       9
+      ],
+      [
+       "estar",
+       3
+      ]
+     ],
+     "animal": true,
+     "fase": 0.42
+    },
+    {
+     "p": "gallo",
+     "pos": [
+      18.3,
+      25.7
+     ],
+     "mira": [
+      19.6,
+      27.9
+     ],
+     "actos": [
+      [
+       "pastar",
+       9
+      ],
+      [
+       "estar",
+       3
+      ]
+     ],
+     "animal": true,
+     "fase": 0.63
+    }
+   ],
+   "sonidos": [
+    {
+     "n": "gallinas_bucle",
+     "pos": [
+      18,
+      0.4,
+      25
+     ]
+    }
+   ]
+  }
+ ],
+ "luces": [
+  {
+   "tipo": "hoguera",
+   "pos": [
+    18.9,
+    0,
+    9.6
+   ],
+   "horas": [
+    "noche"
+   ],
+   "fuera": true
+  },
+  {
+   "tipo": "candil",
+   "pos": [
+    15.6,
+    1.0,
+    13.0
+   ],
+   "horas": [
+    "noche"
+   ],
+   "suelo": "pie",
+   "fuera": true,
+   "glb": "candil_c950"
+  }
+ ],
+ "sonidos": [
+  {
+   "n": "gallo",
+   "pos": [
+    19,
+    1,
+    25
+   ],
+   "cada": [
+    60,
+    140
+   ],
+   "horas": [
+    "manana"
+   ]
+  },
+  {
+   "n": "arroyo_bucle",
+   "pos": [
+    -99,
+    0.3,
+    -8.5
+   ],
+   "horas": [
+    "tarde",
+    "manana",
+    "noche"
+   ]
+  },
+  {
+   "n": "burro",
+   "pos": [
+    2.4,
+    1.2,
+    28.6
+   ],
+   "cada": [
+    90,
+    220
+   ],
+   "horas": [
+    "tarde",
+    "manana"
+   ]
+  }
+ ]
+}

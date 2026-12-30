@@ -1,0 +1,1 @@
+{"animaciones":{"reposo":"reposo","mirar":"mirar_alrededor","andar":"andar","trotar":"trotar","girar_izq":"girar_izq","girar_der":"girar_der"},"velocidades":{"andar":1.38,"trotar":3.08},"pisadas":{"andar":[0.067,0.60],"trotar":[0.321,0.668]}}

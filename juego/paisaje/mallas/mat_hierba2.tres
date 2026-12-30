@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://paisaje/sombreadores/hierba_lejos.gdshader" id="1_nwqm6"]
+[ext_resource type="Texture2D" path="res://paisaje/texturas/hierba_lejos.png" id="2_5ubj1"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_nwqm6")
+shader_parameter/color_tex = ExtResource("2_5ubj1")
+shader_parameter/lod_ini = 19.0
+shader_parameter/k = 1.0

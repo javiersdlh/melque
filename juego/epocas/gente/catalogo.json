@@ -1,0 +1,7316 @@
+[
+ {
+  "id": "monje_mayor",
+  "archivo": "monje_mayor.glb",
+  "lod": "lod/monje_mayor.glb",
+  "tipo": "persona",
+  "epocas": [
+   "a770",
+   "b820"
+  ],
+  "certeza": "P",
+  "texto": "Lana, manto y pelo igual para todos según la Regla de Isidoro; la coronilla rapada, probable: el canon 41 de Toledo IV (633) habla de clérigos. El aspecto concreto es hipótesis",
+  "altura": 1.68,
+  "triangulos": 20398,
+  "clips": [
+   "andar",
+   "apoyado_baston",
+   "arrodillarse",
+   "encender",
+   "hablar",
+   "leer",
+   "manos_juntas",
+   "orante",
+   "postrarse",
+   "reposo",
+   "rezar_arrodillado",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "sentado_leer",
+   "sostener"
+  ],
+  "duraciones": {
+   "andar": 1.067,
+   "apoyado_baston": 8.0,
+   "arrodillarse": 3.167,
+   "encender": 5.0,
+   "hablar": 8.0,
+   "leer": 8.0,
+   "manos_juntas": 8.0,
+   "orante": 8.0,
+   "postrarse": 16.0,
+   "reposo": 8.0,
+   "rezar_arrodillado": 8.0,
+   "sentado": 8.0,
+   "sentado_comer": 7.0,
+   "sentado_hablar": 8.0,
+   "sentado_leer": 8.0,
+   "sostener": 8.0
+  },
+  "velocidades": {
+   "andar": 1.305,
+   "apoyado_baston": 0,
+   "arrodillarse": 0,
+   "encender": 0,
+   "hablar": 0,
+   "leer": 0,
+   "manos_juntas": 0,
+   "orante": 0,
+   "postrarse": 0,
+   "reposo": 0,
+   "rezar_arrodillado": 0,
+   "sentado": 0,
+   "sentado_comer": 0,
+   "sentado_hablar": 0,
+   "sentado_leer": 0,
+   "sostener": 0
+  },
+  "una_vez": [
+   "arrodillarse"
+  ],
+  "utiles": {
+   "apoyado_baston": [
+    {
+     "id": "garrota",
+     "hueso": "utensilio_r",
+     "escala": 0.988
+    }
+   ],
+   "encender": [
+    {
+     "id": "candil",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "leer": [
+    {
+     "id": "codice",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_leer": [
+    {
+     "id": "codice",
+     "hueso": "carga",
+     "escala": 1.0
+    },
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sostener": [
+    {
+     "id": "caliz",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "alternativas": {
+   "apoyado_baston": [
+    "vara"
+   ],
+   "encender": [
+    "vela"
+   ],
+   "sentado": [
+    "piedra_asiento"
+   ],
+   "sostener": [
+    "vela",
+    "cajita",
+    "envoltorio",
+    "cuenco"
+   ]
+  }
+ },
+ {
+  "id": "monje_joven",
+  "archivo": "monje_joven.glb",
+  "lod": "lod/monje_joven.glb",
+  "tipo": "persona",
+  "epocas": [
+   "a770",
+   "b820"
+  ],
+  "certeza": "P",
+  "texto": "Lana, manto y pelo igual para todos según la Regla de Isidoro; la coronilla rapada, probable: el canon 41 de Toledo IV (633) habla de clérigos. El aspecto concreto es hipótesis",
+  "altura": 1.74,
+  "triangulos": 17792,
+  "clips": [
+   "amasar",
+   "amasar_pie",
+   "andar",
+   "arrodillarse",
+   "bajar_cuerda",
+   "barrer",
+   "cargar",
+   "cargar_quieto",
+   "encender",
+   "hablar",
+   "lavar",
+   "leer",
+   "manos_juntas",
+   "orante",
+   "postrarse",
+   "reposo",
+   "rezar_arrodillado",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "sostener",
+   "verter"
+  ],
+  "duraciones": {
+   "amasar": 3.4,
+   "amasar_pie": 3.0,
+   "andar": 1.067,
+   "arrodillarse": 3.167,
+   "bajar_cuerda": 3.4,
+   "barrer": 2.6,
+   "cargar": 1.267,
+   "cargar_quieto": 8.0,
+   "encender": 5.0,
+   "hablar": 8.0,
+   "lavar": 2.8,
+   "leer": 8.0,
+   "manos_juntas": 8.0,
+   "orante": 8.0,
+   "postrarse": 16.0,
+   "reposo": 8.0,
+   "rezar_arrodillado": 8.0,
+   "sentado": 8.0,
+   "sentado_comer": 7.0,
+   "sentado_hablar": 8.0,
+   "sostener": 8.0,
+   "verter": 5.0
+  },
+  "velocidades": {
+   "amasar": 0,
+   "amasar_pie": 0,
+   "andar": 1.368,
+   "arrodillarse": 0,
+   "bajar_cuerda": 0,
+   "barrer": 0,
+   "cargar": 1.163,
+   "cargar_quieto": 0,
+   "encender": 0,
+   "hablar": 0,
+   "lavar": 0,
+   "leer": 0,
+   "manos_juntas": 0,
+   "orante": 0,
+   "postrarse": 0,
+   "reposo": 0,
+   "rezar_arrodillado": 0,
+   "sentado": 0,
+   "sentado_comer": 0,
+   "sentado_hablar": 0,
+   "sostener": 0,
+   "verter": 0
+  },
+  "una_vez": [
+   "arrodillarse"
+  ],
+  "utiles": {
+   "amasar": [
+    {
+     "id": "artesa",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "amasar_pie": [
+    {
+     "id": "artesa_pie",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "bajar_cuerda": [
+    {
+     "id": "soga",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "barrer": [
+    {
+     "id": "escoba",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "cargar": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cargar_quieto": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "encender": [
+    {
+     "id": "candil",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "lavar": [
+    {
+     "id": "barreno",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "leer": [
+    {
+     "id": "codice",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sostener": [
+    {
+     "id": "caliz",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "verter": [
+    {
+     "id": "capazo",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "alternativas": {
+   "cargar": [
+    "capazo",
+    "capazo_grano",
+    "cantaro_brazos"
+   ],
+   "cargar_quieto": [
+    "capazo",
+    "capazo_grano",
+    "cantaro_brazos"
+   ],
+   "encender": [
+    "vela"
+   ],
+   "sentado": [
+    "piedra_asiento"
+   ],
+   "sostener": [
+    "vela",
+    "cajita",
+    "envoltorio",
+    "cuenco"
+   ],
+   "verter": [
+    "capazo_grano"
+   ]
+  }
+ },
+ {
+  "id": "monje_2",
+  "archivo": "monje_2.glb",
+  "lod": "lod/monje_2.glb",
+  "tipo": "persona",
+  "epocas": [
+   "a770",
+   "b820"
+  ],
+  "certeza": "P",
+  "texto": "Lana, manto y pelo igual para todos según la Regla de Isidoro; la coronilla rapada, probable: el canon 41 de Toledo IV (633) habla de clérigos. El aspecto concreto es hipótesis",
+  "altura": 1.71,
+  "triangulos": 20380,
+  "clips": [
+   "amasar",
+   "amasar_pie",
+   "andar",
+   "arrodillarse",
+   "bajar_cuerda",
+   "barrer",
+   "cargar",
+   "cargar_quieto",
+   "cavar",
+   "hablar",
+   "levantar",
+   "llevar_dos",
+   "manos_juntas",
+   "orante",
+   "postrarse",
+   "reposo",
+   "rezar_arrodillado",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "sostener",
+   "verter"
+  ],
+  "duraciones": {
+   "amasar": 3.4,
+   "amasar_pie": 3.0,
+   "andar": 1.067,
+   "arrodillarse": 3.167,
+   "bajar_cuerda": 3.4,
+   "barrer": 2.6,
+   "cargar": 1.267,
+   "cargar_quieto": 8.0,
+   "cavar": 2.8,
+   "hablar": 8.0,
+   "levantar": 8.0,
+   "llevar_dos": 1.533,
+   "manos_juntas": 8.0,
+   "orante": 8.0,
+   "postrarse": 16.0,
+   "reposo": 8.0,
+   "rezar_arrodillado": 8.0,
+   "sentado": 8.0,
+   "sentado_comer": 7.0,
+   "sentado_hablar": 8.0,
+   "sostener": 8.0,
+   "verter": 5.0
+  },
+  "velocidades": {
+   "amasar": 0,
+   "amasar_pie": 0,
+   "andar": 1.339,
+   "arrodillarse": 0,
+   "bajar_cuerda": 0,
+   "barrer": 0,
+   "cargar": 1.138,
+   "cargar_quieto": 0,
+   "cavar": 0,
+   "hablar": 0,
+   "levantar": 0,
+   "llevar_dos": 0.937,
+   "manos_juntas": 0,
+   "orante": 0,
+   "postrarse": 0,
+   "reposo": 0,
+   "rezar_arrodillado": 0,
+   "sentado": 0,
+   "sentado_comer": 0,
+   "sentado_hablar": 0,
+   "sostener": 0,
+   "verter": 0
+  },
+  "una_vez": [
+   "arrodillarse"
+  ],
+  "utiles": {
+   "amasar": [
+    {
+     "id": "artesa",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "amasar_pie": [
+    {
+     "id": "artesa_pie",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "bajar_cuerda": [
+    {
+     "id": "soga",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "barrer": [
+    {
+     "id": "escoba",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "cargar": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cargar_quieto": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cavar": [
+    {
+     "id": "azada",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "levantar": [
+    {
+     "id": "angarillas_piedra",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "llevar_dos": [
+    {
+     "id": "angarillas_piedra",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sostener": [
+    {
+     "id": "caliz",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "verter": [
+    {
+     "id": "capazo",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "alternativas": {
+   "cargar": [
+    "capazo",
+    "capazo_grano",
+    "cantaro_brazos"
+   ],
+   "cargar_quieto": [
+    "capazo",
+    "capazo_grano",
+    "cantaro_brazos"
+   ],
+   "levantar": [
+    "angarillas"
+   ],
+   "llevar_dos": [
+    "angarillas"
+   ],
+   "sentado": [
+    "piedra_asiento"
+   ],
+   "sostener": [
+    "vela",
+    "cajita",
+    "envoltorio",
+    "cuenco"
+   ],
+   "verter": [
+    "capazo_grano"
+   ]
+  }
+ },
+ {
+  "id": "monje_3",
+  "archivo": "monje_3.glb",
+  "lod": "lod/monje_3.glb",
+  "tipo": "persona",
+  "epocas": [
+   "a770",
+   "b820"
+  ],
+  "certeza": "P",
+  "texto": "Lana, manto y pelo igual para todos según la Regla de Isidoro; la coronilla rapada, probable: el canon 41 de Toledo IV (633) habla de clérigos. El aspecto concreto es hipótesis",
+  "altura": 1.76,
+  "triangulos": 20133,
+  "clips": [
+   "andar",
+   "arrodillarse",
+   "bajar_cuerda",
+   "cargar",
+   "cargar_quieto",
+   "cavar",
+   "hablar",
+   "lavar",
+   "levantar",
+   "llevar_dos",
+   "manos_juntas",
+   "orante",
+   "postrarse",
+   "reposo",
+   "rezar_arrodillado",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "sostener",
+   "verter"
+  ],
+  "duraciones": {
+   "andar": 1.067,
+   "arrodillarse": 3.167,
+   "bajar_cuerda": 3.4,
+   "cargar": 1.267,
+   "cargar_quieto": 8.0,
+   "cavar": 2.8,
+   "hablar": 8.0,
+   "lavar": 2.8,
+   "levantar": 8.0,
+   "llevar_dos": 1.533,
+   "manos_juntas": 8.0,
+   "orante": 8.0,
+   "postrarse": 16.0,
+   "reposo": 8.0,
+   "rezar_arrodillado": 8.0,
+   "sentado": 8.0,
+   "sentado_comer": 7.0,
+   "sentado_hablar": 8.0,
+   "sostener": 8.0,
+   "verter": 5.0
+  },
+  "velocidades": {
+   "andar": 1.373,
+   "arrodillarse": 0,
+   "bajar_cuerda": 0,
+   "cargar": 1.167,
+   "cargar_quieto": 0,
+   "cavar": 0,
+   "hablar": 0,
+   "lavar": 0,
+   "levantar": 0,
+   "llevar_dos": 0.961,
+   "manos_juntas": 0,
+   "orante": 0,
+   "postrarse": 0,
+   "reposo": 0,
+   "rezar_arrodillado": 0,
+   "sentado": 0,
+   "sentado_comer": 0,
+   "sentado_hablar": 0,
+   "sostener": 0,
+   "verter": 0
+  },
+  "una_vez": [
+   "arrodillarse"
+  ],
+  "utiles": {
+   "bajar_cuerda": [
+    {
+     "id": "soga",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "cargar": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cargar_quieto": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cavar": [
+    {
+     "id": "azada",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "lavar": [
+    {
+     "id": "barreno",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "levantar": [
+    {
+     "id": "angarillas_piedra",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "llevar_dos": [
+    {
+     "id": "angarillas_piedra",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sostener": [
+    {
+     "id": "caliz",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "verter": [
+    {
+     "id": "capazo",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "alternativas": {
+   "cargar": [
+    "capazo",
+    "capazo_grano",
+    "cantaro_brazos"
+   ],
+   "cargar_quieto": [
+    "capazo",
+    "capazo_grano",
+    "cantaro_brazos"
+   ],
+   "levantar": [
+    "angarillas"
+   ],
+   "llevar_dos": [
+    "angarillas"
+   ],
+   "sentado": [
+    "piedra_asiento"
+   ],
+   "sostener": [
+    "vela",
+    "cajita",
+    "envoltorio",
+    "cuenco"
+   ],
+   "verter": [
+    "capazo_grano"
+   ]
+  }
+ },
+ {
+  "id": "monje_4",
+  "archivo": "monje_4.glb",
+  "lod": "lod/monje_4.glb",
+  "tipo": "persona",
+  "epocas": [
+   "a770",
+   "b820"
+  ],
+  "certeza": "P",
+  "texto": "Lana, manto y pelo igual para todos según la Regla de Isidoro; la coronilla rapada, probable: el canon 41 de Toledo IV (633) habla de clérigos. El aspecto concreto es hipótesis",
+  "altura": 1.66,
+  "triangulos": 20032,
+  "clips": [
+   "andar",
+   "arrodillarse",
+   "hablar",
+   "leer",
+   "manos_juntas",
+   "orante",
+   "postrarse",
+   "reposo",
+   "rezar_arrodillado",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "sentado_leer",
+   "sostener"
+  ],
+  "duraciones": {
+   "andar": 1.067,
+   "arrodillarse": 3.167,
+   "hablar": 8.0,
+   "leer": 8.0,
+   "manos_juntas": 8.0,
+   "orante": 8.0,
+   "postrarse": 16.0,
+   "reposo": 8.0,
+   "rezar_arrodillado": 8.0,
+   "sentado": 8.0,
+   "sentado_comer": 7.0,
+   "sentado_hablar": 8.0,
+   "sentado_leer": 8.0,
+   "sostener": 8.0
+  },
+  "velocidades": {
+   "andar": 1.302,
+   "arrodillarse": 0,
+   "hablar": 0,
+   "leer": 0,
+   "manos_juntas": 0,
+   "orante": 0,
+   "postrarse": 0,
+   "reposo": 0,
+   "rezar_arrodillado": 0,
+   "sentado": 0,
+   "sentado_comer": 0,
+   "sentado_hablar": 0,
+   "sentado_leer": 0,
+   "sostener": 0
+  },
+  "una_vez": [
+   "arrodillarse"
+  ],
+  "utiles": {
+   "leer": [
+    {
+     "id": "codice",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_leer": [
+    {
+     "id": "codice",
+     "hueso": "carga",
+     "escala": 1.0
+    },
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sostener": [
+    {
+     "id": "caliz",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "alternativas": {
+   "sentado": [
+    "piedra_asiento"
+   ],
+   "sostener": [
+    "vela",
+    "cajita",
+    "envoltorio",
+    "cuenco"
+   ]
+  }
+ },
+ {
+  "id": "presbitero",
+  "archivo": "presbitero.glb",
+  "lod": "lod/presbitero.glb",
+  "tipo": "persona",
+  "epocas": [
+   "a770",
+   "b820"
+  ],
+  "certeza": "P",
+  "texto": "El IV concilio de Toledo (633, canon 28) nombra el orario y la planeta como insignias del presbítero, y el 41 manda rapar la parte alta de la cabeza; forma y color, hipótesis",
+  "altura": 1.72,
+  "triangulos": 22061,
+  "clips": [
+   "andar",
+   "hablar",
+   "leer",
+   "manos_juntas",
+   "orante",
+   "reposo",
+   "sostener"
+  ],
+  "duraciones": {
+   "andar": 1.067,
+   "hablar": 8.0,
+   "leer": 8.0,
+   "manos_juntas": 8.0,
+   "orante": 8.0,
+   "reposo": 8.0,
+   "sostener": 8.0
+  },
+  "velocidades": {
+   "andar": 1.342,
+   "hablar": 0,
+   "leer": 0,
+   "manos_juntas": 0,
+   "orante": 0,
+   "reposo": 0,
+   "sostener": 0
+  },
+  "una_vez": [],
+  "utiles": {
+   "leer": [
+    {
+     "id": "codice",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sostener": [
+    {
+     "id": "caliz",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "alternativas": {
+   "sostener": [
+    "vela",
+    "cajita",
+    "envoltorio",
+    "cuenco"
+   ]
+  }
+ },
+ {
+  "id": "diacono",
+  "archivo": "diacono.glb",
+  "lod": "lod/diacono.glb",
+  "tipo": "persona",
+  "epocas": [
+   "a770",
+   "b820"
+  ],
+  "certeza": "P",
+  "texto": "El IV concilio de Toledo (633) nombra el orario y el alba del diácono (canon 28) y le manda llevar un solo orario, en el hombro izquierdo y sin colores ni oro (canon 40); el 41 manda rapar la parte alta de la cabeza. El corte es hipótesis",
+  "altura": 1.73,
+  "triangulos": 17853,
+  "clips": [
+   "andar",
+   "encender",
+   "hablar",
+   "leer",
+   "manos_juntas",
+   "orante",
+   "reposo",
+   "sostener"
+  ],
+  "duraciones": {
+   "andar": 1.067,
+   "encender": 5.0,
+   "hablar": 8.0,
+   "leer": 8.0,
+   "manos_juntas": 8.0,
+   "orante": 8.0,
+   "reposo": 8.0,
+   "sostener": 8.0
+  },
+  "velocidades": {
+   "andar": 1.354,
+   "encender": 0,
+   "hablar": 0,
+   "leer": 0,
+   "manos_juntas": 0,
+   "orante": 0,
+   "reposo": 0,
+   "sostener": 0
+  },
+  "una_vez": [],
+  "utiles": {
+   "encender": [
+    {
+     "id": "candil",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "leer": [
+    {
+     "id": "codice",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sostener": [
+    {
+     "id": "caliz",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "alternativas": {
+   "encender": [
+    "vela"
+   ],
+   "sostener": [
+    "vela",
+    "cajita",
+    "envoltorio",
+    "cuenco"
+   ]
+  }
+ },
+ {
+  "id": "viejo_baston",
+  "archivo": "viejo_baston.glb",
+  "lod": "lod/viejo_baston.glb",
+  "tipo": "persona",
+  "epocas": [
+   "a770",
+   "b820"
+  ],
+  "certeza": "H",
+  "texto": "Figura supuesta",
+  "altura": 1.61,
+  "triangulos": 21470,
+  "clips": [
+   "andar",
+   "andar_baston",
+   "apoyado_baston",
+   "arrodillarse",
+   "hablar",
+   "manos_juntas",
+   "orante",
+   "reposo",
+   "rezar_arrodillado",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "tocar_piedra"
+  ],
+  "duraciones": {
+   "andar": 1.067,
+   "andar_baston": 1.067,
+   "apoyado_baston": 8.0,
+   "arrodillarse": 3.167,
+   "hablar": 8.0,
+   "manos_juntas": 8.0,
+   "orante": 8.0,
+   "reposo": 8.0,
+   "rezar_arrodillado": 8.0,
+   "sentado": 8.0,
+   "sentado_comer": 7.0,
+   "sentado_hablar": 8.0,
+   "tocar_piedra": 8.0
+  },
+  "velocidades": {
+   "andar": 1.25,
+   "andar_baston": 1.25,
+   "apoyado_baston": 0,
+   "arrodillarse": 0,
+   "hablar": 0,
+   "manos_juntas": 0,
+   "orante": 0,
+   "reposo": 0,
+   "rezar_arrodillado": 0,
+   "sentado": 0,
+   "sentado_comer": 0,
+   "sentado_hablar": 0,
+   "tocar_piedra": 0
+  },
+  "una_vez": [
+   "arrodillarse"
+  ],
+  "utiles": {
+   "andar_baston": [
+    {
+     "id": "garrota",
+     "hueso": "utensilio_r",
+     "escala": 0.947
+    }
+   ],
+   "apoyado_baston": [
+    {
+     "id": "garrota",
+     "hueso": "utensilio_r",
+     "escala": 0.947
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ]
+  },
+  "alternativas": {
+   "andar_baston": [
+    "vara"
+   ],
+   "apoyado_baston": [
+    "vara"
+   ],
+   "sentado": [
+    "piedra_asiento"
+   ]
+  }
+ },
+ {
+  "id": "mujer_velo",
+  "archivo": "mujer_velo.glb",
+  "lod": "lod/mujer_velo.glb",
+  "tipo": "persona",
+  "epocas": [
+   "a770",
+   "b820"
+  ],
+  "certeza": "H",
+  "texto": "Figura supuesta",
+  "altura": 1.6,
+  "triangulos": 19663,
+  "clips": [
+   "andar",
+   "arrodillarse",
+   "cargar",
+   "cargar_quieto",
+   "hablar",
+   "hilar",
+   "manos_juntas",
+   "orante",
+   "reposo",
+   "rezar_arrodillado",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "sentado_suelo",
+   "tocar_piedra",
+   "verter"
+  ],
+  "duraciones": {
+   "andar": 1.067,
+   "arrodillarse": 3.167,
+   "cargar": 1.267,
+   "cargar_quieto": 8.0,
+   "hablar": 8.0,
+   "hilar": 5.0,
+   "manos_juntas": 8.0,
+   "orante": 8.0,
+   "reposo": 8.0,
+   "rezar_arrodillado": 8.0,
+   "sentado": 8.0,
+   "sentado_comer": 7.0,
+   "sentado_hablar": 8.0,
+   "sentado_suelo": 8.0,
+   "tocar_piedra": 8.0,
+   "verter": 5.0
+  },
+  "velocidades": {
+   "andar": 1.199,
+   "arrodillarse": 0,
+   "cargar": 1.019,
+   "cargar_quieto": 0,
+   "hablar": 0,
+   "hilar": 0,
+   "manos_juntas": 0,
+   "orante": 0,
+   "reposo": 0,
+   "rezar_arrodillado": 0,
+   "sentado": 0,
+   "sentado_comer": 0,
+   "sentado_hablar": 0,
+   "sentado_suelo": 0,
+   "tocar_piedra": 0,
+   "verter": 0
+  },
+  "una_vez": [
+   "arrodillarse"
+  ],
+  "utiles": {
+   "cargar": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cargar_quieto": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "hilar": [
+    {
+     "id": "rueca",
+     "hueso": "utensilio_l",
+     "escala": 1.0
+    },
+    {
+     "id": "huso",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "verter": [
+    {
+     "id": "capazo",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "alternativas": {
+   "cargar": [
+    "capazo",
+    "capazo_grano",
+    "cantaro_brazos"
+   ],
+   "cargar_quieto": [
+    "capazo",
+    "capazo_grano",
+    "cantaro_brazos"
+   ],
+   "sentado": [
+    "piedra_asiento"
+   ],
+   "verter": [
+    "capazo_grano"
+   ]
+  }
+ },
+ {
+  "id": "guardia",
+  "archivo": "guardia.glb",
+  "lod": "lod/guardia.glb",
+  "tipo": "persona",
+  "epocas": [
+   "b820"
+  ],
+  "certeza": "H",
+  "texto": "Laico con lanza y sin armadura; figura supuesta",
+  "altura": 1.76,
+  "triangulos": 18129,
+  "clips": [
+   "andar",
+   "andar_lanza",
+   "apoyado_lanza",
+   "hablar",
+   "otear",
+   "reposo",
+   "sentado",
+   "sentado_hablar",
+   "tirar_cuerda"
+  ],
+  "duraciones": {
+   "andar": 1.067,
+   "andar_lanza": 1.067,
+   "apoyado_lanza": 8.0,
+   "hablar": 8.0,
+   "otear": 8.0,
+   "reposo": 8.0,
+   "sentado": 8.0,
+   "sentado_hablar": 8.0,
+   "tirar_cuerda": 2.2
+  },
+  "velocidades": {
+   "andar": 1.382,
+   "andar_lanza": 1.382,
+   "apoyado_lanza": 0,
+   "hablar": 0,
+   "otear": 0,
+   "reposo": 0,
+   "sentado": 0,
+   "sentado_hablar": 0,
+   "tirar_cuerda": 0
+  },
+  "una_vez": [],
+  "utiles": {
+   "andar_lanza": [
+    {
+     "id": "lanza",
+     "hueso": "utensilio_r",
+     "escala": 1.035
+    }
+   ],
+   "apoyado_lanza": [
+    {
+     "id": "lanza",
+     "hueso": "utensilio_r",
+     "escala": 1.035
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "tirar_cuerda": [
+    {
+     "id": "cuerda_vertical",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ]
+  },
+  "alternativas": {
+   "sentado": [
+    "piedra_asiento"
+   ]
+  }
+ },
+ {
+  "id": "laico_1",
+  "archivo": "laico_1.glb",
+  "lod": "lod/laico_1.glb",
+  "tipo": "persona",
+  "epocas": [
+   "a770",
+   "b820"
+  ],
+  "certeza": "H",
+  "texto": "Túnica corta y calzas; figura supuesta",
+  "altura": 1.67,
+  "triangulos": 17953,
+  "clips": [
+   "amasar",
+   "amasar_pie",
+   "andar",
+   "andar_ramal",
+   "arrodillarse",
+   "bajar_cuerda",
+   "barrer",
+   "cargar",
+   "cargar_quieto",
+   "cavar",
+   "hablar",
+   "lavar",
+   "levantar",
+   "llana",
+   "llevar_dos",
+   "manos_juntas",
+   "orante",
+   "ramal_quieto",
+   "reposo",
+   "rezar_arrodillado",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "sentado_suelo",
+   "tallar_piedra",
+   "tirar_cuerda",
+   "verter"
+  ],
+  "duraciones": {
+   "amasar": 3.4,
+   "amasar_pie": 3.0,
+   "andar": 1.067,
+   "andar_ramal": 1.067,
+   "arrodillarse": 3.167,
+   "bajar_cuerda": 3.4,
+   "barrer": 2.6,
+   "cargar": 1.267,
+   "cargar_quieto": 8.0,
+   "cavar": 2.8,
+   "hablar": 8.0,
+   "lavar": 2.8,
+   "levantar": 8.0,
+   "llana": 3.2,
+   "llevar_dos": 1.533,
+   "manos_juntas": 8.0,
+   "orante": 8.0,
+   "ramal_quieto": 8.0,
+   "reposo": 8.0,
+   "rezar_arrodillado": 8.0,
+   "sentado": 8.0,
+   "sentado_comer": 7.0,
+   "sentado_hablar": 8.0,
+   "sentado_suelo": 8.0,
+   "tallar_piedra": 3.6,
+   "tirar_cuerda": 2.2,
+   "verter": 5.0
+  },
+  "velocidades": {
+   "amasar": 0,
+   "amasar_pie": 0,
+   "andar": 1.302,
+   "andar_ramal": 1.302,
+   "arrodillarse": 0,
+   "bajar_cuerda": 0,
+   "barrer": 0,
+   "cargar": 1.107,
+   "cargar_quieto": 0,
+   "cavar": 0,
+   "hablar": 0,
+   "lavar": 0,
+   "levantar": 0,
+   "llana": 0,
+   "llevar_dos": 0.911,
+   "manos_juntas": 0,
+   "orante": 0,
+   "ramal_quieto": 0,
+   "reposo": 0,
+   "rezar_arrodillado": 0,
+   "sentado": 0,
+   "sentado_comer": 0,
+   "sentado_hablar": 0,
+   "sentado_suelo": 0,
+   "tallar_piedra": 0,
+   "tirar_cuerda": 0,
+   "verter": 0
+  },
+  "una_vez": [
+   "arrodillarse"
+  ],
+  "utiles": {
+   "amasar": [
+    {
+     "id": "artesa",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "amasar_pie": [
+    {
+     "id": "artesa_pie",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "bajar_cuerda": [
+    {
+     "id": "soga",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "barrer": [
+    {
+     "id": "escoba",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "cargar": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cargar_quieto": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cavar": [
+    {
+     "id": "azada",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "lavar": [
+    {
+     "id": "barreno",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "levantar": [
+    {
+     "id": "angarillas_piedra",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "llana": [
+    {
+     "id": "llana",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "llevar_dos": [
+    {
+     "id": "angarillas_piedra",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "tallar_piedra": [
+    {
+     "id": "maza",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    },
+    {
+     "id": "cincel",
+     "hueso": "utensilio_l",
+     "escala": 1.0
+    },
+    {
+     "id": "sillar",
+     "hueso": "",
+     "escala": 0.982
+    }
+   ],
+   "tirar_cuerda": [
+    {
+     "id": "cuerda_vertical",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "verter": [
+    {
+     "id": "capazo",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "alternativas": {
+   "cargar": [
+    "capazo",
+    "capazo_grano",
+    "cantaro_brazos"
+   ],
+   "cargar_quieto": [
+    "capazo",
+    "capazo_grano",
+    "cantaro_brazos"
+   ],
+   "levantar": [
+    "angarillas"
+   ],
+   "llevar_dos": [
+    "angarillas"
+   ],
+   "sentado": [
+    "piedra_asiento"
+   ],
+   "verter": [
+    "capazo_grano"
+   ]
+  }
+ },
+ {
+  "id": "laico_2",
+  "archivo": "laico_2.glb",
+  "lod": "lod/laico_2.glb",
+  "tipo": "persona",
+  "epocas": [
+   "a770",
+   "b820"
+  ],
+  "certeza": "H",
+  "texto": "Túnica corta y calzas; figura supuesta",
+  "altura": 1.72,
+  "triangulos": 16231,
+  "clips": [
+   "amasar",
+   "amasar_pie",
+   "andar",
+   "andar_ramal",
+   "arrodillarse",
+   "bajar_cuerda",
+   "cargar",
+   "cargar_quieto",
+   "cavar",
+   "hablar",
+   "lavar",
+   "levantar",
+   "llana",
+   "llevar_dos",
+   "manos_juntas",
+   "orante",
+   "ramal_quieto",
+   "reposo",
+   "rezar_arrodillado",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "sentado_suelo",
+   "tallar_piedra",
+   "tirar_cuerda",
+   "verter"
+  ],
+  "duraciones": {
+   "amasar": 3.4,
+   "amasar_pie": 3.0,
+   "andar": 1.067,
+   "andar_ramal": 1.067,
+   "arrodillarse": 3.167,
+   "bajar_cuerda": 3.4,
+   "cargar": 1.267,
+   "cargar_quieto": 8.0,
+   "cavar": 2.8,
+   "hablar": 8.0,
+   "lavar": 2.8,
+   "levantar": 8.0,
+   "llana": 3.2,
+   "llevar_dos": 1.533,
+   "manos_juntas": 8.0,
+   "orante": 8.0,
+   "ramal_quieto": 8.0,
+   "reposo": 8.0,
+   "rezar_arrodillado": 8.0,
+   "sentado": 8.0,
+   "sentado_comer": 7.0,
+   "sentado_hablar": 8.0,
+   "sentado_suelo": 8.0,
+   "tallar_piedra": 3.6,
+   "tirar_cuerda": 2.2,
+   "verter": 5.0
+  },
+  "velocidades": {
+   "amasar": 0,
+   "amasar_pie": 0,
+   "andar": 1.345,
+   "andar_ramal": 1.345,
+   "arrodillarse": 0,
+   "bajar_cuerda": 0,
+   "cargar": 1.143,
+   "cargar_quieto": 0,
+   "cavar": 0,
+   "hablar": 0,
+   "lavar": 0,
+   "levantar": 0,
+   "llana": 0,
+   "llevar_dos": 0.941,
+   "manos_juntas": 0,
+   "orante": 0,
+   "ramal_quieto": 0,
+   "reposo": 0,
+   "rezar_arrodillado": 0,
+   "sentado": 0,
+   "sentado_comer": 0,
+   "sentado_hablar": 0,
+   "sentado_suelo": 0,
+   "tallar_piedra": 0,
+   "tirar_cuerda": 0,
+   "verter": 0
+  },
+  "una_vez": [
+   "arrodillarse"
+  ],
+  "utiles": {
+   "amasar": [
+    {
+     "id": "artesa",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "amasar_pie": [
+    {
+     "id": "artesa_pie",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "bajar_cuerda": [
+    {
+     "id": "soga",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "cargar": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cargar_quieto": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cavar": [
+    {
+     "id": "azada",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "lavar": [
+    {
+     "id": "barreno",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "levantar": [
+    {
+     "id": "angarillas_piedra",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "llana": [
+    {
+     "id": "llana",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "llevar_dos": [
+    {
+     "id": "angarillas_piedra",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "tallar_piedra": [
+    {
+     "id": "maza",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    },
+    {
+     "id": "cincel",
+     "hueso": "utensilio_l",
+     "escala": 1.0
+    },
+    {
+     "id": "sillar",
+     "hueso": "",
+     "escala": 1.012
+    }
+   ],
+   "tirar_cuerda": [
+    {
+     "id": "cuerda_vertical",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "verter": [
+    {
+     "id": "capazo",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "alternativas": {
+   "cargar": [
+    "capazo",
+    "capazo_grano",
+    "cantaro_brazos"
+   ],
+   "cargar_quieto": [
+    "capazo",
+    "capazo_grano",
+    "cantaro_brazos"
+   ],
+   "levantar": [
+    "angarillas"
+   ],
+   "llevar_dos": [
+    "angarillas"
+   ],
+   "sentado": [
+    "piedra_asiento"
+   ],
+   "verter": [
+    "capazo_grano"
+   ]
+  }
+ },
+ {
+  "id": "andalusi",
+  "archivo": "andalusi.glb",
+  "lod": "lod/andalusi.glb",
+  "tipo": "persona",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "H",
+  "texto": "Ropa general de la época; colores y figura, hipótesis",
+  "altura": 1.72,
+  "triangulos": 21877,
+  "clips": [
+   "andar",
+   "andar_ramal",
+   "hablar",
+   "otear",
+   "ramal_quieto",
+   "reposo",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "sentado_suelo"
+  ],
+  "duraciones": {
+   "andar": 1.067,
+   "andar_ramal": 1.067,
+   "hablar": 8.0,
+   "otear": 8.0,
+   "ramal_quieto": 8.0,
+   "reposo": 8.0,
+   "sentado": 8.0,
+   "sentado_comer": 7.0,
+   "sentado_hablar": 8.0,
+   "sentado_suelo": 8.0
+  },
+  "velocidades": {
+   "andar": 1.348,
+   "andar_ramal": 1.348,
+   "hablar": 0,
+   "otear": 0,
+   "ramal_quieto": 0,
+   "reposo": 0,
+   "sentado": 0,
+   "sentado_comer": 0,
+   "sentado_hablar": 0,
+   "sentado_suelo": 0
+  },
+  "una_vez": [],
+  "utiles": {
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ]
+  },
+  "alternativas": {
+   "sentado": [
+    "piedra_asiento"
+   ]
+  }
+ },
+ {
+  "id": "andalusi_2",
+  "archivo": "andalusi_2.glb",
+  "lod": "lod/andalusi_2.glb",
+  "tipo": "persona",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "H",
+  "texto": "Ropa general de la época; colores y figura, hipótesis",
+  "altura": 1.68,
+  "triangulos": 20727,
+  "clips": [
+   "andar",
+   "andar_baston",
+   "apoyado_baston",
+   "cargar",
+   "cargar_quieto",
+   "hablar",
+   "otear",
+   "reposo",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "sentado_suelo",
+   "verter"
+  ],
+  "duraciones": {
+   "andar": 1.067,
+   "andar_baston": 1.067,
+   "apoyado_baston": 8.0,
+   "cargar": 1.267,
+   "cargar_quieto": 8.0,
+   "hablar": 8.0,
+   "otear": 8.0,
+   "reposo": 8.0,
+   "sentado": 8.0,
+   "sentado_comer": 7.0,
+   "sentado_hablar": 8.0,
+   "sentado_suelo": 8.0,
+   "verter": 5.0
+  },
+  "velocidades": {
+   "andar": 1.315,
+   "andar_baston": 1.315,
+   "apoyado_baston": 0,
+   "cargar": 1.118,
+   "cargar_quieto": 0,
+   "hablar": 0,
+   "otear": 0,
+   "reposo": 0,
+   "sentado": 0,
+   "sentado_comer": 0,
+   "sentado_hablar": 0,
+   "sentado_suelo": 0,
+   "verter": 0
+  },
+  "una_vez": [],
+  "utiles": {
+   "andar_baston": [
+    {
+     "id": "garrota",
+     "hueso": "utensilio_r",
+     "escala": 0.988
+    }
+   ],
+   "apoyado_baston": [
+    {
+     "id": "garrota",
+     "hueso": "utensilio_r",
+     "escala": 0.988
+    }
+   ],
+   "cargar": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cargar_quieto": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "verter": [
+    {
+     "id": "capazo",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "alternativas": {
+   "andar_baston": [
+    "vara"
+   ],
+   "apoyado_baston": [
+    "vara"
+   ],
+   "cargar": [
+    "capazo",
+    "capazo_grano",
+    "cantaro_brazos"
+   ],
+   "cargar_quieto": [
+    "capazo",
+    "capazo_grano",
+    "cantaro_brazos"
+   ],
+   "sentado": [
+    "piedra_asiento"
+   ],
+   "verter": [
+    "capazo_grano"
+   ]
+  }
+ },
+ {
+  "id": "andalusi_campesino",
+  "archivo": "andalusi_campesino.glb",
+  "lod": "lod/andalusi_campesino.glb",
+  "tipo": "persona",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "H",
+  "texto": "Ropa general de la época; colores y figura, hipótesis",
+  "altura": 1.7,
+  "triangulos": 19183,
+  "clips": [
+   "amasar",
+   "amasar_pie",
+   "andar",
+   "andar_ramal",
+   "aventar",
+   "bajar_cuerda",
+   "cargar",
+   "cargar_quieto",
+   "cavar",
+   "cribar",
+   "hablar",
+   "lavar",
+   "levantar",
+   "llana",
+   "llevar_dos",
+   "otear",
+   "ramal_quieto",
+   "reposo",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "sentado_suelo",
+   "tirar_cuerda",
+   "verter"
+  ],
+  "duraciones": {
+   "amasar": 3.4,
+   "amasar_pie": 3.0,
+   "andar": 1.067,
+   "andar_ramal": 1.067,
+   "aventar": 3.4,
+   "bajar_cuerda": 3.4,
+   "cargar": 1.267,
+   "cargar_quieto": 8.0,
+   "cavar": 2.8,
+   "cribar": 2.4,
+   "hablar": 8.0,
+   "lavar": 2.8,
+   "levantar": 8.0,
+   "llana": 3.2,
+   "llevar_dos": 1.533,
+   "otear": 8.0,
+   "ramal_quieto": 8.0,
+   "reposo": 8.0,
+   "sentado": 8.0,
+   "sentado_comer": 7.0,
+   "sentado_hablar": 8.0,
+   "sentado_suelo": 8.0,
+   "tirar_cuerda": 2.2,
+   "verter": 5.0
+  },
+  "velocidades": {
+   "amasar": 0,
+   "amasar_pie": 0,
+   "andar": 1.33,
+   "andar_ramal": 1.33,
+   "aventar": 0,
+   "bajar_cuerda": 0,
+   "cargar": 1.131,
+   "cargar_quieto": 0,
+   "cavar": 0,
+   "cribar": 0,
+   "hablar": 0,
+   "lavar": 0,
+   "levantar": 0,
+   "llana": 0,
+   "llevar_dos": 0.931,
+   "otear": 0,
+   "ramal_quieto": 0,
+   "reposo": 0,
+   "sentado": 0,
+   "sentado_comer": 0,
+   "sentado_hablar": 0,
+   "sentado_suelo": 0,
+   "tirar_cuerda": 0,
+   "verter": 0
+  },
+  "una_vez": [],
+  "utiles": {
+   "amasar": [
+    {
+     "id": "artesa",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "amasar_pie": [
+    {
+     "id": "artesa_pie",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "aventar": [
+    {
+     "id": "bieldo",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "bajar_cuerda": [
+    {
+     "id": "soga",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "cargar": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cargar_quieto": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cavar": [
+    {
+     "id": "azada",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "cribar": [
+    {
+     "id": "criba",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "lavar": [
+    {
+     "id": "barreno",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "levantar": [
+    {
+     "id": "angarillas_piedra",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "llana": [
+    {
+     "id": "llana",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "llevar_dos": [
+    {
+     "id": "angarillas_piedra",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "tirar_cuerda": [
+    {
+     "id": "cuerda_vertical",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "verter": [
+    {
+     "id": "capazo",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "alternativas": {
+   "cargar": [
+    "capazo",
+    "capazo_grano",
+    "cantaro_brazos"
+   ],
+   "cargar_quieto": [
+    "capazo",
+    "capazo_grano",
+    "cantaro_brazos"
+   ],
+   "levantar": [
+    "angarillas"
+   ],
+   "llevar_dos": [
+    "angarillas"
+   ],
+   "sentado": [
+    "piedra_asiento"
+   ],
+   "verter": [
+    "capazo_grano"
+   ]
+  }
+ },
+ {
+  "id": "andalusi_mujer",
+  "archivo": "andalusi_mujer.glb",
+  "lod": "lod/andalusi_mujer.glb",
+  "tipo": "persona",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "H",
+  "texto": "Ropa general de la época; colores y figura, hipótesis",
+  "altura": 1.61,
+  "triangulos": 21011,
+  "clips": [
+   "amasar",
+   "amasar_pie",
+   "andar",
+   "barrer",
+   "cargar",
+   "cargar_quieto",
+   "cribar",
+   "hablar",
+   "hilar",
+   "lavar",
+   "majar",
+   "moler",
+   "reposo",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "sentado_suelo",
+   "verter"
+  ],
+  "duraciones": {
+   "amasar": 3.4,
+   "amasar_pie": 3.0,
+   "andar": 1.067,
+   "barrer": 2.6,
+   "cargar": 1.267,
+   "cargar_quieto": 8.0,
+   "cribar": 2.4,
+   "hablar": 8.0,
+   "hilar": 5.0,
+   "lavar": 2.8,
+   "majar": 1.5,
+   "moler": 2.0,
+   "reposo": 8.0,
+   "sentado": 8.0,
+   "sentado_comer": 7.0,
+   "sentado_hablar": 8.0,
+   "sentado_suelo": 8.0,
+   "verter": 5.0
+  },
+  "velocidades": {
+   "amasar": 0,
+   "amasar_pie": 0,
+   "andar": 1.212,
+   "barrer": 0,
+   "cargar": 1.03,
+   "cargar_quieto": 0,
+   "cribar": 0,
+   "hablar": 0,
+   "hilar": 0,
+   "lavar": 0,
+   "majar": 0,
+   "moler": 0,
+   "reposo": 0,
+   "sentado": 0,
+   "sentado_comer": 0,
+   "sentado_hablar": 0,
+   "sentado_suelo": 0,
+   "verter": 0
+  },
+  "una_vez": [],
+  "utiles": {
+   "amasar": [
+    {
+     "id": "artesa",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "amasar_pie": [
+    {
+     "id": "artesa_pie",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "barrer": [
+    {
+     "id": "escoba",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "cargar": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cargar_quieto": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cribar": [
+    {
+     "id": "criba",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "hilar": [
+    {
+     "id": "rueca",
+     "hueso": "utensilio_l",
+     "escala": 1.0
+    },
+    {
+     "id": "huso",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "lavar": [
+    {
+     "id": "barreno",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "majar": [
+    {
+     "id": "mazo",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    },
+    {
+     "id": "tronco_lino",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "moler": [
+    {
+     "id": "molino_base",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "molino_muela",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "verter": [
+    {
+     "id": "capazo",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "alternativas": {
+   "cargar": [
+    "capazo",
+    "capazo_grano",
+    "cantaro_brazos"
+   ],
+   "cargar_quieto": [
+    "capazo",
+    "capazo_grano",
+    "cantaro_brazos"
+   ],
+   "sentado": [
+    "piedra_asiento"
+   ],
+   "verter": [
+    "capazo_grano"
+   ]
+  }
+ },
+ {
+  "id": "andalusi_mujer_2",
+  "archivo": "andalusi_mujer_2.glb",
+  "lod": "lod/andalusi_mujer_2.glb",
+  "tipo": "persona",
+  "epocas": [
+   "c950"
+  ],
+  "certeza": "H",
+  "texto": "Ropa general de la época; colores y figura, hipótesis",
+  "altura": 1.57,
+  "triangulos": 21095,
+  "clips": [
+   "amasar",
+   "amasar_pie",
+   "andar",
+   "barrer",
+   "cargar",
+   "cargar_quieto",
+   "cribar",
+   "hablar",
+   "hilar",
+   "lavar",
+   "majar",
+   "moler",
+   "reposo",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "sentado_suelo",
+   "verter"
+  ],
+  "duraciones": {
+   "amasar": 3.4,
+   "amasar_pie": 3.0,
+   "andar": 1.067,
+   "barrer": 2.6,
+   "cargar": 1.267,
+   "cargar_quieto": 8.0,
+   "cribar": 2.4,
+   "hablar": 8.0,
+   "hilar": 5.0,
+   "lavar": 2.8,
+   "majar": 1.5,
+   "moler": 2.0,
+   "reposo": 8.0,
+   "sentado": 8.0,
+   "sentado_comer": 7.0,
+   "sentado_hablar": 8.0,
+   "sentado_suelo": 8.0,
+   "verter": 5.0
+  },
+  "velocidades": {
+   "amasar": 0,
+   "amasar_pie": 0,
+   "andar": 1.183,
+   "barrer": 0,
+   "cargar": 1.006,
+   "cargar_quieto": 0,
+   "cribar": 0,
+   "hablar": 0,
+   "hilar": 0,
+   "lavar": 0,
+   "majar": 0,
+   "moler": 0,
+   "reposo": 0,
+   "sentado": 0,
+   "sentado_comer": 0,
+   "sentado_hablar": 0,
+   "sentado_suelo": 0,
+   "verter": 0
+  },
+  "una_vez": [],
+  "utiles": {
+   "amasar": [
+    {
+     "id": "artesa",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "amasar_pie": [
+    {
+     "id": "artesa_pie",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "barrer": [
+    {
+     "id": "escoba",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "cargar": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cargar_quieto": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cribar": [
+    {
+     "id": "criba",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "hilar": [
+    {
+     "id": "rueca",
+     "hueso": "utensilio_l",
+     "escala": 1.0
+    },
+    {
+     "id": "huso",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "lavar": [
+    {
+     "id": "barreno",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "majar": [
+    {
+     "id": "mazo",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    },
+    {
+     "id": "tronco_lino",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "moler": [
+    {
+     "id": "molino_base",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "molino_muela",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "verter": [
+    {
+     "id": "capazo",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "alternativas": {
+   "cargar": [
+    "capazo",
+    "capazo_grano",
+    "cantaro_brazos"
+   ],
+   "cargar_quieto": [
+    "capazo",
+    "capazo_grano",
+    "cantaro_brazos"
+   ],
+   "sentado": [
+    "piedra_asiento"
+   ],
+   "verter": [
+    "capazo_grano"
+   ]
+  }
+ },
+ {
+  "id": "nino",
+  "archivo": "nino.glb",
+  "lod": "lod/nino.glb",
+  "tipo": "persona",
+  "epocas": [
+   "c950",
+   "d1200"
+  ],
+  "certeza": "H",
+  "texto": "Figura supuesta",
+  "altura": 1.28,
+  "triangulos": 14137,
+  "clips": [
+   "andar",
+   "hablar",
+   "otear",
+   "ovillar",
+   "reposo",
+   "sentado_suelo"
+  ],
+  "duraciones": {
+   "andar": 1.067,
+   "hablar": 8.0,
+   "otear": 8.0,
+   "ovillar": 3.0,
+   "reposo": 8.0,
+   "sentado_suelo": 8.0
+  },
+  "velocidades": {
+   "andar": 0.977,
+   "hablar": 0,
+   "otear": 0,
+   "ovillar": 0,
+   "reposo": 0,
+   "sentado_suelo": 0
+  },
+  "una_vez": [],
+  "utiles": {
+   "ovillar": [
+    {
+     "id": "ovillo",
+     "hueso": "utensilio_l",
+     "escala": 1.0
+    }
+   ]
+  },
+  "alternativas": {}
+ },
+ {
+  "id": "nina",
+  "archivo": "nina.glb",
+  "lod": "lod/nina.glb",
+  "tipo": "persona",
+  "epocas": [
+   "c950",
+   "d1200"
+  ],
+  "certeza": "H",
+  "texto": "Figura supuesta",
+  "altura": 1.2,
+  "triangulos": 18617,
+  "clips": [
+   "andar",
+   "cargar",
+   "cargar_quieto",
+   "hablar",
+   "ovillar",
+   "reposo",
+   "sentado_suelo"
+  ],
+  "duraciones": {
+   "andar": 1.067,
+   "cargar": 1.267,
+   "cargar_quieto": 8.0,
+   "hablar": 8.0,
+   "ovillar": 3.0,
+   "reposo": 8.0,
+   "sentado_suelo": 8.0
+  },
+  "velocidades": {
+   "andar": 0.897,
+   "cargar": 0.762,
+   "cargar_quieto": 0,
+   "hablar": 0,
+   "ovillar": 0,
+   "reposo": 0,
+   "sentado_suelo": 0
+  },
+  "una_vez": [],
+  "utiles": {
+   "cargar": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cargar_quieto": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "ovillar": [
+    {
+     "id": "ovillo",
+     "hueso": "utensilio_l",
+     "escala": 1.0
+    }
+   ]
+  },
+  "alternativas": {
+   "cargar": [
+    "capazo",
+    "capazo_grano",
+    "cantaro_brazos"
+   ],
+   "cargar_quieto": [
+    "capazo",
+    "capazo_grano",
+    "cantaro_brazos"
+   ]
+  }
+ },
+ {
+  "id": "muchacho",
+  "archivo": "muchacho.glb",
+  "lod": "lod/muchacho.glb",
+  "tipo": "persona",
+  "epocas": [
+   "c950",
+   "d1200"
+  ],
+  "certeza": "H",
+  "texto": "Figura supuesta",
+  "altura": 1.52,
+  "triangulos": 16070,
+  "clips": [
+   "andar",
+   "andar_baston",
+   "andar_ramal",
+   "apoyado_baston",
+   "cargar",
+   "cargar_quieto",
+   "hablar",
+   "ramal_quieto",
+   "reposo",
+   "sentado_suelo",
+   "verter"
+  ],
+  "duraciones": {
+   "andar": 1.067,
+   "andar_baston": 1.067,
+   "andar_ramal": 1.067,
+   "apoyado_baston": 8.0,
+   "cargar": 1.267,
+   "cargar_quieto": 8.0,
+   "hablar": 8.0,
+   "ramal_quieto": 8.0,
+   "reposo": 8.0,
+   "sentado_suelo": 8.0,
+   "verter": 5.0
+  },
+  "velocidades": {
+   "andar": 1.178,
+   "andar_baston": 1.178,
+   "andar_ramal": 1.178,
+   "apoyado_baston": 0,
+   "cargar": 1.001,
+   "cargar_quieto": 0,
+   "hablar": 0,
+   "ramal_quieto": 0,
+   "reposo": 0,
+   "sentado_suelo": 0,
+   "verter": 0
+  },
+  "una_vez": [],
+  "utiles": {
+   "andar_baston": [
+    {
+     "id": "garrota",
+     "hueso": "utensilio_r",
+     "escala": 0.894
+    }
+   ],
+   "apoyado_baston": [
+    {
+     "id": "garrota",
+     "hueso": "utensilio_r",
+     "escala": 0.894
+    }
+   ],
+   "cargar": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cargar_quieto": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "verter": [
+    {
+     "id": "capazo",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "alternativas": {
+   "andar_baston": [
+    "vara"
+   ],
+   "apoyado_baston": [
+    "vara"
+   ],
+   "cargar": [
+    "capazo",
+    "capazo_grano",
+    "cantaro_brazos"
+   ],
+   "cargar_quieto": [
+    "capazo",
+    "capazo_grano",
+    "cantaro_brazos"
+   ],
+   "verter": [
+    "capazo_grano"
+   ]
+  }
+ },
+ {
+  "id": "campesino",
+  "archivo": "campesino.glb",
+  "lod": "lod/campesino.glb",
+  "tipo": "persona",
+  "epocas": [
+   "d1200"
+  ],
+  "certeza": "P",
+  "texto": "Saya, calzas y cofia: ropa general de la época",
+  "altura": 1.69,
+  "triangulos": 17638,
+  "clips": [
+   "andar",
+   "arrodillarse",
+   "aventar",
+   "bajar_cuerda",
+   "barrer",
+   "cargar",
+   "cargar_quieto",
+   "cavar",
+   "cribar",
+   "echar_paja",
+   "hablar",
+   "izar",
+   "levantar",
+   "llevar_dos",
+   "manos_juntas",
+   "orante",
+   "reposo",
+   "rezar_arrodillado",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "sentado_suelo",
+   "tirar_cuerda",
+   "verter"
+  ],
+  "duraciones": {
+   "andar": 1.067,
+   "arrodillarse": 3.167,
+   "aventar": 3.4,
+   "bajar_cuerda": 3.4,
+   "barrer": 2.6,
+   "cargar": 1.267,
+   "cargar_quieto": 8.0,
+   "cavar": 2.8,
+   "cribar": 2.4,
+   "echar_paja": 3.8,
+   "hablar": 8.0,
+   "izar": 18.0,
+   "levantar": 8.0,
+   "llevar_dos": 1.533,
+   "manos_juntas": 8.0,
+   "orante": 8.0,
+   "reposo": 8.0,
+   "rezar_arrodillado": 8.0,
+   "sentado": 8.0,
+   "sentado_comer": 7.0,
+   "sentado_hablar": 8.0,
+   "sentado_suelo": 8.0,
+   "tirar_cuerda": 2.2,
+   "verter": 5.0
+  },
+  "velocidades": {
+   "andar": 1.321,
+   "arrodillarse": 0,
+   "aventar": 0,
+   "bajar_cuerda": 0,
+   "barrer": 0,
+   "cargar": 1.123,
+   "cargar_quieto": 0,
+   "cavar": 0,
+   "cribar": 0,
+   "echar_paja": 0,
+   "hablar": 0,
+   "izar": 0,
+   "levantar": 0,
+   "llevar_dos": 0.925,
+   "manos_juntas": 0,
+   "orante": 0,
+   "reposo": 0,
+   "rezar_arrodillado": 0,
+   "sentado": 0,
+   "sentado_comer": 0,
+   "sentado_hablar": 0,
+   "sentado_suelo": 0,
+   "tirar_cuerda": 0,
+   "verter": 0
+  },
+  "una_vez": [
+   "arrodillarse"
+  ],
+  "utiles": {
+   "aventar": [
+    {
+     "id": "bieldo",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "bajar_cuerda": [
+    {
+     "id": "soga",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "barrer": [
+    {
+     "id": "escoba",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "cargar": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cargar_quieto": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cavar": [
+    {
+     "id": "azada",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "cribar": [
+    {
+     "id": "criba",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "echar_paja": [
+    {
+     "id": "horca_paja",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "izar": [
+    {
+     "id": "polea",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "espuerta_tejas",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "levantar": [
+    {
+     "id": "angarillas_piedra",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "llevar_dos": [
+    {
+     "id": "angarillas_piedra",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "tirar_cuerda": [
+    {
+     "id": "cuerda_vertical",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "verter": [
+    {
+     "id": "capazo",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "alternativas": {
+   "cargar": [
+    "capazo",
+    "capazo_grano",
+    "cantaro_brazos"
+   ],
+   "cargar_quieto": [
+    "capazo",
+    "capazo_grano",
+    "cantaro_brazos"
+   ],
+   "echar_paja": [
+    "horca"
+   ],
+   "levantar": [
+    "angarillas"
+   ],
+   "llevar_dos": [
+    "angarillas"
+   ],
+   "sentado": [
+    "piedra_asiento"
+   ],
+   "verter": [
+    "capazo_grano"
+   ]
+  }
+ },
+ {
+  "id": "campesino_2",
+  "archivo": "campesino_2.glb",
+  "lod": "lod/campesino_2.glb",
+  "tipo": "persona",
+  "epocas": [
+   "d1200"
+  ],
+  "certeza": "P",
+  "texto": "Saya, calzas y capirote caído: ropa general de la época",
+  "altura": 1.73,
+  "triangulos": 20095,
+  "clips": [
+   "andar",
+   "andar_ramal",
+   "arrodillarse",
+   "aventar",
+   "bajar_cuerda",
+   "barrer",
+   "cargar",
+   "cargar_quieto",
+   "cavar",
+   "cribar",
+   "echar_paja",
+   "hablar",
+   "izar",
+   "levantar",
+   "llevar_dos",
+   "manos_juntas",
+   "orante",
+   "ramal_quieto",
+   "reposo",
+   "rezar_arrodillado",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "tirar_cuerda",
+   "verter"
+  ],
+  "duraciones": {
+   "andar": 1.067,
+   "andar_ramal": 1.067,
+   "arrodillarse": 3.167,
+   "aventar": 3.4,
+   "bajar_cuerda": 3.4,
+   "barrer": 2.6,
+   "cargar": 1.267,
+   "cargar_quieto": 8.0,
+   "cavar": 2.8,
+   "cribar": 2.4,
+   "echar_paja": 3.8,
+   "hablar": 8.0,
+   "izar": 18.0,
+   "levantar": 8.0,
+   "llevar_dos": 1.533,
+   "manos_juntas": 8.0,
+   "orante": 8.0,
+   "ramal_quieto": 8.0,
+   "reposo": 8.0,
+   "rezar_arrodillado": 8.0,
+   "sentado": 8.0,
+   "sentado_comer": 7.0,
+   "sentado_hablar": 8.0,
+   "tirar_cuerda": 2.2,
+   "verter": 5.0
+  },
+  "velocidades": {
+   "andar": 1.356,
+   "andar_ramal": 1.356,
+   "arrodillarse": 0,
+   "aventar": 0,
+   "bajar_cuerda": 0,
+   "barrer": 0,
+   "cargar": 1.153,
+   "cargar_quieto": 0,
+   "cavar": 0,
+   "cribar": 0,
+   "echar_paja": 0,
+   "hablar": 0,
+   "izar": 0,
+   "levantar": 0,
+   "llevar_dos": 0.949,
+   "manos_juntas": 0,
+   "orante": 0,
+   "ramal_quieto": 0,
+   "reposo": 0,
+   "rezar_arrodillado": 0,
+   "sentado": 0,
+   "sentado_comer": 0,
+   "sentado_hablar": 0,
+   "tirar_cuerda": 0,
+   "verter": 0
+  },
+  "una_vez": [
+   "arrodillarse"
+  ],
+  "utiles": {
+   "aventar": [
+    {
+     "id": "bieldo",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "bajar_cuerda": [
+    {
+     "id": "soga",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "barrer": [
+    {
+     "id": "escoba",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "cargar": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cargar_quieto": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cavar": [
+    {
+     "id": "azada",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "cribar": [
+    {
+     "id": "criba",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "echar_paja": [
+    {
+     "id": "horca_paja",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "izar": [
+    {
+     "id": "polea",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "espuerta_tejas",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "levantar": [
+    {
+     "id": "angarillas_piedra",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "llevar_dos": [
+    {
+     "id": "angarillas_piedra",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "tirar_cuerda": [
+    {
+     "id": "cuerda_vertical",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "verter": [
+    {
+     "id": "capazo",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "alternativas": {
+   "cargar": [
+    "capazo",
+    "capazo_grano",
+    "cantaro_brazos"
+   ],
+   "cargar_quieto": [
+    "capazo",
+    "capazo_grano",
+    "cantaro_brazos"
+   ],
+   "echar_paja": [
+    "horca"
+   ],
+   "levantar": [
+    "angarillas"
+   ],
+   "llevar_dos": [
+    "angarillas"
+   ],
+   "sentado": [
+    "piedra_asiento"
+   ],
+   "verter": [
+    "capazo_grano"
+   ]
+  }
+ },
+ {
+  "id": "campesino_3",
+  "archivo": "campesino_3.glb",
+  "lod": "lod/campesino_3.glb",
+  "tipo": "persona",
+  "epocas": [
+   "d1200"
+  ],
+  "certeza": "P",
+  "texto": "Saya, calzas y cofia: ropa general de la época",
+  "altura": 1.65,
+  "triangulos": 17555,
+  "clips": [
+   "andar",
+   "andar_baston",
+   "apoyado_baston",
+   "arrodillarse",
+   "aventar",
+   "barrer",
+   "cargar",
+   "cargar_quieto",
+   "cavar",
+   "cribar",
+   "echar_paja",
+   "hablar",
+   "manos_juntas",
+   "orante",
+   "reposo",
+   "rezar_arrodillado",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "verter"
+  ],
+  "duraciones": {
+   "andar": 1.067,
+   "andar_baston": 1.067,
+   "apoyado_baston": 8.0,
+   "arrodillarse": 3.167,
+   "aventar": 3.4,
+   "barrer": 2.6,
+   "cargar": 1.267,
+   "cargar_quieto": 8.0,
+   "cavar": 2.8,
+   "cribar": 2.4,
+   "echar_paja": 3.8,
+   "hablar": 8.0,
+   "manos_juntas": 8.0,
+   "orante": 8.0,
+   "reposo": 8.0,
+   "rezar_arrodillado": 8.0,
+   "sentado": 8.0,
+   "sentado_comer": 7.0,
+   "sentado_hablar": 8.0,
+   "verter": 5.0
+  },
+  "velocidades": {
+   "andar": 1.282,
+   "andar_baston": 1.282,
+   "apoyado_baston": 0,
+   "arrodillarse": 0,
+   "aventar": 0,
+   "barrer": 0,
+   "cargar": 1.09,
+   "cargar_quieto": 0,
+   "cavar": 0,
+   "cribar": 0,
+   "echar_paja": 0,
+   "hablar": 0,
+   "manos_juntas": 0,
+   "orante": 0,
+   "reposo": 0,
+   "rezar_arrodillado": 0,
+   "sentado": 0,
+   "sentado_comer": 0,
+   "sentado_hablar": 0,
+   "verter": 0
+  },
+  "una_vez": [
+   "arrodillarse"
+  ],
+  "utiles": {
+   "andar_baston": [
+    {
+     "id": "garrota",
+     "hueso": "utensilio_r",
+     "escala": 0.971
+    }
+   ],
+   "apoyado_baston": [
+    {
+     "id": "garrota",
+     "hueso": "utensilio_r",
+     "escala": 0.971
+    }
+   ],
+   "aventar": [
+    {
+     "id": "bieldo",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "barrer": [
+    {
+     "id": "escoba",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "cargar": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cargar_quieto": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cavar": [
+    {
+     "id": "azada",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "cribar": [
+    {
+     "id": "criba",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "echar_paja": [
+    {
+     "id": "horca_paja",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "verter": [
+    {
+     "id": "capazo",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "alternativas": {
+   "andar_baston": [
+    "vara"
+   ],
+   "apoyado_baston": [
+    "vara"
+   ],
+   "cargar": [
+    "capazo",
+    "capazo_grano",
+    "cantaro_brazos"
+   ],
+   "cargar_quieto": [
+    "capazo",
+    "capazo_grano",
+    "cantaro_brazos"
+   ],
+   "echar_paja": [
+    "horca"
+   ],
+   "sentado": [
+    "piedra_asiento"
+   ],
+   "verter": [
+    "capazo_grano"
+   ]
+  }
+ },
+ {
+  "id": "campesina",
+  "archivo": "campesina.glb",
+  "lod": "lod/campesina.glb",
+  "tipo": "persona",
+  "epocas": [
+   "d1200"
+  ],
+  "certeza": "P",
+  "texto": "Saya larga y toca: ropa general de la época",
+  "altura": 1.58,
+  "triangulos": 19555,
+  "clips": [
+   "amasar",
+   "amasar_pie",
+   "andar",
+   "arrodillarse",
+   "barrer",
+   "cargar",
+   "cargar_quieto",
+   "cribar",
+   "hablar",
+   "hilar",
+   "lavar",
+   "levantar",
+   "manos_juntas",
+   "moler",
+   "orante",
+   "reposo",
+   "rezar_arrodillado",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "sentado_suelo",
+   "verter"
+  ],
+  "duraciones": {
+   "amasar": 3.4,
+   "amasar_pie": 3.0,
+   "andar": 1.067,
+   "arrodillarse": 3.167,
+   "barrer": 2.6,
+   "cargar": 1.267,
+   "cargar_quieto": 8.0,
+   "cribar": 2.4,
+   "hablar": 8.0,
+   "hilar": 5.0,
+   "lavar": 2.8,
+   "levantar": 8.0,
+   "manos_juntas": 8.0,
+   "moler": 2.0,
+   "orante": 8.0,
+   "reposo": 8.0,
+   "rezar_arrodillado": 8.0,
+   "sentado": 8.0,
+   "sentado_comer": 7.0,
+   "sentado_hablar": 8.0,
+   "sentado_suelo": 8.0,
+   "verter": 5.0
+  },
+  "velocidades": {
+   "amasar": 0,
+   "amasar_pie": 0,
+   "andar": 1.185,
+   "arrodillarse": 0,
+   "barrer": 0,
+   "cargar": 1.007,
+   "cargar_quieto": 0,
+   "cribar": 0,
+   "hablar": 0,
+   "hilar": 0,
+   "lavar": 0,
+   "levantar": 0,
+   "manos_juntas": 0,
+   "moler": 0,
+   "orante": 0,
+   "reposo": 0,
+   "rezar_arrodillado": 0,
+   "sentado": 0,
+   "sentado_comer": 0,
+   "sentado_hablar": 0,
+   "sentado_suelo": 0,
+   "verter": 0
+  },
+  "una_vez": [
+   "arrodillarse"
+  ],
+  "utiles": {
+   "amasar": [
+    {
+     "id": "artesa",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "amasar_pie": [
+    {
+     "id": "artesa_pie",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "barrer": [
+    {
+     "id": "escoba",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "cargar": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cargar_quieto": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cribar": [
+    {
+     "id": "criba",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "hilar": [
+    {
+     "id": "rueca",
+     "hueso": "utensilio_l",
+     "escala": 1.0
+    },
+    {
+     "id": "huso",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "lavar": [
+    {
+     "id": "barreno",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "levantar": [
+    {
+     "id": "angarillas_piedra",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "moler": [
+    {
+     "id": "molino_base",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "molino_muela",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "verter": [
+    {
+     "id": "capazo",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "alternativas": {
+   "cargar": [
+    "capazo",
+    "capazo_grano",
+    "cantaro_brazos"
+   ],
+   "cargar_quieto": [
+    "capazo",
+    "capazo_grano",
+    "cantaro_brazos"
+   ],
+   "levantar": [
+    "angarillas"
+   ],
+   "sentado": [
+    "piedra_asiento"
+   ],
+   "verter": [
+    "capazo_grano"
+   ]
+  }
+ },
+ {
+  "id": "campesina_2",
+  "archivo": "campesina_2.glb",
+  "lod": "lod/campesina_2.glb",
+  "tipo": "persona",
+  "epocas": [
+   "d1200"
+  ],
+  "certeza": "P",
+  "texto": "Saya larga y toca: ropa general de la época",
+  "altura": 1.62,
+  "triangulos": 20016,
+  "clips": [
+   "amasar",
+   "amasar_pie",
+   "andar",
+   "arrodillarse",
+   "barrer",
+   "cargar",
+   "cargar_quieto",
+   "cribar",
+   "hablar",
+   "hilar",
+   "lavar",
+   "levantar",
+   "manos_juntas",
+   "moler",
+   "orante",
+   "reposo",
+   "rezar_arrodillado",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "sentado_suelo",
+   "verter"
+  ],
+  "duraciones": {
+   "amasar": 3.4,
+   "amasar_pie": 3.0,
+   "andar": 1.067,
+   "arrodillarse": 3.167,
+   "barrer": 2.6,
+   "cargar": 1.267,
+   "cargar_quieto": 8.0,
+   "cribar": 2.4,
+   "hablar": 8.0,
+   "hilar": 5.0,
+   "lavar": 2.8,
+   "levantar": 8.0,
+   "manos_juntas": 8.0,
+   "moler": 2.0,
+   "orante": 8.0,
+   "reposo": 8.0,
+   "rezar_arrodillado": 8.0,
+   "sentado": 8.0,
+   "sentado_comer": 7.0,
+   "sentado_hablar": 8.0,
+   "sentado_suelo": 8.0,
+   "verter": 5.0
+  },
+  "velocidades": {
+   "amasar": 0,
+   "amasar_pie": 0,
+   "andar": 1.211,
+   "arrodillarse": 0,
+   "barrer": 0,
+   "cargar": 1.029,
+   "cargar_quieto": 0,
+   "cribar": 0,
+   "hablar": 0,
+   "hilar": 0,
+   "lavar": 0,
+   "levantar": 0,
+   "manos_juntas": 0,
+   "moler": 0,
+   "orante": 0,
+   "reposo": 0,
+   "rezar_arrodillado": 0,
+   "sentado": 0,
+   "sentado_comer": 0,
+   "sentado_hablar": 0,
+   "sentado_suelo": 0,
+   "verter": 0
+  },
+  "una_vez": [
+   "arrodillarse"
+  ],
+  "utiles": {
+   "amasar": [
+    {
+     "id": "artesa",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "amasar_pie": [
+    {
+     "id": "artesa_pie",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "barrer": [
+    {
+     "id": "escoba",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "cargar": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cargar_quieto": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cribar": [
+    {
+     "id": "criba",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "hilar": [
+    {
+     "id": "rueca",
+     "hueso": "utensilio_l",
+     "escala": 1.0
+    },
+    {
+     "id": "huso",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "lavar": [
+    {
+     "id": "barreno",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "levantar": [
+    {
+     "id": "angarillas_piedra",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "moler": [
+    {
+     "id": "molino_base",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "molino_muela",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "verter": [
+    {
+     "id": "capazo",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "alternativas": {
+   "cargar": [
+    "capazo",
+    "capazo_grano",
+    "cantaro_brazos"
+   ],
+   "cargar_quieto": [
+    "capazo",
+    "capazo_grano",
+    "cantaro_brazos"
+   ],
+   "levantar": [
+    "angarillas"
+   ],
+   "sentado": [
+    "piedra_asiento"
+   ],
+   "verter": [
+    "capazo_grano"
+   ]
+  }
+ },
+ {
+  "id": "cura",
+  "archivo": "cura.glb",
+  "lod": "lod/cura.glb",
+  "tipo": "persona",
+  "epocas": [
+   "d1200"
+  ],
+  "certeza": "P",
+  "texto": "Cura con casulla: general de la época; la coronilla rapada, probable (la exige Letrán IV, 1215). Forma y color, hipótesis",
+  "altura": 1.7,
+  "triangulos": 21561,
+  "clips": [
+   "andar",
+   "hablar",
+   "leer",
+   "manos_juntas",
+   "orante",
+   "reposo",
+   "sostener"
+  ],
+  "duraciones": {
+   "andar": 1.067,
+   "hablar": 8.0,
+   "leer": 8.0,
+   "manos_juntas": 8.0,
+   "orante": 8.0,
+   "reposo": 8.0,
+   "sostener": 8.0
+  },
+  "velocidades": {
+   "andar": 1.327,
+   "hablar": 0,
+   "leer": 0,
+   "manos_juntas": 0,
+   "orante": 0,
+   "reposo": 0,
+   "sostener": 0
+  },
+  "una_vez": [],
+  "utiles": {
+   "leer": [
+    {
+     "id": "codice",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sostener": [
+    {
+     "id": "caliz",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "alternativas": {
+   "sostener": [
+    "vela",
+    "cajita",
+    "envoltorio",
+    "cuenco"
+   ]
+  }
+ },
+ {
+  "id": "cura_entierro",
+  "archivo": "cura_entierro.glb",
+  "lod": "lod/cura_entierro.glb",
+  "tipo": "persona",
+  "epocas": [
+   "d1200"
+  ],
+  "certeza": "H",
+  "texto": "Cura con alba y estola oscura para un entierro; la prenda y el color son hipótesis",
+  "altura": 1.7,
+  "triangulos": 19141,
+  "clips": [
+   "andar",
+   "hablar",
+   "leer",
+   "manos_juntas",
+   "orante",
+   "reposo"
+  ],
+  "duraciones": {
+   "andar": 1.067,
+   "hablar": 8.0,
+   "leer": 8.0,
+   "manos_juntas": 8.0,
+   "orante": 8.0,
+   "reposo": 8.0
+  },
+  "velocidades": {
+   "andar": 1.327,
+   "hablar": 0,
+   "leer": 0,
+   "manos_juntas": 0,
+   "orante": 0,
+   "reposo": 0
+  },
+  "una_vez": [],
+  "utiles": {
+   "leer": [
+    {
+     "id": "codice",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "alternativas": {}
+ },
+ {
+  "id": "pastor_medieval",
+  "archivo": "pastor_medieval.glb",
+  "lod": "lod/pastor_medieval.glb",
+  "tipo": "persona",
+  "epocas": [
+   "d1200"
+  ],
+  "certeza": "H",
+  "texto": "Figura supuesta",
+  "altura": 1.68,
+  "triangulos": 19175,
+  "clips": [
+   "andar",
+   "andar_baston",
+   "apoyado_baston",
+   "hablar",
+   "otear",
+   "reposo",
+   "sentado",
+   "sentado_suelo"
+  ],
+  "duraciones": {
+   "andar": 1.067,
+   "andar_baston": 1.067,
+   "apoyado_baston": 8.0,
+   "hablar": 8.0,
+   "otear": 8.0,
+   "reposo": 8.0,
+   "sentado": 8.0,
+   "sentado_suelo": 8.0
+  },
+  "velocidades": {
+   "andar": 1.308,
+   "andar_baston": 1.308,
+   "apoyado_baston": 0,
+   "hablar": 0,
+   "otear": 0,
+   "reposo": 0,
+   "sentado": 0,
+   "sentado_suelo": 0
+  },
+  "una_vez": [],
+  "utiles": {
+   "andar_baston": [
+    {
+     "id": "garrota",
+     "hueso": "utensilio_r",
+     "escala": 0.988
+    }
+   ],
+   "apoyado_baston": [
+    {
+     "id": "garrota",
+     "hueso": "utensilio_r",
+     "escala": 0.988
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ]
+  },
+  "alternativas": {
+   "andar_baston": [
+    "vara"
+   ],
+   "apoyado_baston": [
+    "vara"
+   ],
+   "sentado": [
+    "piedra_asiento"
+   ]
+  }
+ },
+ {
+  "id": "templario",
+  "archivo": "templario.glb",
+  "lod": "lod/templario.glb",
+  "tipo": "persona",
+  "epocas": [
+   "d1200"
+  ],
+  "certeza": "H",
+  "texto": "Su visita es hipótesis; el manto blanco con cruz roja, probable; el sitio exacto de la cruz, hipótesis",
+  "altura": 1.78,
+  "triangulos": 19887,
+  "clips": [
+   "andar",
+   "andar_ramal",
+   "hablar",
+   "manos_juntas",
+   "otear",
+   "ramal_quieto",
+   "reposo",
+   "sentado",
+   "sentado_hablar"
+  ],
+  "duraciones": {
+   "andar": 1.067,
+   "andar_ramal": 1.067,
+   "hablar": 8.0,
+   "manos_juntas": 8.0,
+   "otear": 8.0,
+   "ramal_quieto": 8.0,
+   "reposo": 8.0,
+   "sentado": 8.0,
+   "sentado_hablar": 8.0
+  },
+  "velocidades": {
+   "andar": 1.401,
+   "andar_ramal": 1.401,
+   "hablar": 0,
+   "manos_juntas": 0,
+   "otear": 0,
+   "ramal_quieto": 0,
+   "reposo": 0,
+   "sentado": 0,
+   "sentado_hablar": 0
+  },
+  "una_vez": [],
+  "utiles": {
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ]
+  },
+  "alternativas": {
+   "sentado": [
+    "piedra_asiento"
+   ]
+  }
+ },
+ {
+  "id": "templario_pardo",
+  "archivo": "templario_pardo.glb",
+  "lod": "lod/templario_pardo.glb",
+  "tipo": "persona",
+  "epocas": [
+   "d1200"
+  ],
+  "certeza": "H",
+  "texto": "Su visita es hipótesis",
+  "altura": 1.74,
+  "triangulos": 20157,
+  "clips": [
+   "andar",
+   "andar_ramal",
+   "hablar",
+   "manos_juntas",
+   "otear",
+   "ramal_quieto",
+   "reposo",
+   "sentado",
+   "sentado_hablar"
+  ],
+  "duraciones": {
+   "andar": 1.067,
+   "andar_ramal": 1.067,
+   "hablar": 8.0,
+   "manos_juntas": 8.0,
+   "otear": 8.0,
+   "ramal_quieto": 8.0,
+   "reposo": 8.0,
+   "sentado": 8.0,
+   "sentado_hablar": 8.0
+  },
+  "velocidades": {
+   "andar": 1.373,
+   "andar_ramal": 1.373,
+   "hablar": 0,
+   "manos_juntas": 0,
+   "otear": 0,
+   "ramal_quieto": 0,
+   "reposo": 0,
+   "sentado": 0,
+   "sentado_hablar": 0
+  },
+  "una_vez": [],
+  "utiles": {
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ]
+  },
+  "alternativas": {
+   "sentado": [
+    "piedra_asiento"
+   ]
+  }
+ },
+ {
+  "id": "labriego",
+  "archivo": "labriego.glb",
+  "lod": "lod/labriego.glb",
+  "tipo": "persona",
+  "epocas": [
+   "e1911"
+  ],
+  "certeza": "D",
+  "texto": "Ropa y postura según la lámina V de Gómez-Moreno (1919); la cara es inventada",
+  "altura": 1.7,
+  "triangulos": 19903,
+  "clips": [
+   "andar",
+   "andar_ramal",
+   "aventar",
+   "barrer",
+   "cargar",
+   "cargar_quieto",
+   "cavar",
+   "cribar",
+   "echar_paja",
+   "hablar",
+   "otear",
+   "ramal_quieto",
+   "reposo",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "sentado_suelo",
+   "verter"
+  ],
+  "duraciones": {
+   "andar": 1.067,
+   "andar_ramal": 1.067,
+   "aventar": 3.4,
+   "barrer": 2.6,
+   "cargar": 1.267,
+   "cargar_quieto": 8.0,
+   "cavar": 2.8,
+   "cribar": 2.4,
+   "echar_paja": 3.8,
+   "hablar": 8.0,
+   "otear": 8.0,
+   "ramal_quieto": 8.0,
+   "reposo": 8.0,
+   "sentado": 8.0,
+   "sentado_comer": 7.0,
+   "sentado_hablar": 8.0,
+   "sentado_suelo": 8.0,
+   "verter": 5.0
+  },
+  "velocidades": {
+   "andar": 1.323,
+   "andar_ramal": 1.323,
+   "aventar": 0,
+   "barrer": 0,
+   "cargar": 1.125,
+   "cargar_quieto": 0,
+   "cavar": 0,
+   "cribar": 0,
+   "echar_paja": 0,
+   "hablar": 0,
+   "otear": 0,
+   "ramal_quieto": 0,
+   "reposo": 0,
+   "sentado": 0,
+   "sentado_comer": 0,
+   "sentado_hablar": 0,
+   "sentado_suelo": 0,
+   "verter": 0
+  },
+  "una_vez": [],
+  "utiles": {
+   "aventar": [
+    {
+     "id": "bieldo",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "barrer": [
+    {
+     "id": "escoba",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "cargar": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cargar_quieto": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cavar": [
+    {
+     "id": "azada",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "cribar": [
+    {
+     "id": "criba",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "echar_paja": [
+    {
+     "id": "horca_paja",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "verter": [
+    {
+     "id": "capazo",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "alternativas": {
+   "cargar": [
+    "capazo",
+    "capazo_grano",
+    "cantaro_brazos"
+   ],
+   "cargar_quieto": [
+    "capazo",
+    "capazo_grano",
+    "cantaro_brazos"
+   ],
+   "echar_paja": [
+    "horca"
+   ],
+   "sentado": [
+    "piedra_asiento"
+   ],
+   "verter": [
+    "capazo_grano"
+   ]
+  }
+ },
+ {
+  "id": "gomez_moreno",
+  "archivo": "gomez_moreno.glb",
+  "lod": "lod/gomez_moreno.glb",
+  "tipo": "persona",
+  "epocas": [
+   "e1911"
+  ],
+  "certeza": "D",
+  "texto": "De blanco y con sombrero en la lámina II; figura lejana, sin parecido pretendido",
+  "altura": 1.72,
+  "triangulos": 21157,
+  "clips": [
+   "andar",
+   "hablar",
+   "otear",
+   "reposo",
+   "sentado"
+  ],
+  "duraciones": {
+   "andar": 1.067,
+   "hablar": 8.0,
+   "otear": 8.0,
+   "reposo": 8.0,
+   "sentado": 8.0
+  },
+  "velocidades": {
+   "andar": 1.34,
+   "hablar": 0,
+   "otear": 0,
+   "reposo": 0,
+   "sentado": 0
+  },
+  "una_vez": [],
+  "utiles": {
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ]
+  },
+  "alternativas": {
+   "sentado": [
+    "piedra_asiento"
+   ]
+  }
+ },
+ {
+  "id": "acompanante",
+  "archivo": "acompanante.glb",
+  "lod": "lod/acompanante.glb",
+  "tipo": "persona",
+  "epocas": [
+   "e1911"
+  ],
+  "certeza": "D",
+  "texto": "Acompañante de oscuro con sombrero en la lámina II; la cara es inventada",
+  "altura": 1.7,
+  "triangulos": 22768,
+  "clips": [
+   "andar",
+   "hablar",
+   "otear",
+   "reposo",
+   "sentado",
+   "sentado_hablar",
+   "sentado_suelo",
+   "tocar_piedra"
+  ],
+  "duraciones": {
+   "andar": 1.067,
+   "hablar": 8.0,
+   "otear": 8.0,
+   "reposo": 8.0,
+   "sentado": 8.0,
+   "sentado_hablar": 8.0,
+   "sentado_suelo": 8.0,
+   "tocar_piedra": 8.0
+  },
+  "velocidades": {
+   "andar": 1.318,
+   "hablar": 0,
+   "otear": 0,
+   "reposo": 0,
+   "sentado": 0,
+   "sentado_hablar": 0,
+   "sentado_suelo": 0,
+   "tocar_piedra": 0
+  },
+  "una_vez": [],
+  "utiles": {
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ]
+  },
+  "alternativas": {
+   "sentado": [
+    "piedra_asiento"
+   ]
+  }
+ },
+ {
+  "id": "acompanante_2",
+  "archivo": "acompanante_2.glb",
+  "lod": "lod/acompanante_2.glb",
+  "tipo": "persona",
+  "epocas": [
+   "e1911"
+  ],
+  "certeza": "D",
+  "texto": "Acompañante de oscuro sentado en lo alto del brazo sur en la lámina II; la ropa de detalle y la cara son inventadas",
+  "altura": 1.75,
+  "triangulos": 21383,
+  "clips": [
+   "andar",
+   "hablar",
+   "otear",
+   "reposo",
+   "sentado",
+   "sentado_hablar"
+  ],
+  "duraciones": {
+   "andar": 1.067,
+   "hablar": 8.0,
+   "otear": 8.0,
+   "reposo": 8.0,
+   "sentado": 8.0,
+   "sentado_hablar": 8.0
+  },
+  "velocidades": {
+   "andar": 1.366,
+   "hablar": 0,
+   "otear": 0,
+   "reposo": 0,
+   "sentado": 0,
+   "sentado_hablar": 0
+  },
+  "una_vez": [],
+  "utiles": {
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ]
+  },
+  "alternativas": {
+   "sentado": [
+    "piedra_asiento"
+   ]
+  }
+ },
+ {
+  "id": "senor",
+  "archivo": "senor.glb",
+  "lod": "lod/senor.glb",
+  "tipo": "persona",
+  "epocas": [
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Figura supuesta",
+  "altura": 1.73,
+  "triangulos": 21627,
+  "clips": [
+   "andar",
+   "hablar",
+   "reposo",
+   "sentado",
+   "sentado_hablar",
+   "tocar_piedra"
+  ],
+  "duraciones": {
+   "andar": 1.067,
+   "hablar": 8.0,
+   "reposo": 8.0,
+   "sentado": 8.0,
+   "sentado_hablar": 8.0,
+   "tocar_piedra": 8.0
+  },
+  "velocidades": {
+   "andar": 1.347,
+   "hablar": 0,
+   "reposo": 0,
+   "sentado": 0,
+   "sentado_hablar": 0,
+   "tocar_piedra": 0
+  },
+  "una_vez": [],
+  "utiles": {
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ]
+  },
+  "alternativas": {
+   "sentado": [
+    "piedra_asiento"
+   ]
+  }
+ },
+ {
+  "id": "labrador",
+  "archivo": "labrador.glb",
+  "lod": "lod/labrador.glb",
+  "tipo": "persona",
+  "epocas": [
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Figura supuesta",
+  "altura": 1.66,
+  "triangulos": 20064,
+  "clips": [
+   "andar",
+   "andar_ramal",
+   "aventar",
+   "barrer",
+   "cargar",
+   "cargar_quieto",
+   "cavar",
+   "cribar",
+   "echar_paja",
+   "hablar",
+   "ramal_quieto",
+   "reposo",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "sentado_suelo",
+   "verter"
+  ],
+  "duraciones": {
+   "andar": 1.067,
+   "andar_ramal": 1.067,
+   "aventar": 3.4,
+   "barrer": 2.6,
+   "cargar": 1.267,
+   "cargar_quieto": 8.0,
+   "cavar": 2.8,
+   "cribar": 2.4,
+   "echar_paja": 3.8,
+   "hablar": 8.0,
+   "ramal_quieto": 8.0,
+   "reposo": 8.0,
+   "sentado": 8.0,
+   "sentado_comer": 7.0,
+   "sentado_hablar": 8.0,
+   "sentado_suelo": 8.0,
+   "verter": 5.0
+  },
+  "velocidades": {
+   "andar": 1.295,
+   "andar_ramal": 1.295,
+   "aventar": 0,
+   "barrer": 0,
+   "cargar": 1.101,
+   "cargar_quieto": 0,
+   "cavar": 0,
+   "cribar": 0,
+   "echar_paja": 0,
+   "hablar": 0,
+   "ramal_quieto": 0,
+   "reposo": 0,
+   "sentado": 0,
+   "sentado_comer": 0,
+   "sentado_hablar": 0,
+   "sentado_suelo": 0,
+   "verter": 0
+  },
+  "una_vez": [],
+  "utiles": {
+   "aventar": [
+    {
+     "id": "bieldo",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "barrer": [
+    {
+     "id": "escoba",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "cargar": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cargar_quieto": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cavar": [
+    {
+     "id": "azada",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "cribar": [
+    {
+     "id": "criba",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "echar_paja": [
+    {
+     "id": "horca_paja",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "verter": [
+    {
+     "id": "capazo",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "alternativas": {
+   "cargar": [
+    "capazo",
+    "capazo_grano",
+    "cantaro_brazos"
+   ],
+   "cargar_quieto": [
+    "capazo",
+    "capazo_grano",
+    "cantaro_brazos"
+   ],
+   "echar_paja": [
+    "horca"
+   ],
+   "sentado": [
+    "piedra_asiento"
+   ],
+   "verter": [
+    "capazo_grano"
+   ]
+  }
+ },
+ {
+  "id": "mozo",
+  "archivo": "mozo.glb",
+  "lod": "lod/mozo.glb",
+  "tipo": "persona",
+  "epocas": [
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Figura supuesta",
+  "altura": 1.69,
+  "triangulos": 18424,
+  "clips": [
+   "andar",
+   "andar_ramal",
+   "aventar",
+   "barrer",
+   "cargar",
+   "cargar_quieto",
+   "cavar",
+   "cribar",
+   "echar_paja",
+   "hablar",
+   "ramal_quieto",
+   "reposo",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "sentado_suelo",
+   "tirar_cuerda",
+   "verter"
+  ],
+  "duraciones": {
+   "andar": 1.067,
+   "andar_ramal": 1.067,
+   "aventar": 3.4,
+   "barrer": 2.6,
+   "cargar": 1.267,
+   "cargar_quieto": 8.0,
+   "cavar": 2.8,
+   "cribar": 2.4,
+   "echar_paja": 3.8,
+   "hablar": 8.0,
+   "ramal_quieto": 8.0,
+   "reposo": 8.0,
+   "sentado": 8.0,
+   "sentado_comer": 7.0,
+   "sentado_hablar": 8.0,
+   "sentado_suelo": 8.0,
+   "tirar_cuerda": 2.2,
+   "verter": 5.0
+  },
+  "velocidades": {
+   "andar": 1.313,
+   "andar_ramal": 1.313,
+   "aventar": 0,
+   "barrer": 0,
+   "cargar": 1.116,
+   "cargar_quieto": 0,
+   "cavar": 0,
+   "cribar": 0,
+   "echar_paja": 0,
+   "hablar": 0,
+   "ramal_quieto": 0,
+   "reposo": 0,
+   "sentado": 0,
+   "sentado_comer": 0,
+   "sentado_hablar": 0,
+   "sentado_suelo": 0,
+   "tirar_cuerda": 0,
+   "verter": 0
+  },
+  "una_vez": [],
+  "utiles": {
+   "aventar": [
+    {
+     "id": "bieldo",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "barrer": [
+    {
+     "id": "escoba",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "cargar": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cargar_quieto": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cavar": [
+    {
+     "id": "azada",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "cribar": [
+    {
+     "id": "criba",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "echar_paja": [
+    {
+     "id": "horca_paja",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "tirar_cuerda": [
+    {
+     "id": "cuerda_vertical",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "verter": [
+    {
+     "id": "capazo",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "alternativas": {
+   "cargar": [
+    "capazo",
+    "capazo_grano",
+    "cantaro_brazos"
+   ],
+   "cargar_quieto": [
+    "capazo",
+    "capazo_grano",
+    "cantaro_brazos"
+   ],
+   "echar_paja": [
+    "horca"
+   ],
+   "sentado": [
+    "piedra_asiento"
+   ],
+   "verter": [
+    "capazo_grano"
+   ]
+  }
+ },
+ {
+  "id": "labradora",
+  "archivo": "labradora.glb",
+  "lod": "lod/labradora.glb",
+  "tipo": "persona",
+  "epocas": [
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Figura supuesta",
+  "altura": 1.585,
+  "triangulos": 18090,
+  "clips": [
+   "amasar",
+   "amasar_pie",
+   "andar",
+   "barrer",
+   "cargar",
+   "cargar_quieto",
+   "cribar",
+   "hablar",
+   "hilar",
+   "lavar",
+   "reposo",
+   "sentado",
+   "sentado_comer",
+   "sentado_hablar",
+   "sentado_suelo",
+   "verter"
+  ],
+  "duraciones": {
+   "amasar": 3.4,
+   "amasar_pie": 3.0,
+   "andar": 1.067,
+   "barrer": 2.6,
+   "cargar": 1.267,
+   "cargar_quieto": 8.0,
+   "cribar": 2.4,
+   "hablar": 8.0,
+   "hilar": 5.0,
+   "lavar": 2.8,
+   "reposo": 8.0,
+   "sentado": 8.0,
+   "sentado_comer": 7.0,
+   "sentado_hablar": 8.0,
+   "sentado_suelo": 8.0,
+   "verter": 5.0
+  },
+  "velocidades": {
+   "amasar": 0,
+   "amasar_pie": 0,
+   "andar": 1.188,
+   "barrer": 0,
+   "cargar": 1.01,
+   "cargar_quieto": 0,
+   "cribar": 0,
+   "hablar": 0,
+   "hilar": 0,
+   "lavar": 0,
+   "reposo": 0,
+   "sentado": 0,
+   "sentado_comer": 0,
+   "sentado_hablar": 0,
+   "sentado_suelo": 0,
+   "verter": 0
+  },
+  "una_vez": [],
+  "utiles": {
+   "amasar": [
+    {
+     "id": "artesa",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "amasar_pie": [
+    {
+     "id": "artesa_pie",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "barrer": [
+    {
+     "id": "escoba",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "cargar": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cargar_quieto": [
+    {
+     "id": "cesto",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "cribar": [
+    {
+     "id": "criba",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "hilar": [
+    {
+     "id": "rueca",
+     "hueso": "utensilio_l",
+     "escala": 1.0
+    },
+    {
+     "id": "huso",
+     "hueso": "utensilio_r",
+     "escala": 1.0
+    }
+   ],
+   "lavar": [
+    {
+     "id": "barreno",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_comer": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    },
+    {
+     "id": "cuenco",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "verter": [
+    {
+     "id": "capazo",
+     "hueso": "carga",
+     "escala": 1.0
+    }
+   ]
+  },
+  "alternativas": {
+   "cargar": [
+    "capazo",
+    "capazo_grano",
+    "cantaro_brazos"
+   ],
+   "cargar_quieto": [
+    "capazo",
+    "capazo_grano",
+    "cantaro_brazos"
+   ],
+   "sentado": [
+    "piedra_asiento"
+   ],
+   "verter": [
+    "capazo_grano"
+   ]
+  }
+ },
+ {
+  "id": "pastor",
+  "archivo": "pastor.glb",
+  "lod": "lod/pastor.glb",
+  "tipo": "persona",
+  "epocas": [
+   "e1911"
+  ],
+  "certeza": "P",
+  "texto": "Pastores con garrota y manta: documentados en los años treinta; en 1911, probable",
+  "altura": 1.65,
+  "triangulos": 23876,
+  "clips": [
+   "andar",
+   "andar_baston",
+   "apoyado_baston",
+   "hablar",
+   "otear",
+   "reposo",
+   "sentado",
+   "sentado_hablar",
+   "sentado_suelo"
+  ],
+  "duraciones": {
+   "andar": 1.067,
+   "andar_baston": 1.067,
+   "apoyado_baston": 8.0,
+   "hablar": 8.0,
+   "otear": 8.0,
+   "reposo": 8.0,
+   "sentado": 8.0,
+   "sentado_hablar": 8.0,
+   "sentado_suelo": 8.0
+  },
+  "velocidades": {
+   "andar": 1.285,
+   "andar_baston": 1.285,
+   "apoyado_baston": 0,
+   "hablar": 0,
+   "otear": 0,
+   "reposo": 0,
+   "sentado": 0,
+   "sentado_hablar": 0,
+   "sentado_suelo": 0
+  },
+  "una_vez": [],
+  "utiles": {
+   "andar_baston": [
+    {
+     "id": "garrota",
+     "hueso": "utensilio_r",
+     "escala": 0.971
+    }
+   ],
+   "apoyado_baston": [
+    {
+     "id": "garrota",
+     "hueso": "utensilio_r",
+     "escala": 0.971
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ],
+   "sentado_hablar": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ]
+  },
+  "alternativas": {
+   "andar_baston": [
+    "vara"
+   ],
+   "apoyado_baston": [
+    "vara"
+   ],
+   "sentado": [
+    "piedra_asiento"
+   ]
+  }
+ },
+ {
+  "id": "nino_1911",
+  "archivo": "nino_1911.glb",
+  "lod": "lod/nino_1911.glb",
+  "tipo": "persona",
+  "epocas": [
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Figura supuesta",
+  "altura": 1.3,
+  "triangulos": 18189,
+  "clips": [
+   "andar",
+   "andar_baston",
+   "apoyado_baston",
+   "hablar",
+   "reposo",
+   "sentado",
+   "sentado_suelo"
+  ],
+  "duraciones": {
+   "andar": 1.067,
+   "andar_baston": 1.067,
+   "apoyado_baston": 8.0,
+   "hablar": 8.0,
+   "reposo": 8.0,
+   "sentado": 8.0,
+   "sentado_suelo": 8.0
+  },
+  "velocidades": {
+   "andar": 0.991,
+   "andar_baston": 0.991,
+   "apoyado_baston": 0,
+   "hablar": 0,
+   "reposo": 0,
+   "sentado": 0,
+   "sentado_suelo": 0
+  },
+  "una_vez": [],
+  "utiles": {
+   "andar_baston": [
+    {
+     "id": "garrota",
+     "hueso": "utensilio_r",
+     "escala": 0.765
+    }
+   ],
+   "apoyado_baston": [
+    {
+     "id": "garrota",
+     "hueso": "utensilio_r",
+     "escala": 0.765
+    }
+   ],
+   "sentado": [
+    {
+     "id": "banco",
+     "hueso": "",
+     "escala": 1.0
+    }
+   ]
+  },
+  "alternativas": {
+   "andar_baston": [
+    "vara"
+   ],
+   "apoyado_baston": [
+    "vara"
+   ],
+   "sentado": [
+    "piedra_asiento"
+   ]
+  }
+ },
+ {
+  "id": "oveja",
+  "archivo": "animales/oveja.glb",
+  "lod": "lod/oveja.glb",
+  "tipo": "animal",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "P",
+  "texto": "Oveja",
+  "altura": 0.66,
+  "triangulos": 8432,
+  "clips": [
+   "andar",
+   "estar",
+   "pastar"
+  ],
+  "duraciones": {
+   "andar": 1.0,
+   "estar": 9.0,
+   "pastar": 9.0
+  },
+  "velocidades": {
+   "andar": 0.541,
+   "estar": 0.0,
+   "pastar": 0.0
+  },
+  "una_vez": [],
+  "utiles": {},
+  "alternativas": {}
+ },
+ {
+  "id": "oveja_negra",
+  "archivo": "animales/oveja_negra.glb",
+  "lod": "lod/oveja_negra.glb",
+  "tipo": "animal",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "P",
+  "texto": "Oveja negra",
+  "altura": 0.65,
+  "triangulos": 8432,
+  "clips": [
+   "andar",
+   "estar",
+   "pastar"
+  ],
+  "duraciones": {
+   "andar": 1.0,
+   "estar": 9.0,
+   "pastar": 9.0
+  },
+  "velocidades": {
+   "andar": 0.533,
+   "estar": 0.0,
+   "pastar": 0.0
+  },
+  "una_vez": [],
+  "utiles": {},
+  "alternativas": {}
+ },
+ {
+  "id": "carnero",
+  "archivo": "animales/carnero.glb",
+  "lod": "lod/carnero.glb",
+  "tipo": "animal",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "P",
+  "texto": "Carnero",
+  "altura": 0.72,
+  "triangulos": 10152,
+  "clips": [
+   "andar",
+   "estar",
+   "pastar"
+  ],
+  "duraciones": {
+   "andar": 1.0,
+   "estar": 9.0,
+   "pastar": 9.0
+  },
+  "velocidades": {
+   "andar": 0.59,
+   "estar": 0.0,
+   "pastar": 0.0
+  },
+  "una_vez": [],
+  "utiles": {},
+  "alternativas": {}
+ },
+ {
+  "id": "cordero",
+  "archivo": "animales/cordero.glb",
+  "lod": "lod/cordero.glb",
+  "tipo": "animal",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "P",
+  "texto": "Cordero",
+  "altura": 0.42,
+  "triangulos": 6431,
+  "clips": [
+   "andar",
+   "estar",
+   "pastar"
+  ],
+  "duraciones": {
+   "andar": 0.8,
+   "estar": 9.0,
+   "pastar": 9.0
+  },
+  "velocidades": {
+   "andar": 0.43,
+   "estar": 0.0,
+   "pastar": 0.0
+  },
+  "una_vez": [],
+  "utiles": {},
+  "alternativas": {}
+ },
+ {
+  "id": "cabra",
+  "archivo": "animales/cabra.glb",
+  "lod": "lod/cabra.glb",
+  "tipo": "animal",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "P",
+  "texto": "Cabra",
+  "altura": 0.68,
+  "triangulos": 10280,
+  "clips": [
+   "andar",
+   "estar",
+   "pastar"
+  ],
+  "duraciones": {
+   "andar": 1.0,
+   "estar": 9.0,
+   "pastar": 9.0
+  },
+  "velocidades": {
+   "andar": 0.558,
+   "estar": 0.0,
+   "pastar": 0.0
+  },
+  "una_vez": [],
+  "utiles": {},
+  "alternativas": {}
+ },
+ {
+  "id": "cabra_clara",
+  "archivo": "animales/cabra_clara.glb",
+  "lod": "lod/cabra_clara.glb",
+  "tipo": "animal",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "P",
+  "texto": "Cabra clara",
+  "altura": 0.66,
+  "triangulos": 10280,
+  "clips": [
+   "andar",
+   "estar",
+   "pastar"
+  ],
+  "duraciones": {
+   "andar": 1.0,
+   "estar": 9.0,
+   "pastar": 9.0
+  },
+  "velocidades": {
+   "andar": 0.541,
+   "estar": 0.0,
+   "pastar": 0.0
+  },
+  "una_vez": [],
+  "utiles": {},
+  "alternativas": {}
+ },
+ {
+  "id": "burro",
+  "archivo": "animales/burro.glb",
+  "lod": "lod/burro.glb",
+  "tipo": "animal",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "P",
+  "texto": "Burro",
+  "altura": 1.08,
+  "triangulos": 12448,
+  "clips": [
+   "andar",
+   "comer_pesebre",
+   "estar",
+   "pastar"
+  ],
+  "duraciones": {
+   "andar": 1.0,
+   "comer_pesebre": 9.0,
+   "estar": 9.0,
+   "pastar": 9.0
+  },
+  "velocidades": {
+   "andar": 0.916,
+   "estar": 0.0,
+   "pastar": 0.0,
+   "comer_pesebre": 0.0
+  },
+  "una_vez": [],
+  "utiles": {},
+  "alternativas": {}
+ },
+ {
+  "id": "burro_carga",
+  "archivo": "animales/burro_carga.glb",
+  "lod": "lod/burro_carga.glb",
+  "tipo": "animal",
+  "epocas": [
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Burro con serones y ollas; la carga es hipótesis",
+  "altura": 1.08,
+  "triangulos": 15668,
+  "clips": [
+   "andar",
+   "comer_pesebre",
+   "estar",
+   "pastar"
+  ],
+  "duraciones": {
+   "andar": 1.0,
+   "comer_pesebre": 9.0,
+   "estar": 9.0,
+   "pastar": 9.0
+  },
+  "velocidades": {
+   "andar": 0.916,
+   "estar": 0.0,
+   "pastar": 0.0,
+   "comer_pesebre": 0.0
+  },
+  "una_vez": [],
+  "utiles": {},
+  "alternativas": {}
+ },
+ {
+  "id": "mula",
+  "archivo": "animales/mula.glb",
+  "lod": "lod/mula.glb",
+  "tipo": "animal",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "P",
+  "texto": "Mula",
+  "altura": 1.42,
+  "triangulos": 13448,
+  "clips": [
+   "andar",
+   "comer_pesebre",
+   "estar",
+   "pastar"
+  ],
+  "duraciones": {
+   "andar": 1.133,
+   "comer_pesebre": 9.0,
+   "estar": 9.0,
+   "pastar": 9.0
+  },
+  "velocidades": {
+   "andar": 1.05,
+   "estar": 0.0,
+   "pastar": 0.0,
+   "comer_pesebre": 0.0
+  },
+  "una_vez": [],
+  "utiles": {},
+  "alternativas": {}
+ },
+ {
+  "id": "mula_torda",
+  "archivo": "animales/mula_torda.glb",
+  "lod": "lod/mula_torda.glb",
+  "tipo": "animal",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "P",
+  "texto": "Mula torda",
+  "altura": 1.38,
+  "triangulos": 13448,
+  "clips": [
+   "andar",
+   "comer_pesebre",
+   "estar",
+   "pastar"
+  ],
+  "duraciones": {
+   "andar": 1.133,
+   "comer_pesebre": 9.0,
+   "estar": 9.0,
+   "pastar": 9.0
+  },
+  "velocidades": {
+   "andar": 1.035,
+   "estar": 0.0,
+   "pastar": 0.0,
+   "comer_pesebre": 0.0
+  },
+  "una_vez": [],
+  "utiles": {},
+  "alternativas": {}
+ },
+ {
+  "id": "caballo",
+  "archivo": "animales/caballo.glb",
+  "lod": "lod/caballo.glb",
+  "tipo": "animal",
+  "epocas": [
+   "d1200"
+  ],
+  "certeza": "H",
+  "texto": "Caballo ensillado; visita supuesta",
+  "altura": 1.46,
+  "triangulos": 16656,
+  "clips": [
+   "andar",
+   "comer_pesebre",
+   "estar",
+   "pastar"
+  ],
+  "duraciones": {
+   "andar": 1.167,
+   "comer_pesebre": 9.0,
+   "estar": 9.0,
+   "pastar": 9.0
+  },
+  "velocidades": {
+   "andar": 1.065,
+   "estar": 0.0,
+   "pastar": 0.0,
+   "comer_pesebre": 0.0
+  },
+  "una_vez": [],
+  "utiles": {},
+  "alternativas": {}
+ },
+ {
+  "id": "buey",
+  "archivo": "animales/buey.glb",
+  "lod": "lod/buey.glb",
+  "tipo": "animal",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "P",
+  "texto": "Buey",
+  "altura": 1.36,
+  "triangulos": 13968,
+  "clips": [
+   "andar",
+   "comer_pesebre",
+   "estar",
+   "pastar"
+  ],
+  "duraciones": {
+   "andar": 1.467,
+   "comer_pesebre": 9.0,
+   "estar": 9.0,
+   "pastar": 9.0
+  },
+  "velocidades": {
+   "andar": 0.76,
+   "estar": 0.0,
+   "pastar": 0.0,
+   "comer_pesebre": 0.0
+  },
+  "una_vez": [],
+  "utiles": {},
+  "alternativas": {}
+ },
+ {
+  "id": "perro",
+  "archivo": "animales/perro.glb",
+  "lod": "lod/perro.glb",
+  "tipo": "animal",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "P",
+  "texto": "Perro",
+  "altura": 0.62,
+  "triangulos": 9432,
+  "clips": [
+   "andar",
+   "estar",
+   "pastar",
+   "sentado"
+  ],
+  "duraciones": {
+   "andar": 0.8,
+   "estar": 9.0,
+   "pastar": 9.0,
+   "sentado": 8.0
+  },
+  "velocidades": {
+   "andar": 0.635,
+   "estar": 0.0,
+   "pastar": 0.0,
+   "sentado": 0.0
+  },
+  "una_vez": [],
+  "utiles": {},
+  "alternativas": {}
+ },
+ {
+  "id": "cerdo",
+  "archivo": "animales/cerdo.glb",
+  "lod": "lod/cerdo.glb",
+  "tipo": "animal",
+  "epocas": [
+   "a770",
+   "b820",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "P",
+  "texto": "Cerdo oscuro. No se usa en c950",
+  "altura": 0.68,
+  "triangulos": 9432,
+  "clips": [
+   "andar",
+   "estar",
+   "pastar"
+  ],
+  "duraciones": {
+   "andar": 0.933,
+   "estar": 9.0,
+   "pastar": 9.0
+  },
+  "velocidades": {
+   "andar": 0.437,
+   "estar": 0.0,
+   "pastar": 0.0
+  },
+  "una_vez": [],
+  "utiles": {},
+  "alternativas": {}
+ },
+ {
+  "id": "gallina",
+  "archivo": "animales/gallina.glb",
+  "lod": "lod/gallina.glb",
+  "tipo": "animal",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "P",
+  "texto": "Gallina",
+  "altura": 0.36,
+  "triangulos": 6484,
+  "clips": [
+   "andar",
+   "estar",
+   "pastar"
+  ],
+  "duraciones": {
+   "andar": 0.6,
+   "estar": 7.0,
+   "pastar": 6.0
+  },
+  "velocidades": {
+   "andar": 0.42,
+   "estar": 0.0,
+   "pastar": 0.0
+  },
+  "una_vez": [],
+  "utiles": {},
+  "alternativas": {}
+ },
+ {
+  "id": "gallina_negra",
+  "archivo": "animales/gallina_negra.glb",
+  "lod": "lod/gallina_negra.glb",
+  "tipo": "animal",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "P",
+  "texto": "Gallina negra",
+  "altura": 0.35,
+  "triangulos": 6484,
+  "clips": [
+   "andar",
+   "estar",
+   "pastar"
+  ],
+  "duraciones": {
+   "andar": 0.6,
+   "estar": 7.0,
+   "pastar": 6.0
+  },
+  "velocidades": {
+   "andar": 0.42,
+   "estar": 0.0,
+   "pastar": 0.0
+  },
+  "una_vez": [],
+  "utiles": {},
+  "alternativas": {}
+ },
+ {
+  "id": "gallo",
+  "archivo": "animales/gallo.glb",
+  "lod": "lod/gallo.glb",
+  "tipo": "animal",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "P",
+  "texto": "Gallo",
+  "altura": 0.46,
+  "triangulos": 6484,
+  "clips": [
+   "andar",
+   "estar",
+   "pastar"
+  ],
+  "duraciones": {
+   "andar": 0.6,
+   "estar": 7.0,
+   "pastar": 6.0
+  },
+  "velocidades": {
+   "andar": 0.5,
+   "estar": 0.0,
+   "pastar": 0.0
+  },
+  "una_vez": [],
+  "utiles": {},
+  "alternativas": {}
+ },
+ {
+  "id": "gallo_1911",
+  "archivo": "animales/gallo_1911.glb",
+  "lod": "lod/gallo.glb",
+  "tipo": "animal",
+  "epocas": [
+   "e1911"
+  ],
+  "certeza": "P",
+  "texto": "Gallo",
+  "altura": 0.46,
+  "triangulos": 6484,
+  "clips": [
+   "andar",
+   "estar",
+   "pastar"
+  ],
+  "duraciones": {
+   "andar": 0.6,
+   "estar": 7.0,
+   "pastar": 6.0
+  },
+  "velocidades": {
+   "andar": 0.5,
+   "estar": 0.0,
+   "pastar": 0.0
+  },
+  "una_vez": [],
+  "utiles": {},
+  "alternativas": {}
+ },
+ {
+  "id": "amortajado",
+  "archivo": "utensilios/amortajado.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 1468,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "angarillas",
+  "archivo": "utensilios/angarillas.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 1084,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "angarillas_piedra",
+  "archivo": "utensilios/angarillas_piedra.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 4540,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "artesa",
+  "archivo": "utensilios/artesa.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 1116,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "artesa_pie",
+  "archivo": "utensilios/artesa_pie.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Artesa alta, para amasar de pie. Forma genérica",
+  "triangulos": 1456,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "azada",
+  "archivo": "utensilios/azada.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 140,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "banco",
+  "archivo": "utensilios/banco.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 1840,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "barreno",
+  "archivo": "utensilios/barreno.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 626,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "bieldo",
+  "archivo": "utensilios/bieldo.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 436,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "bieldo_1911",
+  "archivo": "utensilios/bieldo_1911.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 436,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "cajita",
+  "archivo": "utensilios/cajita.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "d1200"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 332,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "caliz",
+  "archivo": "utensilios/caliz.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "d1200"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 754,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "camara_placas",
+  "archivo": "utensilios/camara_placas.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 1892,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "candil",
+  "archivo": "utensilios/candil.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 502,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "cantaro",
+  "archivo": "utensilios/cantaro.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 718,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "cantaro_brazos",
+  "archivo": "utensilios/cantaro_brazos.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 718,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "capazo",
+  "archivo": "utensilios/capazo.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 3908,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "capazo_grano",
+  "archivo": "utensilios/capazo_grano.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 3908,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "cesto",
+  "archivo": "utensilios/cesto.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 4460,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "cincel",
+  "archivo": "utensilios/cincel.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 60,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "codice",
+  "archivo": "utensilios/codice.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "d1200"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 1116,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "criba",
+  "archivo": "utensilios/criba.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 1304,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "cuenco",
+  "archivo": "utensilios/cuenco.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 464,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "cuerda_vertical",
+  "archivo": "utensilios/cuerda_vertical.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 5220,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "envoltorio",
+  "archivo": "utensilios/envoltorio.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 840,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "escoba",
+  "archivo": "utensilios/escoba.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 1488,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "espuerta_tejas",
+  "archivo": "utensilios/espuerta_tejas.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 4084,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "garrota",
+  "archivo": "utensilios/garrota.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 256,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "hacha",
+  "archivo": "utensilios/hacha.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 72,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "horca",
+  "archivo": "utensilios/horca.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 256,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "horca_paja",
+  "archivo": "utensilios/horca_paja.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 1576,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "huso",
+  "archivo": "utensilios/huso.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 246,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "jarra",
+  "archivo": "utensilios/jarra.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 530,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "lanza",
+  "archivo": "utensilios/lanza.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "b820",
+   "d1200"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 148,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "llana",
+  "archivo": "utensilios/llana.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 252,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "maza",
+  "archivo": "utensilios/maza.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 212,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "mazo",
+  "archivo": "utensilios/mazo.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 212,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "molino_base",
+  "archivo": "utensilios/molino_base.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 1748,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "molino_muela",
+  "archivo": "utensilios/molino_muela.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 502,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "olla",
+  "archivo": "utensilios/olla.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 606,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "olla_cobre",
+  "archivo": "utensilios/olla_cobre.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 534,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "ovillo",
+  "archivo": "utensilios/ovillo.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 1280,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "piedra_asiento",
+  "archivo": "utensilios/piedra_asiento.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 1728,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "polea",
+  "archivo": "utensilios/polea.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Polea de madera en un pescante, para izar: va delante de quien tira, que mira al muro. La viga queda a 6,86 m sobre sus pies y llega hasta 3,6 m por delante; la carga cuelga a 1,38 m. Forma genérica",
+  "triangulos": 3728,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "rueca",
+  "archivo": "utensilios/rueca.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 460,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "saco",
+  "archivo": "utensilios/saco.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 690,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "sillar",
+  "archivo": "utensilios/sillar.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 2056,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "soga",
+  "archivo": "utensilios/soga.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 3330,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "trillo",
+  "archivo": "utensilios/trillo.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 13760,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "trillo_tiro",
+  "archivo": "utensilios/trillo_tiro.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Trillo con cadena y balancín para los tiros; forma genérica",
+  "triangulos": 15536,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "collera",
+  "archivo": "utensilios/collera.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Collera con horcate; forma genérica",
+  "triangulos": 5196,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "tronco_lino",
+  "archivo": "utensilios/tronco_lino.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 982,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "vara",
+  "archivo": "utensilios/vara.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "c950",
+   "d1200",
+   "e1911"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 60,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ },
+ {
+  "id": "vela",
+  "archivo": "utensilios/vela.glb",
+  "lod": "",
+  "tipo": "utensilio",
+  "epocas": [
+   "a770",
+   "b820",
+   "d1200"
+  ],
+  "certeza": "H",
+  "texto": "Forma genérica",
+  "triangulos": 128,
+  "clips": [],
+  "velocidades": {},
+  "utiles": {}
+ }
+]

@@ -1,0 +1,39 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://paisaje/sombreadores/terreno.gdshader" id="1_1pstc"]
+[ext_resource type="Texture2D" path="res://paisaje/texturas/det_grava.png" id="2_tx6hi"]
+[ext_resource type="Texture2D" path="res://paisaje/texturas/det_hierba.png" id="3_ht6xo"]
+[ext_resource type="Texture2D" path="res://paisaje/texturas/det_roca.png" id="4_4as5y"]
+[ext_resource type="Texture2D" path="res://paisaje/texturas/det_tierra.png" id="5_cdqjq"]
+[ext_resource type="Texture2D" path="res://paisaje/texturas/losa.png" id="6_iw4vq"]
+[ext_resource type="Texture2D" path="res://paisaje/texturas/det_grava_n.png" id="7_0p10f"]
+[ext_resource type="Texture2D" path="res://paisaje/texturas/det_hierba_n.png" id="8_48v3j"]
+[ext_resource type="Texture2D" path="res://paisaje/texturas/det_roca_n.png" id="9_c1ev5"]
+[ext_resource type="Texture2D" path="res://paisaje/texturas/det_tierra_n.png" id="10_kp85m"]
+[ext_resource type="Texture2D" path="res://paisaje/texturas/orto0.jpg" id="11_qvwhj"]
+[ext_resource type="Texture2D" path="res://paisaje/texturas/orto1.jpg" id="12_5eato"]
+[ext_resource type="Texture2D" path="res://paisaje/texturas/plaza_m.png" id="13_18a3e"]
+[ext_resource type="Texture2D" path="res://paisaje/texturas/suelos.png" id="14_kvtxw"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_1pstc")
+shader_parameter/orto0 = ExtResource("11_qvwhj")
+shader_parameter/orto1 = ExtResource("12_5eato")
+shader_parameter/suelos = ExtResource("14_kvtxw")
+shader_parameter/d_hierba = ExtResource("3_ht6xo")
+shader_parameter/d_tierra = ExtResource("5_cdqjq")
+shader_parameter/d_grava = ExtResource("2_tx6hi")
+shader_parameter/d_roca = ExtResource("4_4as5y")
+shader_parameter/n_hierba = ExtResource("8_48v3j")
+shader_parameter/n_tierra = ExtResource("10_kp85m")
+shader_parameter/n_grava = ExtResource("7_0p10f")
+shader_parameter/n_roca = ExtResource("9_c1ev5")
+shader_parameter/losa = ExtResource("6_iw4vq")
+shader_parameter/plaza_m = ExtResource("13_18a3e")
+shader_parameter/detalle = 0.85
+shader_parameter/relieve = 1.0
+shader_parameter/alcance_detalle = 70.0
+shader_parameter/brillo = 1.0
+shader_parameter/tinte = Color(1, 1, 1, 1)
+shader_parameter/alcance_relieve = 34.0

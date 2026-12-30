@@ -1,0 +1,218 @@
+[
+ {
+  "id": "d1200/foso",
+  "titulo": "El foso",
+  "certeza": "documentado",
+  "texto": "Para devolver el culto a la iglesia hubo que retirar la tierra que se había acumulado a su alrededor. Se derribaron las casas del pueblo anterior y se abrió un foso profundo al este y al sur. Aquí todavía se está limpiando.",
+  "desacuerdo": "Los trabajos empezaron hacia 1100. El borde del foso es una hipótesis, y como fondo hemos tomado el suelo excavado de hoy. Las personas que ve son una recreación.",
+  "interior": false,
+  "fuentes": "A. Canto, L. Caballero e I. Rodríguez Casanova, «Santa María de Melque (Toledo): materiales numismáticos», OMNI 9 (2015), p. 335; L. Caballero Zoreda y M. Fernández Mier, Archivo Español de Arqueología 72 (1999), pp. 202 y 209",
+  "pos": [
+   15.2,
+   1.03,
+   -0.4
+  ],
+  "mira": [
+   11.2,
+   -0.3,
+   0.5
+  ],
+  "marca": [
+   14.6,
+   2.83,
+   1.2
+  ]
+ },
+ {
+  "id": "d1200/entierros",
+  "titulo": "Una moneda en la mano",
+  "certeza": "documentado",
+  "texto": "En el propio foso se enterró a los vecinos de la aldea, casi siempre a lo largo del eje de la iglesia. Algunos llevaban una moneda en la mano. Las que se han podido leer son de un tipo que se empezó a acuñar en Toledo con Alfonso I de Aragón, hacia 1111, y siguió haciéndose igual durante más de un siglo: una cabeza de rey por un lado y una cruz con estrellas por el otro. En este entierro el difunto ya está envuelto en su sudario y la mano no se ve.",
+  "desacuerdo": "No sabemos qué significado daban a la moneda. Los montículos de tierra y las cruces de madera son hipótesis. Las personas que ve son una recreación.",
+  "interior": false,
+  "fuentes": "A. Canto, L. Caballero e I. Rodríguez Casanova, «Santa María de Melque (Toledo): materiales numismáticos», OMNI 9 (2015), pp. 335, 338-340, 355, 357, 360-361 y 363",
+  "pos": [
+   12.9,
+   0.92,
+   -10.2
+  ],
+  "mira": [
+   8.4,
+   -0.4,
+   -10
+  ],
+  "marca": [
+   12.4,
+   2.68,
+   -11.4
+  ]
+ },
+ {
+  "id": "d1200/torre",
+  "titulo": "¿Una torre templaria?",
+  "certeza": "probable",
+  "texto": "La torre existió; su altura y el tejadillo que ve son suposiciones nuestras. A menudo se cuenta que la levantó el Temple. Está documentado que la orden tuvo una encomienda, un territorio a su cargo, en la zona de Montalbán. Que viviera en Melque solo se cuenta como tradición.",
+  "desacuerdo": "Los excavadores la creen más antigua, de época islámica. A Manuel Gómez-Moreno le pareció muy probable que fuera del tiempo de los templarios.",
+  "interior": false,
+  "fuentes": "M. Gómez-Moreno, Iglesias mozárabes (1919), pp. 15 y 20-21; A. Canto, L. Caballero e I. Rodríguez Casanova, «Santa María de Melque (Toledo): materiales numismáticos», OMNI 9 (2015), p. 335; L. Caballero Zoreda, «Iglesia y monasterio mozárabes de Santa María de Melque», Urbs Regia 5 (2020), p. 72; Real Academia de Toledo, ficha del castillo de Montalbán",
+  "pos": [
+   -14.5,
+   1.07,
+   12
+  ],
+  "mira": [
+   0,
+   14,
+   0
+  ],
+  "marca": [
+   -13.2,
+   3.07,
+   10.8
+  ]
+ },
+ {
+  "id": "d1200/abside",
+  "titulo": "El recrecido del ábside",
+  "certeza": "probable",
+  "texto": "Sobre el ábside se levantó un muro tosco que envolvía el frontón, el triángulo de piedra que lo remata. Llegaba a unos 8,3 metros de altura, según nuestra medida. Existió: se ve en una fotografía de hacia 1911 que Manuel Gómez-Moreno publicó en 1919 en su libro Iglesias mozárabes. Es probable que ya estuviera en 1200. Una restauración lo desmontó hacia 1965.",
+  "desacuerdo": "Luis Caballero habla de obras de defensa islámicas y cristianas, sin decir de cuáles es este muro. A Manuel Gómez-Moreno le pareció muy probable que fuera del tiempo de los templarios.",
+  "interior": false,
+  "fuentes": "M. Gómez-Moreno, Iglesias mozárabes (1919), pp. 20-21 y lám. II; L. Caballero Zoreda, «Iglesia y monasterio mozárabes de Santa María de Melque», Urbs Regia 5 (2020), p. 72",
+  "pos": [
+   -0.6,
+   0.85,
+   -19.3
+  ],
+  "mira": [
+   -0.45,
+   6.8,
+   -12.6
+  ],
+  "marca": [
+   -2.2,
+   2.61,
+   -18.4
+  ]
+ },
+ {
+  "id": "d1200/puerta",
+  "titulo": "La puerta reparada",
+  "certeza": "hipotesis",
+  "texto": "El pórtico se ha hundido y solo quedan muros bajos. El dintel de la puerta cedió y lo sustituyeron por otro de tres bloques, con un arquillo encima. Esa reparación es la que se conserva hoy.",
+  "desacuerdo": "No se sabe cuándo ocurrió. Luis Caballero sugiere, con dudas, un terremoto; ponerlo ya en 1200 es una hipótesis.",
+  "interior": false,
+  "fuentes": "L. Caballero Zoreda, «Iglesia y monasterio mozárabes de Santa María de Melque», Urbs Regia 5 (2020), p. 73; M. Gómez-Moreno, Iglesias mozárabes (1919), p. 20",
+  "pos": [
+   0.6,
+   1.04,
+   16.8
+  ],
+  "mira": [
+   0.45,
+   2.6,
+   11.2
+  ],
+  "marca": [
+   2.0,
+   2.5,
+   13.4
+  ]
+ },
+ {
+  "id": "d1200/culto",
+  "titulo": "Vuelve el culto",
+  "certeza": "documentado",
+  "texto": "La iglesia volvió a ser iglesia y dio servicio a una aldea cristiana. El altar de obra con su mantel, la cruz de madera y las velas son hipótesis. Hubo aquí dos tallas de la Virgen con el Niño, hoy perdidas. El conde de Cedillo las fechó en el siglo XIII, una de ellas con dudas; quizá no existían aún y no las hemos puesto. Tampoco hay bancos: hemos supuesto que los vecinos seguían la misa de pie o de rodillas.",
+  "desacuerdo": "El culto está documentado; cómo estaba arreglado el interior, no. Las personas que ve son una recreación.",
+  "interior": true,
+  "fuentes": "A. Canto, L. Caballero e I. Rodríguez Casanova, «Santa María de Melque (Toledo): materiales numismáticos», OMNI 9 (2015), p. 335; L. Caballero Zoreda y M. Fernández Mier, Archivo Español de Arqueología 72 (1999), p. 202; P. Guerrero Ventas, Por tierras de Montalbán (1988), pp. 44-46",
+  "pos": [
+   -0.4,
+   0.0,
+   -5.4
+  ],
+  "mira": [
+   -0.45,
+   1.2,
+   -10.2
+  ],
+  "marca": [
+   1.2,
+   1.8,
+   -6.4
+  ]
+ },
+ {
+  "id": "d1200/caserio",
+  "titulo": "La aldea del norte",
+  "certeza": "documentado",
+  "texto": "La aldea cristiana de los siglos XII y XIII estaba aquí, al norte de la iglesia. Hemos puesto ocho casas de piedra y barro con corrales. En un basurero de aquel tiempo aparecieron cebada, trigo y muchos trozos de corcho quemado.",
+  "desacuerdo": "El lugar está documentado; la planta de cada casa es una hipótesis. Las personas que ve son una recreación.",
+  "interior": false,
+  "fuentes": "A. Canto, L. Caballero e I. Rodríguez Casanova, «Santa María de Melque (Toledo): materiales numismáticos», OMNI 9 (2015), p. 335; L. Caballero Zoreda y M. Fernández Mier, Archivo Español de Arqueología 72 (1999), pp. 202, 209, 231-232 y 235",
+  "pos": [
+   -14.6,
+   1.06,
+   2.5
+  ],
+  "mira": [
+   -27,
+   1.2,
+   -3
+  ],
+  "marca": [
+   -15.6,
+   3.06,
+   1.0
+  ]
+ },
+ {
+  "id": "d1200/trigo",
+  "titulo": "Aventar el trigo",
+  "certeza": "probable",
+  "texto": "Se lanza al aire el trigo trillado: el viento se lleva la paja y el grano cae. Con la criba se quita lo demás, por ejemplo la cizaña, una mala hierba cuyas semillas también aparecieron en la excavación.",
+  "desacuerdo": "El trigo y la cizaña están documentados; la faena, tal como la ve, es probable. Las personas que ve son una recreación.",
+  "interior": false,
+  "fuentes": "L. Caballero Zoreda y M. Fernández Mier, Archivo Español de Arqueología 72 (1999), pp. 230-232",
+  "pos": [
+   -25.4,
+   1.14,
+   16.4
+  ],
+  "mira": [
+   -29.4,
+   1.0,
+   18.2
+  ],
+  "marca": [
+   -26.2,
+   2.87,
+   15.6
+  ]
+ },
+ {
+  "id": "d1200/temple",
+  "titulo": "Freires de paso",
+  "certeza": "hipotesis",
+  "texto": "Dos freires, hermanos de la orden del Temple, se detienen en el camino: uno, de manto blanco; el otro, de paño oscuro, cuida del caballo. Es una escena imaginada. La orden tuvo una encomienda en la zona de Montalbán y alguno pudo pasar por aquí, pero no conocemos ningún documento que lo cuente.",
+  "desacuerdo": "Unos autores sitúan la llegada de la orden a la zona en el siglo XII y otros en el XIII. En 1210, el rey dio la villa de Montalbán a un noble, Alfonso Téllez: en 1200 quizá era pronto para los templarios. Las historias de un túnel hasta el castillo o de un tesoro son leyendas. Las personas que ve son una recreación.",
+  "interior": false,
+  "fuentes": "Real Academia de Toledo, ficha del castillo de Montalbán; M. Gómez-Moreno, Iglesias mozárabes (1919), p. 15; P. Guerrero Ventas, Por tierras de Montalbán (1988), pp. 8 y 29-30; Archivo Municipal de Toledo, privilegio de Alfonso VIII de 1 de septiembre de 1210; Regla primitiva del Temple, arts. 17 y 68",
+  "pos": [
+   -17.0,
+   1.69,
+   25.6
+  ],
+  "mira": [
+   -20.6,
+   1.3,
+   23.7
+  ],
+  "marca": [
+   -18.2,
+   3.63,
+   26.4
+  ]
+ }
+]

@@ -1,0 +1,15 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://paisaje/sombreadores/roca.gdshader" id="1_403fp"]
+[ext_resource type="Texture2D" path="res://paisaje/texturas/det_roca.png" id="2_fa7c5"]
+[ext_resource type="Texture2D" path="res://paisaje/texturas/det_roca_n.png" id="3_ywk55"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_403fp")
+shader_parameter/color_tex = ExtResource("2_fa7c5")
+shader_parameter/normal_tex = ExtResource("3_ywk55")
+shader_parameter/lod_ini = 55.0
+shader_parameter/lod_fin = 420.0
+shader_parameter/k = 1.0
+shader_parameter/tinte = Color(1, 1, 1, 1)

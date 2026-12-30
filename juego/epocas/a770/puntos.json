@@ -1,0 +1,242 @@
+[
+ {
+  "id": "a770/portico",
+  "titulo": "El pórtico, recién hecho",
+  "certeza": "documentado",
+  "texto": "Está ante el pórtico que hoy solo se reconoce por sus cimientos. Se abría por tres lados, sin puertas, y daba al primer recinto del monasterio, el de acceso público. Su planta está excavada. Los arcos de herradura y la bóveda son probables; la altura de los muros y el tejado son una propuesta nuestra.",
+  "desacuerdo": "Ninguna publicación consultada da su altura. Tampoco se sabe cuándo se hundió. Las personas que ve son una recreación.",
+  "interior": false,
+  "fuentes": "L. Caballero Zoreda, «Iglesia y monasterio mozárabes de Santa María de Melque», Urbs Regia 5 (2020), pp. 71 y 73",
+  "pos": [
+   0.6,
+   0.68,
+   20.5
+  ],
+  "mira": [
+   0.6,
+   2.2,
+   15
+  ],
+  "marca": [
+   3.4,
+   2.64,
+   17.6
+  ]
+ },
+ {
+  "id": "a770/sin_torre",
+  "titulo": "Una iglesia sin torre",
+  "certeza": "documentado",
+  "texto": "La torre que se ve hoy sobre el crucero no existía. El cuerpo central acababa en una cornisa y un tejado bajo, de cuatro aguas, a unos 12 metros de altura. La piedra estaba recién labrada: aristas vivas, sin líquenes y algo más clara que ahora. Las tejas de la iglesia son probables; en la residencia de los monjes sí aparecieron.",
+  "desacuerdo": "No hay acuerdo en la fecha. Quienes excavaron aquí proponen la segunda mitad del siglo VIII; otros investigadores defienden una obra visigoda, de entre mediados del siglo VII y principios del VIII, hecha como panteón de un personaje importante.",
+  "interior": false,
+  "fuentes": "L. Caballero Zoreda, «Iglesia y monasterio mozárabes de Santa María de Melque», Urbs Regia 5 (2020), pp. 71 y 84; R. Barroso, J. Carrobles y J. Morín, Antigüedad y Cristianismo 35-36 (2018-2019), pp. 431-432",
+  "pos": [
+   11.5,
+   0.37,
+   9.5
+  ],
+  "mira": [
+   0,
+   9.5,
+   0
+  ],
+  "marca": [
+   9.6,
+   2.3,
+   8.2
+  ]
+ },
+ {
+  "id": "a770/puerta",
+  "titulo": "La puerta de los pies",
+  "certeza": "documentado",
+  "texto": "La puerta principal está en el extremo opuesto al altar. Aquí la ve como debió de ser: un dintel recto de una sola pieza y, encima, un arco de descarga, que lleva el peso del muro hacia los lados. Lo que hoy cierra ese hueco es una reparación posterior. Hemos puesto dos hojas de madera que abren hacia dentro.",
+  "desacuerdo": "La forma de la puerta está comprobada, y también que se cerraba. El dibujo de las hojas y el relleno liso entre el dintel y el arco son hipótesis.",
+  "interior": false,
+  "fuentes": "L. Caballero Zoreda, «Iglesia y monasterio mozárabes de Santa María de Melque», Urbs Regia 5 (2020), pp. 71 y 73; M. Gómez-Moreno, Iglesias mozárabes (1919), pp. 20 y 22",
+  "pos": [
+   0.55,
+   0.33,
+   14.3
+  ],
+  "mira": [
+   0.45,
+   2.6,
+   11.2
+  ],
+  "marca": [
+   1.9,
+   2.23,
+   12.1
+  ]
+ },
+ {
+  "id": "a770/canceles",
+  "titulo": "Los canceles de mármol",
+  "certeza": "documentado",
+  "texto": "Dos barreras separaban a los fieles del espacio de los monjes: una al empezar el coro y otra ante el ábside. Eran placas de mármol blanco reaprovechado, con lises, círculos y cintas talladas, entre pies derechos de madera. Quedan las rozas en los muros, las bases y trozos de las placas. A unos cuatro metros de altura iba una viga de madera, que probablemente sostenía cortinas.",
+  "desacuerdo": "No se conoce la altura de las placas: aquí miden un metro por suposición. El color de las cortinas también es supuesto.",
+  "interior": true,
+  "fuentes": "L. Caballero Zoreda, «Iglesia y monasterio mozárabes de Santa María de Melque», Urbs Regia 5 (2020), pp. 71, 74, 80 y 82",
+  "pos": [
+   0.0,
+   0.0,
+   -0.7
+  ],
+  "mira": [
+   -0.6,
+   1.0,
+   -2.7
+  ],
+  "marca": [
+   1.0,
+   1.9,
+   -2.5
+  ]
+ },
+ {
+  "id": "a770/altar",
+  "titulo": "El altar único",
+  "certeza": "probable",
+  "texto": "En la iglesia recién acabada había un solo altar, en el ábside. Se conocen trozos de su pie de mármol, tallado con una cruz de brazos ensanchados, y un dibujo de 1788 que lo muestra más entero. Que cuatro columnillas ayudaran a sostener el tablero, como ve, es probable. Dos columnas flanqueaban la entrada del ábside: se sabe que existieron, pero no si llevaban capiteles; los que ve, lisos, son una suposición.",
+  "desacuerdo": "El sitio exacto del altar es una hipótesis. Luis Caballero cree que hubo otro fuera de la iglesia, en un santuario que no se ha localizado. Las velas están en pies, junto a él: que se sepa, la costumbre de ponerlas encima es posterior. No había bancos ni imágenes que conozcamos. Las personas que ve son una recreación.",
+  "interior": true,
+  "fuentes": "L. Caballero Zoreda, «Iglesia y monasterio mozárabes de Santa María de Melque», Urbs Regia 5 (2020), pp. 70, 74, 80 y 82-84",
+  "pos": [
+   -0.4,
+   0.0,
+   -6.5
+  ],
+  "mira": [
+   -0.45,
+   1.0,
+   -9.8
+  ],
+  "marca": [
+   0.9,
+   1.7,
+   -8.6
+  ]
+ },
+ {
+  "id": "a770/estucos",
+  "titulo": "Los estucos, enteros",
+  "certeza": "documentado",
+  "texto": "El arco que da al brazo sur conserva hoy restos de estuco tallado a mano: tallos en espiral que salen de una copa, un friso de lises y rosetas hechas con molde. Aquí se ven completos. En los demás arcos es probable que hubiera una decoración parecida. Las demás paredes las hemos dejado en piedra vista.",
+  "desacuerdo": "No está documentado ningún color; se han dejado en blanco crudo. En algunas paredes quedan restos de revoco, pero no se sabe de cuándo son.",
+  "interior": true,
+  "fuentes": "L. Caballero Zoreda, «Iglesia y monasterio mozárabes de Santa María de Melque», Urbs Regia 5 (2020), pp. 74 y 81",
+  "pos": [
+   0.9,
+   0.0,
+   0.7
+  ],
+  "mira": [
+   3.0,
+   4.6,
+   0
+  ],
+  "marca": [
+   2.0,
+   2.2,
+   0.9
+  ]
+ },
+ {
+  "id": "a770/arcosolio",
+  "titulo": "El sepulcro del brazo sur",
+  "certeza": "documentado",
+  "texto": "Al fondo del brazo sur se abre un arcosolio, un nicho con arco para un sepulcro. En la pared del fondo hay cuatro agujeros que sujetaban una inscripción. Se perdió, y por eso la placa que ve no lleva letras. También se perdió el sarcófago: el que ve, liso, es una hipótesis.",
+  "desacuerdo": "No se sabe quién estaba enterrado. Luis Caballero supone que era un sepulcro venerado, probablemente el del fundador; de ahí la escena que ve. Las personas que ve son una recreación.",
+  "interior": true,
+  "fuentes": "L. Caballero Zoreda, «Iglesia y monasterio mozárabes de Santa María de Melque», Urbs Regia 5 (2020), pp. 71 y 77",
+  "pos": [
+   5.7,
+   0.0,
+   -0.2
+  ],
+  "mira": [
+   8.5,
+   1.0,
+   -0.25
+  ],
+  "marca": [
+   7.6,
+   2.4,
+   -1.4
+  ]
+ },
+ {
+  "id": "a770/habitaciones",
+  "titulo": "Dos habitaciones junto al coro",
+  "certeza": "documentado",
+  "texto": "A cada lado del coro había una habitación abovedada, comunicada con el brazo de la iglesia y con el propio coro. La del norte sigue en pie; de la del sur solo quedan los arranques, y aquí la verá completa. Luis Caballero cree que los monjes entraban por ellas, sin cruzarse con los fieles.",
+  "desacuerdo": "El uso de las habitaciones y la altura de la del sur son hipótesis. La ruina que se veía en 1911 llegaba a unos 4,7 metros, según nuestra medida sobre una fotografía que Manuel Gómez-Moreno publicó en 1919 en su libro Iglesias mozárabes.",
+  "interior": true,
+  "fuentes": "L. Caballero Zoreda, «Iglesia y monasterio mozárabes de Santa María de Melque», Urbs Regia 5 (2020), pp. 71 y 77; M. Gómez-Moreno, Iglesias mozárabes (1919), lám. II",
+  "pos": [
+   -5.7,
+   0.0,
+   -1.0
+  ],
+  "mira": [
+   -5.6,
+   1.3,
+   -6.5
+  ],
+  "marca": [
+   -4.9,
+   2.1,
+   -2.6
+  ]
+ },
+ {
+  "id": "a770/patio",
+  "titulo": "El patio de los monjes",
+  "certeza": "documentado",
+  "texto": "Está en el segundo recinto, reservado a la comunidad. Aquí había un patio de arena pisada, con canales, entre dos edificios largos de piedra. El del norte tenía un pórtico con pilares de granito. En el del este se abría un portal, seguramente con arco de herradura, de impostas talladas con círculos y cruces. Parte de esas plantas está excavada; el resto se deduce.",
+  "desacuerdo": "Las alturas son nuestras. El excavador cree probable que el dormitorio estuviera al norte, y el comedor y la casa del abad al este. Las personas que ve son una recreación.",
+  "interior": false,
+  "fuentes": "L. Caballero Zoreda, «Iglesia y monasterio mozárabes de Santa María de Melque», Urbs Regia 5 (2020), pp. 70-71, 74 y 77; L. Caballero Zoreda y M. Fernández Mier, Archivo Español de Arqueología 72 (1999), p. 202",
+  "pos": [
+   -13.5,
+   -1.01,
+   -9.5
+  ],
+  "mira": [
+   -24,
+   1.6,
+   -8
+  ],
+  "marca": [
+   -15,
+   1.02,
+   -9.8
+  ]
+ },
+ {
+  "id": "a770/finca",
+  "titulo": "La finca y sus presas",
+  "certeza": "documentado",
+  "texto": "El monasterio tenía una finca cerrada por un muro de piedra, y presas que guardaban el agua de los arroyos. Hacia 770 estaban hechas dos: la que ve delante, de 60 metros de largo, y otra al este, en el arroyo de las Zorras. El polen y los carbones antiguos hablan de un bosque abierto, con encinas o alcornoques y matorral, de olmos y fresnos junto a los arroyos, y de juncia y nenúfares donde había agua.",
+  "desacuerdo": "Se discute para qué servía el agua: unos piensan en el riego; Marisa Barahona rechaza el gran regadío y piensa en el ganado. Las muestras de plantas son pocas y algo posteriores. El nivel del agua y la altura de la cerca son hipótesis.",
+  "interior": false,
+  "fuentes": "M. Barahona, Archivo Español de Arqueología 93 (2020), pp. 254-270; L. Caballero Zoreda y M. Fernández Mier, Archivo Español de Arqueología 72 (1999), pp. 202, 209-212, 227-230 y 234",
+  "pos": [
+   -34,
+   -2.78,
+   30
+  ],
+  "mira": [
+   -95,
+   -8,
+   0
+  ],
+  "marca": [
+   -36,
+   -1.4,
+   28.5
+  ]
+ }
+]

@@ -1,0 +1,1597 @@
+{
+ "escenas": [
+  {
+   "id": "entierro",
+   "titulo": "Entierro en el foso",
+   "certeza": "hipotesis",
+   "horas": [
+    "tarde",
+    "manana"
+   ],
+   "gente": [
+    {
+     "p": "cura_entierro",
+     "pos": [
+      9.12,
+      -8.65
+     ],
+     "mira": [
+      8.1,
+      -10.4
+     ],
+     "actos": [
+      [
+       "leer",
+       26
+      ],
+      [
+       "orante",
+       12
+      ]
+     ],
+     "tinte": "efdcbc"
+    },
+    {
+     "p": "campesino",
+     "pos": [
+      8.98,
+      -11.3
+     ],
+     "mira": [
+      8.1,
+      -10.6
+     ],
+     "actos": [
+      [
+       "rezar_arrodillado",
+       30
+      ]
+     ],
+     "quieto": true
+    },
+    {
+     "p": "campesina",
+     "pos": [
+      7.2,
+      -11.4
+     ],
+     "mira": [
+      8.1,
+      -10.6
+     ],
+     "actos": [
+      [
+       "manos_juntas",
+       30
+      ]
+     ]
+    },
+    {
+     "p": "campesina_2",
+     "pos": [
+      8.4,
+      -11.95
+     ],
+     "mira": [
+      8.1,
+      -10.6
+     ],
+     "actos": [
+      [
+       "manos_juntas",
+       26
+      ],
+      [
+       "arrodillarse"
+      ],
+      [
+       "rezar_arrodillado",
+       9
+      ],
+      [
+       "-arrodillarse"
+      ]
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "glb": "amortajado",
+     "pos": [
+      8.1,
+      -0.62,
+      -11.26
+     ]
+    }
+   ],
+   "sonidos": [
+    {
+     "n": "rezo_solo_bucle",
+     "pos": [
+      8.1,
+      1.6,
+      -8.95
+     ],
+     "db": -12
+    }
+   ]
+  },
+  {
+   "id": "foso",
+   "titulo": "Limpiar el foso",
+   "certeza": "hipotesis",
+   "horas": [
+    "tarde",
+    "manana"
+   ],
+   "gente": [
+    {
+     "p": "campesino_3",
+     "pos": [
+      11.0,
+      1.6
+     ],
+     "mira": [
+      12.4,
+      1.6
+     ],
+     "actos": [
+      [
+       "cavar",
+       32
+      ],
+      [
+       "reposo",
+       7
+      ]
+     ],
+     "golpe": "azada"
+    },
+    {
+     "p": "campesino_2",
+     "pos": [
+      10.9,
+      -2.4
+     ],
+     "mira": [
+      12.4,
+      -2.8
+     ],
+     "actos": [
+      [
+       "cavar",
+       27
+      ],
+      [
+       "reposo",
+       9
+      ]
+     ],
+     "golpe": "azada"
+    },
+    {
+     "p": "campesino",
+     "pos": [
+      10.4,
+      4.2
+     ],
+     "ruta": [
+      [
+       10.5,
+       3.6,
+       9,
+       "cargar_quieto",
+       [
+        11.0,
+        1.8
+       ]
+      ],
+      [
+       10.2,
+       5.2
+      ],
+      [
+       9.4,
+       7.4,
+       8,
+       "verter",
+       [
+        9.4,
+        9.5
+       ]
+      ]
+     ],
+     "marcha": "cargar",
+     "cambia": {
+      "cesto": "capazo"
+     },
+     "tinte": "c9b79c"
+    }
+   ]
+  },
+  {
+   "id": "misa",
+   "titulo": "La misa",
+   "certeza": "hipotesis",
+   "horas": [
+    "manana"
+   ],
+   "gente": [
+    {
+     "p": "cura",
+     "pos": [
+      -0.45,
+      -9.25
+     ],
+     "mira": [
+      -0.45,
+      -10.2
+     ],
+     "actos": [
+      [
+       "orante",
+       26
+      ],
+      [
+       "manos_juntas",
+       14
+      ]
+     ],
+     "quieto": true,
+     "tinte": "f3e8d4"
+    },
+    {
+     "p": "campesino_2",
+     "pos": [
+      -1.3,
+      -4.9
+     ],
+     "mira": [
+      -0.45,
+      -10
+     ],
+     "actos": [
+      [
+       "manos_juntas",
+       26
+      ],
+      [
+       "arrodillarse"
+      ],
+      [
+       "rezar_arrodillado",
+       9
+      ],
+      [
+       "-arrodillarse"
+      ]
+     ],
+     "fase": 0.0
+    },
+    {
+     "p": "campesina",
+     "pos": [
+      0.6,
+      -4.6
+     ],
+     "mira": [
+      -0.45,
+      -10
+     ],
+     "actos": [
+      [
+       "manos_juntas",
+       30
+      ]
+     ],
+     "fase": 0.13
+    },
+    {
+     "p": "campesino_3",
+     "pos": [
+      -1.5,
+      -3.3
+     ],
+     "mira": [
+      -0.45,
+      -10
+     ],
+     "actos": [
+      [
+       "manos_juntas",
+       30
+      ]
+     ],
+     "fase": 0.26
+    },
+    {
+     "p": "campesina_2",
+     "pos": [
+      1.2,
+      -3.0
+     ],
+     "mira": [
+      -0.45,
+      -10
+     ],
+     "actos": [
+      [
+       "manos_juntas",
+       26
+      ],
+      [
+       "arrodillarse"
+      ],
+      [
+       "rezar_arrodillado",
+       9
+      ],
+      [
+       "-arrodillarse"
+      ]
+     ],
+     "fase": 0.39
+    },
+    {
+     "p": "campesino",
+     "pos": [
+      -1.0,
+      -0.6
+     ],
+     "mira": [
+      -0.45,
+      -10
+     ],
+     "actos": [
+      [
+       "manos_juntas",
+       30
+      ]
+     ],
+     "fase": 0.52
+    },
+    {
+     "p": "campesina",
+     "pos": [
+      0.9,
+      -0.2
+     ],
+     "mira": [
+      -0.45,
+      -10
+     ],
+     "actos": [
+      [
+       "manos_juntas",
+       30
+      ]
+     ],
+     "fase": 0.65,
+     "tinte": "cbb8a4"
+    },
+    {
+     "p": "campesino_2",
+     "pos": [
+      1.4,
+      3.6
+     ],
+     "mira": [
+      -0.45,
+      -10
+     ],
+     "actos": [
+      [
+       "manos_juntas",
+       26
+      ],
+      [
+       "arrodillarse"
+      ],
+      [
+       "rezar_arrodillado",
+       9
+      ],
+      [
+       "-arrodillarse"
+      ]
+     ],
+     "fase": 0.78,
+     "tinte": "bfb29a"
+    }
+   ],
+   "sonidos": [
+    {
+     "n": "misa_bucle",
+     "pos": [
+      -0.45,
+      1.5,
+      -9.2
+     ],
+     "dentro": true,
+     "db": -16
+    },
+    {
+     "n": "campana_toque",
+     "pos": [
+      0,
+      13,
+      0
+     ],
+     "cada": [
+      180,
+      300
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aventar",
+   "titulo": "Aventar el trigo",
+   "certeza": "probable",
+   "horas": [
+    "tarde",
+    "manana"
+   ],
+   "gente": [
+    {
+     "p": "campesino_3",
+     "pos": [
+      -29.4,
+      18.2
+     ],
+     "mira": [
+      -31.5,
+      19.4
+     ],
+     "actos": [
+      [
+       "aventar",
+       40
+      ]
+     ],
+     "tinte": "d6cbb6"
+    },
+    {
+     "p": "campesina_2",
+     "pos": [
+      -27.2,
+      17.2
+     ],
+     "mira": [
+      -28.6,
+      18.2
+     ],
+     "actos": [
+      [
+       "cribar",
+       34
+      ]
+     ]
+    },
+    {
+     "p": "nino",
+     "pos": [
+      -26.6,
+      19.0
+     ],
+     "mira": [
+      -28.5,
+      18
+     ],
+     "actos": [
+      [
+       "reposo",
+       20
+      ],
+      [
+       "otear",
+       9
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "retejar",
+   "titulo": "Tejas para el brazo sur",
+   "certeza": "hipotesis",
+   "horas": [
+    "tarde",
+    "manana"
+   ],
+   "gente": [
+    {
+     "p": "campesino_2",
+     "pos": [
+      7.5,
+      5.85
+     ],
+     "mira": [
+      7.5,
+      3.5
+     ],
+     "actos": [
+      [
+       "izar",
+       54
+      ],
+      [
+       "reposo",
+       9
+      ]
+     ],
+     "tinte": "d6cbb6"
+    },
+    {
+     "p": "campesina",
+     "pos": [
+      8.9,
+      5.9
+     ],
+     "ruta": [
+      [
+       9.0,
+       5.7,
+       9,
+       "cargar_quieto",
+       [
+        7.5,
+        4.5
+       ]
+      ],
+      [
+       7.9,
+       8.2
+      ],
+      [
+       5.6,
+       9.2,
+       8,
+       "cargar_quieto",
+       [
+        4,
+        11
+       ]
+      ]
+     ],
+     "marcha": "cargar",
+     "tinte": "cbb8a4"
+    },
+    {
+     "p": "campesino",
+     "pos": [
+      6.2,
+      7.46,
+      2.2
+     ],
+     "mira": [
+      5.9,
+      0.5
+     ],
+     "actos": [
+      [
+       "levantar",
+       32
+      ],
+      [
+       "reposo",
+       6
+      ]
+     ],
+     "cambia": {
+      "angarillas_piedra": ""
+     },
+     "tinte": "c4b49a",
+     "fijo": true,
+     "al_aire": true
+    }
+   ],
+   "objetos": [
+    {
+     "glb": "espuerta_tejas",
+     "pos": [
+      5.35,
+      7.53,
+      2.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "corcho",
+   "titulo": "Sacar corcho",
+   "certeza": "probable",
+   "horas": [
+    "tarde",
+    "manana"
+   ],
+   "gente": [
+    {
+     "p": "campesino",
+     "pos": [
+      -44.12,
+      5.25
+     ],
+     "mira": [
+      -45,
+      5
+     ],
+     "actos": [
+      [
+       "cavar",
+       30
+      ],
+      [
+       "reposo",
+       9
+      ]
+     ],
+     "cambia": {
+      "azada": "hacha"
+     },
+     "tinte": "cdbb9c"
+    },
+    {
+     "p": "campesino_3",
+     "pos": [
+      -45.35,
+      3.8
+     ],
+     "mira": [
+      -45,
+      5
+     ],
+     "actos": [
+      [
+       "echar_paja",
+       34
+      ],
+      [
+       "reposo",
+       7
+      ]
+     ],
+     "cambia": {
+      "horca_paja": "vara"
+     }
+    }
+   ]
+  },
+  {
+   "id": "temple",
+   "titulo": "Dos freires del Temple de paso",
+   "certeza": "hipotesis",
+   "horas": [
+    "tarde",
+    "manana"
+   ],
+   "gente": [
+    {
+     "p": "templario",
+     "pos": [
+      -20.4,
+      25.0
+     ],
+     "mira": [
+      -20.9,
+      23.4
+     ],
+     "actos": [
+      [
+       "hablar",
+       14
+      ],
+      [
+       "reposo",
+       18
+      ]
+     ],
+     "tinte": "f6eee0",
+     "sombra_fina": 15
+    },
+    {
+     "p": "templario_pardo",
+     "pos": [
+      -20.9,
+      23.4
+     ],
+     "mira": [
+      -20.4,
+      25.0
+     ],
+     "actos": [
+      [
+       "ramal_quieto",
+       30
+      ]
+     ],
+     "ramal": "caballo"
+    },
+    {
+     "p": "caballo",
+     "pos": [
+      -22.9,
+      23.6
+     ],
+     "mira": [
+      -20.4,
+      23.4
+     ],
+     "actos": [
+      [
+       "estar",
+       30
+      ]
+     ],
+     "animal": true,
+     "alias": "caballo",
+     "cuesta": true
+    }
+   ]
+  },
+  {
+   "id": "vecinas",
+   "titulo": "Vecinas de la aldea",
+   "certeza": "hipotesis",
+   "horas": [
+    "tarde",
+    "manana"
+   ],
+   "gente": [
+    {
+     "p": "campesina",
+     "pos": [
+      -15.6,
+      -5.6
+     ],
+     "mira": [
+      -16.8,
+      -4.8
+     ],
+     "actos": [
+      [
+       "hablar",
+       15
+      ],
+      [
+       "reposo",
+       12
+      ]
+     ]
+    },
+    {
+     "p": "campesina_2",
+     "pos": [
+      -16.9,
+      -4.7
+     ],
+     "mira": [
+      -15.6,
+      -5.6
+     ],
+     "actos": [
+      [
+       "reposo",
+       13
+      ],
+      [
+       "hablar",
+       14
+      ]
+     ],
+     "tinte": "c8d0c4"
+    },
+    {
+     "p": "nina",
+     "pos": [
+      -17.4,
+      -6.3
+     ],
+     "mira": [
+      -16.2,
+      -5.3
+     ],
+     "actos": [
+      [
+       "ovillar",
+       30
+      ]
+     ]
+    },
+    {
+     "p": "muchacho",
+     "pos": [
+      -15.2,
+      9
+     ],
+     "ruta": [
+      [
+       -15.2,
+       9,
+       8,
+       "reposo"
+      ],
+      [
+       -15.0,
+       2.5
+      ],
+      [
+       -15.4,
+       -2.5,
+       10,
+       "cargar_quieto",
+       [
+        -20,
+        -4
+       ]
+      ]
+     ],
+     "marcha": "cargar",
+     "cambia": {
+      "cesto": "cantaro_brazos"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vela",
+   "titulo": "Una vecina reza de noche",
+   "certeza": "hipotesis",
+   "horas": [
+    "noche"
+   ],
+   "gente": [
+    {
+     "p": "campesina",
+     "pos": [
+      -0.9,
+      -6.8
+     ],
+     "mira": [
+      -0.45,
+      -10
+     ],
+     "actos": [
+      [
+       "rezar_arrodillado",
+       30
+      ]
+     ],
+     "baja": -0.03
+    },
+    {
+     "p": "campesino_3",
+     "pos": [
+      0.8,
+      -5.2
+     ],
+     "mira": [
+      -0.45,
+      -10
+     ],
+     "actos": [
+      [
+       "apoyado_baston",
+       30
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hogar",
+   "titulo": "Una familia junto al hogar",
+   "certeza": "hipotesis",
+   "horas": [
+    "noche"
+   ],
+   "gente": [
+    {
+     "p": "campesino_2",
+     "pos": [
+      -20.3,
+      1.2,
+      4.6
+     ],
+     "mira": [
+      -21.3,
+      4.1
+     ],
+     "actos": [
+      [
+       "sentado",
+       28
+      ],
+      [
+       "sentado_hablar",
+       14
+      ]
+     ],
+     "tinte": "d6cbb6",
+     "lejos": 45
+    },
+    {
+     "p": "campesina_2",
+     "pos": [
+      -20.8,
+      1.2,
+      5.3
+     ],
+     "mira": [
+      -21.3,
+      4.1
+     ],
+     "actos": [
+      [
+       "hilar",
+       30
+      ]
+     ],
+     "tinte": "c8d0c4",
+     "lejos": 45
+    },
+    {
+     "p": "nino",
+     "pos": [
+      -22.0,
+      1.2,
+      4.9
+     ],
+     "mira": [
+      -21.3,
+      4.1
+     ],
+     "actos": [
+      [
+       "sentado_suelo",
+       30
+      ]
+     ],
+     "lejos": 45
+    }
+   ]
+  },
+  {
+   "id": "noche_temple",
+   "titulo": "Los freires hacen noche",
+   "certeza": "hipotesis",
+   "horas": [
+    "noche"
+   ],
+   "gente": [
+    {
+     "p": "templario",
+     "pos": [
+      -19.0,
+      24.3
+     ],
+     "mira": [
+      -20.0,
+      23.4
+     ],
+     "actos": [
+      [
+       "reposo",
+       24
+      ],
+      [
+       "hablar",
+       12
+      ]
+     ]
+    },
+    {
+     "p": "templario_pardo",
+     "pos": [
+      -21.1,
+      22.7
+     ],
+     "mira": [
+      -20.0,
+      23.4
+     ],
+     "actos": [
+      [
+       "sentado_hablar",
+       13
+      ],
+      [
+       "sentado",
+       27
+      ]
+     ],
+     "cambia": {
+      "banco": "piedra_asiento"
+     }
+    }
+   ],
+   "sonidos": [
+    {
+     "n": "fuego_bucle",
+     "pos": [
+      -20.0,
+      0.4,
+      23.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rebano",
+   "titulo": "Ovejas y cerdos",
+   "certeza": "probable",
+   "horas": [
+    "tarde",
+    "manana"
+   ],
+   "gente": [
+    {
+     "p": "pastor_medieval",
+     "pos": [
+      -4,
+      33
+     ],
+     "mira": [
+      -8,
+      36
+     ],
+     "actos": [
+      [
+       "apoyado_baston",
+       30
+      ]
+     ]
+    },
+    {
+     "p": "oveja",
+     "pos": [
+      -8.21,
+      37.0
+     ],
+     "mira": [
+      -10.23,
+      40.59
+     ],
+     "actos": [
+      [
+       "pastar",
+       14
+      ],
+      [
+       "estar",
+       7
+      ]
+     ],
+     "animal": true,
+     "fase": 0.0
+    },
+    {
+     "p": "oveja_negra",
+     "pos": [
+      -10.09,
+      38.0
+     ],
+     "mira": [
+      -6.52,
+      33.27
+     ],
+     "actos": [
+      [
+       "pastar",
+       14
+      ],
+      [
+       "estar",
+       7
+      ]
+     ],
+     "animal": true,
+     "fase": 0.17
+    },
+    {
+     "p": "oveja",
+     "pos": [
+      -8.83,
+      35.07
+     ],
+     "mira": [
+      -12.69,
+      40.28
+     ],
+     "actos": [
+      [
+       "pastar",
+       14
+      ],
+      [
+       "estar",
+       7
+      ]
+     ],
+     "animal": true,
+     "fase": 0.34
+    },
+    {
+     "p": "cordero",
+     "pos": [
+      -7.59,
+      38.83
+     ],
+     "mira": [
+      -4.27,
+      34.6
+     ],
+     "actos": [
+      [
+       "pastar",
+       14
+      ],
+      [
+       "estar",
+       7
+      ]
+     ],
+     "animal": true,
+     "fase": 0.51
+    },
+    {
+     "p": "oveja",
+     "pos": [
+      -11.58,
+      36.55
+     ],
+     "mira": [
+      -14.5,
+      38.18
+     ],
+     "actos": [
+      [
+       "pastar",
+       14
+      ],
+      [
+       "estar",
+       7
+      ]
+     ],
+     "animal": true,
+     "fase": 0.68
+    },
+    {
+     "p": "oveja_negra",
+     "pos": [
+      -6.56,
+      35.43
+     ],
+     "mira": [
+      -3.1,
+      37.27
+     ],
+     "actos": [
+      [
+       "pastar",
+       14
+      ],
+      [
+       "estar",
+       7
+      ]
+     ],
+     "animal": true,
+     "fase": 0.85
+    },
+    {
+     "p": "oveja",
+     "pos": [
+      -9.8,
+      40.06
+     ],
+     "mira": [
+      -14.88,
+      35.16
+     ],
+     "actos": [
+      [
+       "pastar",
+       14
+      ],
+      [
+       "estar",
+       7
+      ]
+     ],
+     "animal": true,
+     "fase": 0.02
+    },
+    {
+     "p": "cordero",
+     "pos": [
+      -10.59,
+      33.99
+     ],
+     "mira": [
+      -3.58,
+      40.4
+     ],
+     "actos": [
+      [
+       "pastar",
+       14
+      ],
+      [
+       "estar",
+       7
+      ]
+     ],
+     "animal": true,
+     "fase": 0.19
+    },
+    {
+     "p": "cerdo",
+     "pos": [
+      -14.41,
+      -21.6
+     ],
+     "mira": [
+      -16.43,
+      -18.01
+     ],
+     "actos": [
+      [
+       "pastar",
+       14
+      ],
+      [
+       "estar",
+       7
+      ]
+     ],
+     "animal": true,
+     "fase": 0.0
+    },
+    {
+     "p": "cerdo",
+     "pos": [
+      -16.29,
+      -20.6
+     ],
+     "mira": [
+      -12.72,
+      -25.33
+     ],
+     "actos": [
+      [
+       "pastar",
+       14
+      ],
+      [
+       "estar",
+       7
+      ]
+     ],
+     "animal": true,
+     "fase": 0.17
+    },
+    {
+     "p": "cerdo",
+     "pos": [
+      -15.03,
+      -23.53
+     ],
+     "mira": [
+      -18.89,
+      -18.32
+     ],
+     "actos": [
+      [
+       "pastar",
+       14
+      ],
+      [
+       "estar",
+       7
+      ]
+     ],
+     "animal": true,
+     "fase": 0.34
+    }
+   ],
+   "sonidos": [
+    {
+     "n": "rebano_bucle",
+     "pos": [
+      -9,
+      0.8,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "id": "corral",
+   "titulo": "Animales del corral",
+   "certeza": "probable",
+   "horas": [
+    "tarde",
+    "manana"
+   ],
+   "gente": [
+    {
+     "p": "gallina",
+     "pos": [
+      -14.7,
+      4.6
+     ],
+     "mira": [
+      -15.1,
+      5.5
+     ],
+     "actos": [
+      [
+       "pastar",
+       9
+      ],
+      [
+       "estar",
+       3
+      ]
+     ],
+     "animal": true,
+     "fase": 0.0
+    },
+    {
+     "p": "gallina_negra",
+     "pos": [
+      -13.799999999999999,
+      5.1
+     ],
+     "mira": [
+      -13.299999999999999,
+      6.5
+     ],
+     "actos": [
+      [
+       "pastar",
+       9
+      ],
+      [
+       "estar",
+       3
+      ]
+     ],
+     "animal": true,
+     "fase": 0.21
+    },
+    {
+     "p": "gallina",
+     "pos": [
+      -15.2,
+      5.6
+     ],
+     "mira": [
+      -16.099999999999998,
+      7.5
+     ],
+     "actos": [
+      [
+       "pastar",
+       9
+      ],
+      [
+       "estar",
+       3
+      ]
+     ],
+     "animal": true,
+     "fase": 0.42
+    },
+    {
+     "p": "gallo",
+     "pos": [
+      -13.0,
+      5.8999999999999995
+     ],
+     "mira": [
+      -11.7,
+      8.1
+     ],
+     "actos": [
+      [
+       "pastar",
+       9
+      ],
+      [
+       "estar",
+       3
+      ]
+     ],
+     "animal": true,
+     "fase": 0.63
+    },
+    {
+     "p": "buey",
+     "pos": [
+      -25.2,
+      11.7
+     ],
+     "mira": [
+      -23,
+      10.6
+     ],
+     "actos": [
+      [
+       "estar",
+       20
+      ],
+      [
+       "pastar",
+       14
+      ]
+     ],
+     "animal": true,
+     "cuesta": true
+    }
+   ],
+   "sonidos": [
+    {
+     "n": "gallinas_bucle",
+     "pos": [
+      -15.5,
+      0.8,
+      5.5
+     ]
+    }
+   ]
+  }
+ ],
+ "luces": [
+  {
+   "tipo": "vela",
+   "pos": [
+    -0.87,
+    1.44,
+    -10.36
+   ],
+   "horas": [
+    "tarde",
+    "manana",
+    "noche"
+   ],
+   "solo_luz": true,
+   "alcance": 3.2
+  },
+  {
+   "tipo": "vela",
+   "pos": [
+    -0.03,
+    1.4,
+    -10.36
+   ],
+   "horas": [
+    "tarde",
+    "manana",
+    "noche"
+   ],
+   "solo_luz": true,
+   "alcance": 3.2
+  },
+  {
+   "tipo": "candil",
+   "pos": [
+    -0.42,
+    2.41,
+    -8.45
+   ],
+   "horas": [
+    "tarde",
+    "manana",
+    "noche"
+   ],
+   "solo_luz": true,
+   "alcance": 4.3
+  },
+  {
+   "tipo": "candil",
+   "pos": [
+    -6.75,
+    0.95,
+    -7.2
+   ],
+   "horas": [
+    "noche"
+   ],
+   "suelo": "pie",
+   "glb": "candil_c950",
+   "muros": true,
+   "alcance": 2.9
+  },
+  {
+   "tipo": "hoguera",
+   "pos": [
+    -20.0,
+    0,
+    23.4
+   ],
+   "horas": [
+    "noche"
+   ],
+   "fuera": true
+  },
+  {
+   "tipo": "candil",
+   "pos": [
+    -1.75,
+    2.05,
+    -1.75
+   ],
+   "horas": [
+    "tarde",
+    "manana",
+    "noche"
+   ],
+   "colgada": 5.5
+  }
+ ],
+ "sonidos": [
+  {
+   "n": "gallo",
+   "pos": [
+    -24,
+    1,
+    -4
+   ],
+   "cada": [
+    60,
+    140
+   ],
+   "horas": [
+    "manana"
+   ]
+  },
+  {
+   "n": "arroyo_bucle",
+   "pos": [
+    -99,
+    0.3,
+    -8.5
+   ],
+   "horas": [
+    "tarde",
+    "manana",
+    "noche"
+   ]
+  },
+  {
+   "n": "buey",
+   "pos": [
+    -24.5,
+    1.4,
+    14.6
+   ],
+   "cada": [
+    80,
+    200
+   ],
+   "horas": [
+    "tarde",
+    "manana"
+   ]
+  },
+  {
+   "n": "cerdo",
+   "pos": [
+    -15.2,
+    0.5,
+    -21.6
+   ],
+   "cada": [
+    20,
+    60
+   ],
+   "horas": [
+    "tarde",
+    "manana"
+   ]
+  }
+ ]
+}

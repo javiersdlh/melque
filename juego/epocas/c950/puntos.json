@@ -1,0 +1,218 @@
+[
+ {
+  "id": "c950/iglesia",
+  "titulo": "Una iglesia vacía",
+  "certeza": "hipotesis",
+  "texto": "El monasterio se había arruinado, pero la iglesia seguía en pie y nadie la derribó. Su suelo rojizo estaba roto. Eso está documentado. Para qué se usaba no se conoce: que estuviera vacía, como la ve, es una hipótesis.",
+  "desacuerdo": "Ninguna de las publicaciones que hemos consultado dice que fuera mezquita ni almacén. En su suelo se abrieron silos, pero su fecha es dudosa.",
+  "interior": true,
+  "fuentes": "L. Caballero Zoreda y M. Fernández Mier, Archivo Español de Arqueología 72 (1999), pp. 203-204 y 209; L. Caballero Zoreda, «Iglesia y monasterio mozárabes de Santa María de Melque», Urbs Regia 5 (2020), pp. 63, 76 y 78",
+  "pos": [
+   0.3,
+   0.0,
+   6.6
+  ],
+  "mira": [
+   -0.2,
+   1.5,
+   -6
+  ],
+  "marca": [
+   1.8,
+   1.8,
+   6.0
+  ]
+ },
+ {
+  "id": "c950/silo",
+  "titulo": "Un silo a la puerta del coro",
+  "certeza": "documentado",
+  "texto": "En la puerta que une el coro con la habitación sur se abrió un silo, un pozo para guardar grano con una boca de unos 90 centímetros. En la roca de la iglesia hay varios más. En los basureros de la aldea aparecieron los granos que se guardaban o se comían: sobre todo cebada, y también trigo y centeno.",
+  "desacuerdo": "La fecha es dudosa. Casi todos estos silos parecen islámicos, pero Luis Caballero acabó creyendo que este se abrió antes de ponerse el suelo rojizo, hacia el año 800. Los silos que ve junto a las casas son una suposición.",
+  "interior": true,
+  "fuentes": "L. Caballero Zoreda y M. Fernández Mier, Archivo Español de Arqueología 72 (1999), pp. 204 y 230-234; L. Caballero Zoreda, «Iglesia y monasterio mozárabes de Santa María de Melque», Urbs Regia 5 (2020), pp. 63 y 76",
+  "pos": [
+   1.15,
+   0.0,
+   -6.75
+  ],
+  "mira": [
+   2.95,
+   -0.1,
+   -6.72
+  ],
+  "marca": [
+   0.9,
+   1.4,
+   -5.7
+  ]
+ },
+ {
+  "id": "c950/pozo",
+  "titulo": "El pozo sin agua",
+  "certeza": "documentado",
+  "texto": "Alguien abrió este pozo de 1,2 metros de ancho y bajó casi 13 metros en la roca. Al parecer, no llegó a dar agua. En la habitación del norte se preparó un aljibe, un depósito para guardarla.",
+  "desacuerdo": "Los arqueólogos lo dan por «califal o posterior»: pudo hacerse más tarde de 950.",
+  "interior": true,
+  "fuentes": "L. Caballero Zoreda y M. Fernández Mier, Archivo Español de Arqueología 72 (1999), p. 209, nota; sección de J. I. Latorre, Wikimedia Commons (CC BY 4.0)",
+  "pos": [
+   -5.6,
+   0.0,
+   0.4
+  ],
+  "mira": [
+   -7.1,
+   0,
+   0.33
+  ],
+  "marca": [
+   -6.4,
+   1.5,
+   1.2
+  ]
+ },
+ {
+  "id": "c950/torre",
+  "titulo": "La torre sobre el crucero",
+  "certeza": "probable",
+  "texto": "Sobre el cuerpo central se levantó una torre de piedra tosca, más oscura que la iglesia. La parte que se ve hoy se desmontó hacia 1970 y se repuso hacia 2000. Es probable que ya existiera en esta época; aquí la ve completa. La escala de madera y el remate son hipótesis.",
+  "desacuerdo": "Los excavadores la creen islámica. A Manuel Gómez-Moreno le pareció muy probable que fuera del tiempo de los templarios.",
+  "interior": false,
+  "fuentes": "L. Caballero Zoreda, «Iglesia y monasterio mozárabes de Santa María de Melque», Urbs Regia 5 (2020), pp. 72-74; A. Canto, L. Caballero e I. Rodríguez Casanova, «Santa María de Melque (Toledo): materiales numismáticos», OMNI 9 (2015), p. 335; M. Gómez-Moreno, Iglesias mozárabes (1919), pp. 20-21",
+  "pos": [
+   5.0,
+   1.34,
+   30.0
+  ],
+  "mira": [
+   0,
+   12,
+   0
+  ],
+  "marca": [
+   5.6,
+   3.21,
+   28.4
+  ]
+ },
+ {
+  "id": "c950/casas",
+  "titulo": "Las casas del sur",
+  "certeza": "documentado",
+  "texto": "Junto a la iglesia vivía gente. Aquí, al sur, se excavaron restos de varias casas, hechas unas sobre otras, con el hogar en el suelo y, en una de ellas, un horno. Había muros de adobe, ladrillos de barro secados al sol. En los basureros quedaron cebada, trigo y huesos de aceituna, además de miles de semillas de lino.",
+  "desacuerdo": "No hemos encontrado un plano publicado de estas casas: su forma es una hipótesis, y los zócalos de piedra, probables. No es seguro que el lino se sembrara aquí. Las personas que ve son una recreación. Los hombres van descubiertos o con un gorro de lana, lo más corriente entonces: el turbante no se extendió hasta el siglo XI.",
+  "interior": false,
+  "fuentes": "L. Caballero Zoreda y M. Fernández Mier, Archivo Español de Arqueología 72 (1999), pp. 202, 212 y 230-234; A. Canto, L. Caballero e I. Rodríguez Casanova, «Santa María de Melque (Toledo): materiales numismáticos», OMNI 9 (2015), p. 337; M. Martínez, La Murcia andalusí (2015), p. 137",
+  "pos": [
+   21.9,
+   0.74,
+   9.2
+  ],
+  "mira": [
+   15,
+   1.2,
+   8.7
+  ],
+  "marca": [
+   22.8,
+   2.8,
+   9.9
+  ]
+ },
+ {
+  "id": "c950/ruinas",
+  "titulo": "Lo que quedó del monasterio",
+  "certeza": "documentado",
+  "texto": "Los edificios de los monjes se habían arruinado. La aldea aprovechó parte de sus muros y levantó casas en los espacios vacíos: era piedra ya cortada y puesta.",
+  "desacuerdo": "Dónde estaba cada casa y cuánto quedaba en pie de los muros son hipótesis.",
+  "interior": false,
+  "fuentes": "L. Caballero Zoreda y M. Fernández Mier, Archivo Español de Arqueología 72 (1999), p. 202; A. Canto, L. Caballero e I. Rodríguez Casanova, «Santa María de Melque (Toledo): materiales numismáticos», OMNI 9 (2015), p. 335; L. Caballero Zoreda, «Iglesia y monasterio mozárabes de Santa María de Melque», Urbs Regia 5 (2020), p. 78",
+  "pos": [
+   -15.1,
+   0.81,
+   4.1
+  ],
+  "mira": [
+   -23,
+   0.8,
+   2
+  ],
+  "marca": [
+   -16.5,
+   2.68,
+   2.6
+  ]
+ },
+ {
+  "id": "c950/poblado",
+  "titulo": "Un pueblo entero",
+  "certeza": "documentado",
+  "texto": "La aldea creció hacia el oeste hasta ocupar unos 330 por 140 metros. Se sabe por la cerámica que hay en la superficie y por su muralla, que en parte se distingue desde el aire. Casi nada se ha excavado, así que las calles, el número de casas y su reparto son una propuesta.",
+  "desacuerdo": "Tampoco se ha encontrado el cementerio ni una mezquita, y por eso no los ve.",
+  "interior": false,
+  "fuentes": "L. Caballero Zoreda y M. Fernández Mier, Archivo Español de Arqueología 72 (1999), pp. 202 y 218",
+  "pos": [
+   38.4,
+   2.29,
+   25.6
+  ],
+  "mira": [
+   62,
+   3,
+   31
+  ],
+  "marca": [
+   40.0,
+   4.53,
+   26.4
+  ]
+ },
+ {
+  "id": "c950/monedas",
+  "titulo": "Pagar en cobre",
+  "certeza": "documentado",
+  "texto": "Las monedas andalusíes halladas en Melque son pocas: feluses, piezas de cobre de los siglos VIII y IX que quizá seguían usándose. No ha aparecido ninguna de plata, y eso sorprende a los especialistas. También se halló cerámica decorada en verde y manganeso, un color morado oscuro.",
+  "desacuerdo": "El trato que ve es una escena supuesta: tan pocas monedas hacen pensar que aquí se usaba poco el dinero. Las personas que ve son una recreación.",
+  "interior": false,
+  "fuentes": "A. Canto, L. Caballero e I. Rodríguez Casanova, «Santa María de Melque (Toledo): materiales numismáticos», OMNI 9 (2015), pp. 337-338 y 356; L. Caballero Zoreda, «Iglesia y monasterio mozárabes de Santa María de Melque», Urbs Regia 5 (2020), p. 63",
+  "pos": [
+   0.9,
+   0.95,
+   24.8
+  ],
+  "mira": [
+   0.45,
+   2.25,
+   27.75
+  ],
+  "marca": [
+   -2.8,
+   2.94,
+   26.8
+  ]
+ },
+ {
+  "id": "c950/campo",
+  "titulo": "El campo hacia 950",
+  "certeza": "documentado",
+  "texto": "El polen, las semillas y los carbones permiten imaginar el paisaje: rebollos, encinas y alcornoques, mucha retama y algún álamo y sauce junto al agua. Se cultivaban cebada, trigo, centeno, olivo y vid, y quizá un frutal, melocotonero o albaricoquero. Es probable que las presas siguieran con agua.",
+  "desacuerdo": "El polen y los carbones indican que había álamos, aunque el resumen del mismo estudio dice que no.",
+  "interior": false,
+  "fuentes": "L. Caballero Zoreda y M. Fernández Mier, Archivo Español de Arqueología 72 (1999), pp. 212 y 228-236",
+  "pos": [
+   -37,
+   -3.28,
+   24
+  ],
+  "mira": [
+   -95,
+   -8,
+   0
+  ],
+  "marca": [
+   -38.6,
+   -1.67,
+   22.6
+  ]
+ }
+]

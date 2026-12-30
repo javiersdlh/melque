@@ -1,0 +1,87 @@
+{
+ "nota": "Donde el terreno del equipo entorno no puede pasar de \"tope\" (metros): interior y pasos de las habitaciones. Polígonos (x,z) que quedan dentro del grueso de los muros.",
+ "zonas": [
+  {
+   "nombre": "habitacion_sur",
+   "epocas": [
+    "a770",
+    "b820",
+    "c950",
+    "d1200"
+   ],
+   "tope": -0.15,
+   "p": [
+    [
+     2.3,
+     -9.0
+    ],
+    [
+     7.05,
+     -9.0
+    ],
+    [
+     7.05,
+     -5.0
+    ],
+    [
+     2.3,
+     -5.0
+    ]
+   ]
+  },
+  {
+   "nombre": "habitacion_arcos",
+   "epocas": [
+    "b820",
+    "c950",
+    "d1200"
+   ],
+   "tope": -0.15,
+   "p": [
+    [
+     -9.62,
+     3.0
+    ],
+    [
+     -9.12,
+     11.28
+    ],
+    [
+     -3.0,
+     11.05
+    ],
+    [
+     -3.0,
+     2.9
+    ]
+   ]
+  },
+  {
+   "nombre": "portico",
+   "epocas": [
+    "a770",
+    "b820",
+    "c950"
+   ],
+   "tope": 0.33,
+   "p": [
+    [
+     -2.4,
+     11.0
+    ],
+    [
+     -2.25,
+     16.66
+    ],
+    [
+     3.58,
+     16.52
+    ],
+    [
+     3.4,
+     10.9
+    ]
+   ]
+  }
+ ]
+}
