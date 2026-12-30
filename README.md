@@ -4,7 +4,7 @@
 
 [Descargar el juego](../../releases/latest) · [English summary](#english-summary)
 
-[![Vídeo de presentación: pulse para verlo](docs/imagenes/portada.jpg)](docs/melque.mp4)
+https://github.com/user-attachments/assets/fd63dc49-3d77-496e-9b3c-b175ad6e1f2d
 
 [Ver el vídeo](docs/melque.mp4) (un minuto y medio) · [Créditos del vídeo](docs/CREDITOS_VIDEO.txt)
 
